@@ -1,0 +1,408 @@
+{
+ "data": "2026-11-30",
+ "manchete": "Direita vence na Espanha e encerra oito anos de Sánchez; Suprema Corte dos EUA abre mês de casos de imigração, e OPEP+ adia para junho a decisão sobre 2027",
+ "abertura": "A Espanha amanhece com maioria de PP e Vox no Congresso, o que pode levar a extrema direita a um governo nacional pela primeira vez desde a redemocratização. Nos EUA, a Suprema Corte volta do feriado com asilo, deportações a terceiros países e prova de cidadania para votar na pauta de dezembro.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Europa",
+    "Eleições"
+   ],
+   "historia": "espanha-eleicao-2026",
+   "titulo": "PP vence na Espanha e, com o Vox, soma maioria para tirar Sánchez do poder",
+   "oque": "Com 99,99% das urnas apuradas, o PP de Alberto Núñez Feijóo fez 132 cadeiras, o PSOE de Pedro Sánchez 116 e o Vox 52, sua melhor marca numa eleição geral. Somados ao UPN-PP de Navarra, os partidos de direita chegam a 186 dos 350 deputados; a maioria é 176. Sánchez reconheceu a derrota e falou em 'noite triste' para o país.",
+   "contexto": "Sánchez governava desde 2018 com alianças frágeis com a esquerda e partidos regionais, incluindo os separatistas catalães. O PP ganhou em votos, mas perdeu cinco cadeiras em relação a 2023; quem cresceu foi o Vox, que passou de 33 para 52. PP e Vox já governam juntos em várias regiões, mas o Vox nunca entrou num governo nacional desde a transição democrática. A participação foi de 79,5%, segundo a Catalan News; outra contagem citada pela Euronews diverge.",
+   "lados": "Feijóo disse que a Espanha pediu 'mudança profunda' e cumprimentou o Vox, sem anunciar coalizão. O líder do Vox, Santiago Abascal, falou em 'missão cumprida'. Sánchez prometeu 'combater a escuridão' e voltar ao governo antes do esperado. Segundo a CNBC, Trump e a primeira-ministra italiana, Giorgia Meloni, comemoraram a derrota de Sánchez (não consegui ler a matéria inteira).",
+   "proximo": "O rei abre consultas com os partidos, e Feijóo precisa negociar com o Vox o apoio na votação de investidura no Congresso: se o Vox entra no governo ou só vota a favor. Observe também como Bruxelas e os vizinhos europeus reagem a um governo com a extrema direita numa das quatro maiores economias da UE.",
+   "fontes": [
+    {
+     "titulo": "Catalan News: Spanish election results: right-wing bloc win Congress majority",
+     "url": "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026"
+    },
+    {
+     "titulo": "Euronews: Spain's Popular Party wins election, secures majority with far-right Vox",
+     "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+    },
+    {
+     "titulo": "CNBC: Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+     "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Política e história dos EUA",
+    "Suprema Corte"
+   ],
+   "historia": "suprema-corte-dezembro",
+   "titulo": "Suprema Corte abre dezembro com asilo hoje e deportações a terceiros países no dia 9",
+   "oque": "A sessão de dezembro começa hoje com Wassily v. Blanche, que decide se imigrantes que perderam a proteção de asilo ainda podem obter o green card. No dia 8, a Corte ouve RNC v. Mi Familia Vota, sobre a exigência do Arizona de prova de cidadania para votar; no dia 9, DHS v. D.V.D., sobre deportar pessoas para países que não são o delas.",
+   "contexto": "Até aqui, a política de deportação a terceiros países só tinha passado pela Corte em caráter de urgência: os juízes a deixaram valer três vezes, sem julgar o mérito. Agora o caso chega para decisão definitiva, depois de voos enviarem deportados para países como Sudão do Sul e Jamaica. Wassily mexe com um ponto técnico com efeito prático grande: se perder o asilo fecha também o caminho da residência permanente.",
+   "lados": "O governo Trump defende que a lei de imigração permite enviar deportados a qualquer país que os aceite e que a revisão judicial atrapalha a execução das remoções. Os imigrantes e entidades como a ACLU argumentam que as pessoas precisam ter chance real de dizer que correm risco de tortura ou perseguição no país de destino.",
+   "proximo": "Argumentos orais: hoje (asilo e green card), 2/12 (proibição de fuzis AR-15), 8/12 (prova de cidadania) e 9/12 (terceiros países). A próxima sessão começa em 11/1/2027, e as decisões devem sair até o fim de junho de 2027.",
+   "fontes": [
+    {
+     "titulo": "SCOTUSblog: Heading into the Thanksgiving break",
+     "url": "https://www.scotusblog.com/2026/11/heading-into-the-thanksgiving-break/"
+    },
+    {
+     "titulo": "Washington Examiner via KhanList: Supreme Court returns from Thanksgiving with busy December schedule",
+     "url": "https://khanlist.com/story/supreme-court-returns-from-thanksgiving-with-busy-december-c04ce28b"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Economia",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Petróleo",
+    "Mercado global"
+   ],
+   "historia": "opep-2027",
+   "titulo": "OPEP+ adia para junho a decisão sobre a produção de 2027 e diz que frete e seguro já passam de um terço do valor do petróleo",
+   "oque": "Na 42ª reunião ministerial, por vídeo no domingo (29), a OPEP+ deixou para 6 de junho de 2027 'ou antes' a definição dos níveis de produção do ano que vem. O grupo aprovou usar a capacidade máxima sustentável de cada país como base das futuras cotas, mas alguns membros pediram mais estudos com consultores independentes, até o fim de março.",
+   "contexto": "A guerra com o Irã, desde o fim de fevereiro, e o bloqueio americano aos portos iranianos travam parte do Golfo. O vice-premiê russo Alexander Novak disse que cerca de 4 milhões de barris por dia do Golfo não chegam ao mercado. Sete membros (Arábia Saudita, Rússia, Iraque, Kuwait, Cazaquistão, Argélia e Omã) disseram que custos de transporte e seguro superam um terço do valor da carga. A disputa sobre capacidade importa porque define quem ganha fatia de mercado quando Ormuz reabrir.",
+   "lados": "Produtores com capacidade nova querem bases maiores; outros resistem e pediram auditoria externa, o que explica o adiamento. Analistas do ING leem a decisão como sinal de que o grupo prefere esperar o desfecho em Ormuz antes de se comprometer.",
+   "proximo": "O comitê de monitoramento (JMMC) passa a se reunir a cada dois meses e pode convocar reunião extra. Observe o preço do Brent, que passou de US$ 97 na semana passada, e qualquer avanço na proposta iraniana de reabrir Ormuz.",
+   "fontes": [
+    {
+     "titulo": "Hürriyet Daily News: OPEC+ delays output decision amid shipping cost concerns",
+     "url": "https://www.hurriyetdailynews.com/opec-delays-output-decision-amid-shipping-cost-concerns-229985"
+    },
+    {
+     "titulo": "FXStreet/ING: OPEC+ delays 2027 quota decision as risk premium fades",
+     "url": "https://fxstreet.com/news/oil-opec-delays-2027-quota-decision-as-risk-premium-fades-ing-202611300709"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Irã mantém proposta de reabrir Ormuz em dois dias, e diz que mais três petroleiros bateram em minas",
+   "texto": "O chanceler Abbas Araghchi disse que a oferta segue de pé se os EUA aceitarem as condições de Teerã, mas que não há novidade nas conversas. A Guarda Revolucionária afirmou que três petroleiros atingiram minas no domingo, e o Comando Central dos EUA disse ter destruído uma embarcação não tripulada iraniana que tentava instalar minas; nenhum dos lados teve confirmação independente.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Iran's 'two-day proposal' to open Strait of Hormuz on table",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    },
+    {
+     "titulo": "ABC/GMA: Iran live updates",
+     "url": "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia"
+   ],
+   "historia": "guerra-ucrania",
+   "titulo": "Kremlin diz esperar nova rodada de negociação com EUA e Ucrânia até o fim do ano",
+   "texto": "O porta-voz Dmitri Peskov disse que Moscou conta com novas conversas trilaterais ainda em 2026, mas nenhuma data foi marcada. Zelensky diz estar pronto até para um encontro a quatro, incluindo a Europa.",
+   "fontes": [
+    {
+     "titulo": "Censor.net: Kremlin expects new talks on Ukraine by end of year",
+     "url": "https://censor.net/en/news/4036195/kremlin-expects-new-talks-on-ukraine-by-end-of-year"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Política internacional e geopolítica",
+    "América do Sul"
+   ],
+   "historia": "brasil-venezuela",
+   "titulo": "Mauro Vieira recebe hoje o novo chanceler da Venezuela, com dívida de US$ 1,1 bilhão com o BNDES na pauta",
+   "texto": "É a primeira visita oficial de Oliver Blanco, que assumiu em outubro no governo interino de Delcy Rodríguez, instalado depois da captura de Maduro pelos EUA em janeiro. O Brasil discute a volta de empresas brasileiras a petróleo, gás e infraestrutura e avalia convidar Rodríguez para a posse de Lula, em 5 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "A Crítica: agenda dos ministros na segunda (30)",
+     "url": "https://acritica.net/politica/agenda-ministros-segunda-30-novembro-vieira-venezuela-marinho-caged-durigan/"
+    },
+    {
+     "titulo": "TV Sim Brasil: Chanceler da Venezuela visita Brasília com dívida de US$ 1,1 bi na pauta",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/27/chanceler-da-venezuela-visita-brasilia-divida-bndes"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Economia",
+   "temas": [
+    "Brasil e eleição",
+    "Emprego",
+    "PIB"
+   ],
+   "historia": "economia-brasil-novembro",
+   "titulo": "Caged sai hoje e pode mostrar o pior outubro da série; PIB do 3º trimestre vem na quarta",
+   "texto": "As projeções para o emprego formal de outubro vão de 64,8 mil (que seria o menor outubro do novo Caged) a 100 mil vagas. Para o PIB, o mercado espera queda de 0,2% no trimestre, depois de indústria e serviços recuarem em agosto e setembro.",
+   "fontes": [
+    {
+     "titulo": "InfoMoney: Calendário econômico da semana",
+     "url": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/"
+    },
+    {
+     "titulo": "Times Brasil: PIB estagnado e menos empregos devem marcar a semana",
+     "url": "https://timesbrasil.com.br/brasil/economia-brasileira/pib-estagnado-e-menos-empregos-devem-marcar-a-semana/"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Economia",
+   "temas": [
+    "Política e história dos EUA",
+    "Juros",
+    "Emprego"
+   ],
+   "historia": "fed-juros",
+   "titulo": "EUA: projeção é de 120 mil vagas em novembro, no último grande dado antes do Fed",
+   "texto": "O relatório de emprego sai na sexta (4), depois de 165 mil vagas em outubro, bem acima do esperado. Antes, saem o índice industrial ISM e as vagas abertas (JOLTS) na terça; o mercado discute se o Fed sobe os juros em 0,25 ou 0,50 ponto em dezembro.",
+   "fontes": [
+    {
+     "titulo": "Times Brasil: PIB estagnado e menos empregos devem marcar a semana",
+     "url": "https://timesbrasil.com.br/brasil/economia-brasileira/pib-estagnado-e-menos-empregos-devem-marcar-a-semana/"
+    },
+    {
+     "titulo": "InfoMoney: Calendário econômico da semana",
+     "url": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Suprema Corte",
+    "Armas"
+   ],
+   "historia": "suprema-corte-armas",
+   "titulo": "Suprema Corte ouve na quarta o caso sobre proibição de fuzis estilo AR-15",
+   "texto": "O caso Khaya v. Cook County questiona a proibição desse tipo de arma no condado de Cook (Chicago); a Corte também olha uma lei de Connecticut, e o governo Trump apoia quem contesta as proibições. Pode ser a decisão sobre a Segunda Emenda mais importante desde 2022.",
+   "fontes": [
+    {
+     "titulo": "SCOTUSblog: Heading into the Thanksgiving break",
+     "url": "https://www.scotusblog.com/2026/11/heading-into-the-thanksgiving-break/"
+    },
+    {
+     "titulo": "Washington Examiner via KhanList: December oral argument schedule",
+     "url": "https://khanlist.com/story/supreme-court-returns-from-thanksgiving-with-busy-december-c04ce28b"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso"
+   ],
+   "historia": "orcamento-shutdown-dezembro",
+   "titulo": "Trump volta a Washington, e republicanos correm para aprovar projetos antes de perder o Congresso em janeiro",
+   "texto": "Com os democratas assumindo as duas Casas em janeiro, a maioria republicana tenta fechar sua agenda na sessão de fim de mandato, que tem o prazo do orçamento de 11/12. Os projetos específicos ainda não foram detalhados.",
+   "fontes": [
+    {
+     "titulo": "Tippah News (com The Hill): Trump returns to White House as Republicans press lame-duck agenda",
+     "url": "https://tippahnews.com/national-news/trump-returns-to-white-house-as-republicans-press-lame-duck-agenda/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Nova York"
+   ],
+   "historia": "ia-escritorios-manhattan",
+   "titulo": "Empresas de IA ficaram com mais de 8% dos novos aluguéis de escritório em Manhattan",
+   "texto": "Segundo o New York Times, o setor respondeu por mais de 8% da nova área alugada no primeiro semestre de 2026, puxado por empresas como a Perplexity. Li só o resumo da matéria.",
+   "fontes": [
+    {
+     "titulo": "NYT: AI offices in NYC",
+     "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Chips",
+    "Comércio"
+   ],
+   "historia": "chips-coreia-tarifa",
+   "titulo": "Presidente da Coreia do Sul defende apoio estatal a chips depois de ameaça de tarifa dos EUA",
+   "texto": "Lee Jae-myung respondeu ao aviso americano de elevar tarifas sobre semicondutores de 15% para 25%, segundo o Korea Times. É mais um capítulo da disputa sobre subsídios à indústria de chips entre aliados dos EUA; li só o resumo.",
+   "fontes": [
+    {
+     "titulo": "Korea Times: President defends state backing for chip industry against US tariff scheme",
+     "url": "https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro"
+   ],
+   "historia": "brasileirao-rebaixamento",
+   "titulo": "Inter vence o Bragantino, mas segue no Z-4; rebaixamento se decide na quarta",
+   "texto": "O Inter ganhou por 1 a 0 e tem 41 pontos, como o Grêmio, que perdeu para o Corinthians por 3 a 1; Botafogo (43) é o primeiro fora da zona. Chapecoense e Remo já caíram, e na última rodada, quarta (2), o Inter visita o Cruzeiro, o Grêmio recebe o Mirassol e o Botafogo vai à Vila Belmiro.",
+   "fontes": [
+    {
+     "titulo": "TV Sim Brasil: Internacional vence o Bragantino, mas segue no Z-4",
+     "url": "https://tvsimbrasil.com.br/rs/porto-alegre/esportes/noticia/2026/11/29/internacional-vence-bragantino-segue-z4-brasileirao"
+    },
+    {
+     "titulo": "O Liberal/Estadão Conteúdo: Como fica a briga contra o rebaixamento",
+     "url": "https://www.oliberal.com/esportes/como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileirao-2026-1.1199610"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Prêmios",
+    "Nova York"
+   ],
+   "historia": "gotham-awards-2026",
+   "titulo": "Gotham Awards abrem a temporada de prêmios hoje em Nova York",
+   "texto": "'The Invite', 'All of a Sudden', de Ryusuke Hamaguchi, 'Clarissa', 'Possible Love' e 'La Gradiva' lideram com quatro indicações cada. O prêmio do cinema independente costuma indicar quem ganha força rumo ao Oscar.",
+   "fontes": [
+    {
+     "titulo": "TheWrap: Gotham Awards 2026 nominations",
+     "url": "https://thewrap.com/industry-news/awards/gotham-awards-2026-nominations/"
+    },
+    {
+     "titulo": "AwardsWatch: Gotham reveals dates for 2026 awards",
+     "url": "https://awardswatch.com/gotham-film-institute-reveals-dates-for-2026-film-and-television-awards/"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Bilheteria"
+   ],
+   "historia": "bilheteria-acao-de-gracas",
+   "titulo": "'Jogos Vorazes' fecha o feriado na liderança, e 'Hexed' vira prejuízo para a Disney",
+   "texto": "O novo 'Jogos Vorazes' fez US$ 56,7 milhões no fim de semana e passa de US$ 419 milhões no mundo; 'Hexed' estreou com US$ 20 milhões nos EUA e US$ 57 milhões globais, para um orçamento de US$ 200 milhões. Os números são estimativas do The Numbers.",
+   "fontes": [
+    {
+     "titulo": "Awards Radar: Box Office Report for the Week of November 29",
+     "url": "https://awardsradar.com/2026/11/29/box-office-report-november-29/"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde",
+    "Neurociência"
+   ],
+   "historia": "alzheimer-sinais",
+   "titulo": "Perda de flexibilidade mental pode vir antes da perda de memória no Alzheimer, sugere estudo em camundongos",
+   "texto": "Pesquisadores da Texas A&M viram que animais com modelo da doença não conseguiam mudar de estratégia quando a regra mudava, embora a memória espacial estivesse normal; acalmar um circuito hiperativo entre córtex pré-frontal e estriado reduziu a proteína beta-amiloide. O estudo, na Nature Communications, ainda precisa ser testado em humanos.",
+   "fontes": [
+    {
+     "titulo": "ScienceDaily/Texas A&M: Memory loss may not be the first warning sign of Alzheimer's",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Evolução humana",
+    "Arqueologia"
+   ],
+   "historia": "souvenirs-pre-historia",
+   "titulo": "Pedras 'de lembrança' de 500 mil anos podem ter ajudado a formar a memória autobiográfica, propõem cientistas",
+   "texto": "Pesquisadores da Universidade de Tel Aviv reuniram achados em Israel, como seixos coloridos na caverna de Qesem, e propõem que guardar objetos ajudou humanos antigos a lembrar o próprio passado. É uma hipótese, não uma prova, publicada na Evolutionary Anthropology.",
+   "fontes": [
+    {
+     "titulo": "ScienceDaily/Tel Aviv University: Early humans collected strange stones 500,000 years ago",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "ONU"
+   ],
+   "historia": "sucessao-secretario-geral-onu",
+   "titulo": "Conselho de Segurança faz hoje a 10ª votação para secretário-geral e iguala o recorde de 1996",
+   "texto": "A votação está marcada para as 15h de Nova York. Na 9ª rodada, Rebeca Grynspan (Costa Rica) teve 10 votos de incentivo e 4 contra, mas dois membros permanentes se opõem; Rafael Grossi (Argentina) ficou em segundo, com 8 a 6. Os resultados não são oficiais, mas costumam vazar logo depois.",
+   "fontes": [
+    {
+     "titulo": "Security Council Report: Tenth straw poll on UN Secretary-General candidates",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/11/tenth-security-council-straw-poll-on-un-secretary-general-candidates.php"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Moradia"
+   ],
+   "historia": "congelamento-aluguel-nyc",
+   "titulo": "Juiz mantém o congelamento de aluguéis de Mamdani para 1 milhão de apartamentos",
+   "texto": "O juiz Brendan Lantry rejeitou a ação de proprietários que acusavam o prefeito de interferir no Rent Guidelines Board: viu a troca de mensagens como 'preocupante', mas não como prova de que Mamdani ditou a decisão. Os advogados dos proprietários estudam recorrer.",
+   "fontes": [
+    {
+     "titulo": "Insurance Journal/Bloomberg: Judge Clears New York Rent Freeze Backed by Mayor Mamdani",
+     "url": "https://www.insurancejournal.com/news/east/2026/11/30/893871.htm"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Como a Espanha escolhe o primeiro-ministro: a votação de investidura",
+  "texto": "Na Espanha, ganhar a eleição não basta. Depois de ouvir os partidos, o rei indica um candidato, que precisa do voto da maioria absoluta do Congresso (176 de 350) na primeira votação, ou de mais 'sim' que 'não' numa segunda, 48 horas depois. Se ninguém for aprovado em dois meses, há nova eleição. É por isso que a pergunta agora não é se Feijóo governa, mas em que termos o Vox o apoia: dentro do governo, com ministérios, ou de fora, só com votos.",
+  "fontes": [
+   {
+    "titulo": "BOE: Constituição Espanhola, art. 99",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm nota ou destaque hoje. Sem atualizações: o ebola não teve boletim novo depois do último (12.021 casos), e a eleição brasileira terminou em 25/10. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido. Pelas avaliações, priorizei geopolítica com consequência (Espanha, petróleo), imigração na Justiça e tecnologia; Israel e Gaza ficaram de fora. Avisos: o número de participação na Espanha diverge entre fontes; a reação de Trump e Meloni vem só da manchete da CNBC; os incidentes com minas em Ormuz são alegações das partes; as notas da NYT sobre escritórios de IA e do Korea Times vêm de resumos; as projeções econômicas são de bancos e consultorias. CNN, CNBC, US News, Washington Times, TechRepublic e CyberScoop bloquearam ou falharam no acesso.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-11-30T12:02:27+00:00"
+}
