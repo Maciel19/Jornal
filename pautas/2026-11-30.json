@@ -1,0 +1,359 @@
+{
+ "semana": "2026-11-30",
+ "geradoEm": "2026-11-30T11:41:50+00:00",
+ "topicos": [
+  {
+   "id": "p1",
+   "secao": "Mundo",
+   "titulo": "A direita volta ao poder na Espanha: os números da eleição que tirou Pedro Sánchez",
+   "gancho": "A Espanha votou no domingo (29) e o PP venceu, com o Vox somando a maioria. É a primeira troca de governo em oito anos num dos maiores parceiros europeus do Brasil, e o assunto do dia na política internacional.",
+   "slides": [
+    {
+     "titulo": "Sánchez perde, e a direita soma maioria na Espanha",
+     "texto": "PP e Vox passam das 176 cadeiras necessárias para governar. Depois de oito anos, o socialista Pedro Sánchez deve deixar o poder. Alberto Núñez Feijóo, do PP, é o favorito para ser o novo premiê."
+    },
+    {
+     "titulo": "O placar",
+     "texto": "Na contagem provisória, o PP fica com 132 a 134 deputados, o PSOE com 116 e o Vox com 52. O Congresso tem 350 cadeiras. Juntos, PP e Vox chegam a cerca de 184 a 186."
+    },
+    {
+     "titulo": "Quem cresceu",
+     "texto": "O Vox foi o maior vencedor: saiu de 33 para 52 cadeiras e teve cerca de 16% dos votos. O PSOE perdeu 5 deputados, e a frente à esquerda do PSOE encolheu de 26 para 10."
+    },
+    {
+     "titulo": "Comparecimento alto",
+     "texto": "Votaram 79,5% dos eleitores, quase 13 pontos a mais que em 2023, segundo a contagem do Ministério do Interior. É uma das maiores participações desde a volta da democracia."
+    },
+    {
+     "titulo": "Por que houve eleição antecipada",
+     "texto": "Sánchez convocou a votação em outubro, depois que a direita derrubou suas medidas para a moradia no Parlamento. Habitação, imigração, custo de vida e casos de corrupção ligados ao governo dominaram a campanha."
+    },
+    {
+     "titulo": "O que disseram",
+     "texto": "Feijóo prometeu governar 'para todos'. Sánchez falou em 'dia triste' e ligou para parabenizar o rival. Santiago Abascal, do Vox, comemorou. Trump e Giorgia Meloni saudaram o resultado; Von der Leyen parabenizou Feijóo."
+    },
+    {
+     "titulo": "E agora",
+     "texto": "O novo Parlamento se instala em até 25 dias. O rei consulta os partidos e indica um candidato, que precisa de 176 votos na primeira votação. A dúvida é se o Vox entra no governo ou só apoia de fora."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "AP/PBS NewsHour, Al Jazeera/Reuters, Catalan News, Ministério do Interior da Espanha (contagem provisória). Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "A Espanha mudou de lado. Na eleição de domingo (29), o Partido Popular venceu e, somado ao Vox, passou da maioria de 176 cadeiras no Congresso. Pedro Sánchez, no poder desde 2018, reconheceu a derrota. O Vox foi o partido que mais cresceu: de 33 para 52 deputados. O comparecimento, perto de 80%, foi um dos mais altos da história democrática do país. A campanha girou em torno de moradia, imigração e custo de vida. Agora começa a negociação: Feijóo precisa decidir se governa em coalizão com o Vox ou com apoio externo. Os números ainda são provisórios até a apuração oficial. Para você, o que mais pesou no resultado: a crise de moradia, a imigração ou o desgaste de oito anos de governo?",
+   "hashtags": [
+    "#Espanha",
+    "#EleiçõesEspanha",
+    "#PedroSánchez",
+    "#Feijóo",
+    "#Europa",
+    "#PolíticaInternacional",
+    "#AtlasDiário"
+   ],
+   "visual": "Capa com a bandeira da Espanha. Slide 2: gráfico de hemiciclo (meia-lua) com PP, PSOE, Vox e outros, marcando a linha de 176. Slide 3: barras comparando 2023 x 2026 para PP, PSOE e Vox. Fotos de Feijóo e Sánchez de agência (AP/Reuters/EFE) com crédito, ou retratos oficiais do Congreso de los Diputados / Wikimedia Commons.",
+   "fontes": [
+    {
+     "titulo": "PBS NewsHour (AP): Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
+     "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
+    },
+    {
+     "titulo": "Al Jazeera: Spanish PM Sanchez concedes defeat as right-wing parties win election",
+     "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority"
+    },
+    {
+     "titulo": "Catalan News: Spanish election results: right-wing bloc win Congress majority",
+     "url": "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026"
+    },
+    {
+     "titulo": "CNN: Conservatives win Spain's election but need far right to govern",
+     "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "secao": "Mundo",
+   "titulo": "Entenda o bloqueio de Ormuz: por que o estreito segue fechado nove meses depois do início da guerra com o Irã",
+   "gancho": "O Irã repetiu no fim de semana que não vai reabrir Ormuz, e os EUA inutilizaram mais um navio que tentava furar o bloqueio. O petróleo voltou a subir. É a hora de explicar o impasse do começo.",
+   "slides": [
+    {
+     "titulo": "Ormuz: o impasse que segura o petróleo do mundo",
+     "texto": "Nove meses após o início da guerra, o Irã diz que o estreito segue fechado e os EUA mantêm o bloqueio aos portos iranianos. Entenda como se chegou aqui."
+    },
+    {
+     "titulo": "Por que Ormuz importa",
+     "texto": "Antes da guerra, cerca de um quinto do petróleo transportado por mar no mundo passava por esse corredor entre o Irã e Omã, além de boa parte do gás natural liquefeito do Catar."
+    },
+    {
+     "titulo": "Como começou",
+     "texto": "Em 28 de fevereiro, EUA e Israel atacaram o Irã, e o líder supremo Ali Khamenei foi morto. Teerã respondeu com mísseis e drones contra Israel, bases americanas e países do Golfo, e passou a restringir o estreito."
+    },
+    {
+     "titulo": "Dois bloqueios",
+     "texto": "O Irã controla a passagem pelo estreito. Os EUA, desde abril, bloqueiam navios que entram ou saem de portos iranianos. Um memorando de junho suspendeu o bloqueio, mas ele voltou em julho."
+    },
+    {
+     "titulo": "Os números",
+     "texto": "O Brent passou de US$ 100 em março e fechou a semana passada perto de US$ 97. O fluxo por Ormuz está em cerca de 54% do nível pré-guerra. Os EUA dizem ter desviado 158 navios desde julho."
+    },
+    {
+     "titulo": "O que cada lado quer",
+     "texto": "Teerã exige o fim do bloqueio, alívio de sanções, liberação de ativos e o fim da guerra em todas as frentes. Washington quer passagem livre garantida e o programa nuclear na mesa. Cada um espera o outro ceder primeiro."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Catar e Paquistão seguem como mediadores, sem avanço. No Congresso americano, o dinheiro da guerra entrou na briga do orçamento que vence em 11 de dezembro. Alegações dos dois lados sobre minas e ataques nem sempre são confirmadas."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "ABC News, Reuters (via gCaptain), AFP (via RTÉ), Iran International, The National. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Por que o petróleo não para de oscilar? Boa parte da resposta está em Ormuz, um estreito entre o Irã e Omã por onde passava cerca de um quinto do petróleo transportado por mar. Desde a guerra iniciada em fevereiro, o Irã restringe a passagem, e os EUA bloqueiam os portos iranianos. No fim de semana, Teerã disse que não reabre o estreito sem que suas condições sejam atendidas, e Washington inutilizou mais um navio que saía do Irã. Catar e Paquistão tentam mediar, mas cada lado exige que o outro dê o primeiro passo. Parte das informações sobre minas e ataques vem de um só lado e não tem confirmação independente. Na sua opinião, o que pode destravar essa negociação?",
+   "hashtags": [
+    "#Irã",
+    "#EstreitoDeOrmuz",
+    "#Petróleo",
+    "#Geopolítica",
+    "#OrienteMédio",
+    "#EUA",
+    "#AtlasDiário"
+   ],
+   "visual": "Mapa do Golfo Pérsico com o Estreito de Ormuz destacado, Bandar Abbas, Omã e a rota dos petroleiros (base Natural Earth, domínio público). Linha do tempo simples (fev, abr, jun, jul, nov). Gráfico de barras com o fluxo em Ormuz (100% antes x 54% agora) e o Brent acima de US$ 100 em março x US$ 97 agora. Foto de navio da Marinha dos EUA do DVIDS/CENTCOM, com crédito.",
+   "fontes": [
+    {
+     "titulo": "ABC News: IRGC Navy claims tankers hit mines in Strait of Hormuz (ao vivo)",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+    },
+    {
+     "titulo": "gCaptain (Reuters): US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+     "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+    },
+    {
+     "titulo": "RTÉ (AFP): US military says it fired on ship violating Iran blockade",
+     "url": "https://www.rte.ie/news/middle-east/2026/1128/1600973-us-military-iran/"
+    },
+    {
+     "titulo": "Iran International: Strait of Hormuz will remain closed, Iran's navy chief says",
+     "url": "https://www.iranintl.com/en/202611298145"
+    },
+    {
+     "titulo": "The National: Oil set to post weekly gain as Middle East attacks stoke supply concerns",
+     "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "secao": "EUA",
+   "titulo": "Shutdown ou dinheiro para a guerra? O impasse do orçamento dos EUA que vence em 11 de dezembro",
+   "gancho": "O governo americano fica sem verba no dia 11 e o Congresso volta do feriado nesta semana com a guerra no Irã no centro da briga. Na terça (1º), os democratas do Senado ainda escolhem seu líder.",
+   "slides": [
+    {
+     "titulo": "EUA podem parar de novo, por causa da guerra",
+     "texto": "O dinheiro do governo americano acaba em 11 de dezembro. Para aprovar mais verba, o Congresso precisa decidir o que fazer com os gastos da guerra contra o Irã."
+    },
+    {
+     "titulo": "O que está em jogo",
+     "texto": "Sem acordo, começa uma paralisação parcial do governo, a quarta do segundo mandato de Trump. No Senado, qualquer pacote precisa de 60 votos, o que obriga republicanos a negociar com democratas."
+    },
+    {
+     "titulo": "O pedido de Trump",
+     "texto": "A Casa Branca quer US$ 350 bilhões a mais para o Pentágono. O projeto de defesa negociado no Senado, de US$ 1,1 trilhão, inclui só US$ 69 bilhões desse pedido, segundo a Reuters."
+    },
+    {
+     "titulo": "Os republicanos",
+     "texto": "O líder John Thune diz que um shutdown seria 'um erro colossal' e se diz aberto a opções. Susan Collins estuda repor munições, mas barrar novas ofensivas contra o Irã sem autorização do Congresso."
+    },
+    {
+     "titulo": "Os democratas",
+     "texto": "Há divisão. Uns querem cortar a verba da guerra mesmo com risco de shutdown. Outros, como Rosa DeLauro, dizem que parar o governo não para a guerra. Peter Welch resumiu: não querem financiar a guerra nem fechar o governo."
+    },
+    {
+     "titulo": "O relógio de janeiro",
+     "texto": "Em 3 de janeiro, os democratas assumem as duas casas do Congresso. Trump disse que a guerra está financiada até o fim de janeiro. Se nada passar agora, o Pentágono terá de pedir dinheiro ao novo Congresso."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Terça (1º): democratas do Senado votam entre Chuck Schumer e Chris Van Hollen para liderar a bancada. Até 11/12: votação de um orçamento provisório. Cenários: acordo com limites à guerra, verba sem limites ou paralisação."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Reuters (via Times of Israel), Washington Post, Scripps News, The Fiscal Times, New York Post (via Israel Hayom). Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "O governo dos EUA tem dinheiro até 11 de dezembro. Para evitar uma nova paralisação, o Congresso precisa aprovar mais verba, e a guerra contra o Irã virou o centro da negociação. Trump pede US$ 350 bilhões a mais para o Pentágono. Republicanos do Senado admitem limitar a verba da guerra para fechar um acordo, e os democratas estão divididos entre cortar o dinheiro do conflito e evitar o shutdown. Em 3 de janeiro, os democratas assumem as duas casas, o que muda o equilíbrio de forças. Nesta terça, ainda escolhem quem vai liderar a bancada no Senado. Para você, o Congresso deve usar o orçamento para limitar uma guerra, ou essa discussão deveria ser separada?",
+   "hashtags": [
+    "#EUA",
+    "#Shutdown",
+    "#CongressoAmericano",
+    "#Trump",
+    "#Irã",
+    "#PolíticaAmericana",
+    "#AtlasDiário"
+   ],
+   "visual": "Foto do Capitólio (Architect of the Capitol ou Wikimedia Commons, domínio público). Contagem regressiva '11/12' na capa. Gráfico simples comparando US$ 350 bi pedidos x US$ 69 bi no projeto do Senado. Linha do tempo: 1º/12, 11/12, 3/1, fim de janeiro. Retratos oficiais do Senado de Thune, Collins, Schumer e Van Hollen (domínio público).",
+   "fontes": [
+    {
+     "titulo": "Times of Israel (Reuters): Congress struggles to avert US gov't shutdown as Iran war divides lawmakers",
+     "url": "https://www.timesofisrael.com/congress-struggles-to-avert-us-shutdown-as-iran-war-divides-lawmakers/"
+    },
+    {
+     "titulo": "Washington Post: Senate GOP leaders signal openness to cutting off Iran war funding",
+     "url": "https://www.washingtonpost.com/business/2026/11/23/senate-gop-leaders-signal-openness-cutting-off-iran-war-funding/"
+    },
+    {
+     "titulo": "Scripps News: Iran war funding fight raises threat of December government shutdown",
+     "url": "https://www.scrippsnews.com/politics/congress/iran-war-funding-fight-raises-threat-of-december-government-shutdown"
+    },
+    {
+     "titulo": "The Fiscal Times: Iran War Funding in Dispute as Congress Races to Avoid Shutdown",
+     "url": "https://www.thefiscaltimes.com/newsletter/20261123-Iran-War-Funding-Dispute-Congress-Races-Avoid-Shutdown"
+    },
+    {
+     "titulo": "Israel Hayom: Trump says Iran war is funded through January",
+     "url": "https://www.israelhayom.com/2026/11/25/trump-iran-war-funded-january/"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "secao": "Brasil",
+   "titulo": "Tarifa sobre os aviões da Embraer: o que os EUA propõem contra o Brasil e mais 14 economias",
+   "gancho": "Os EUA propuseram na semana passada uma nova rodada de tarifas que, pela primeira vez, atinge os aviões da Embraer. O governo Lula chamou a medida de inaceitável, e as audiências em Washington começam em janeiro.",
+   "slides": [
+    {
+     "titulo": "EUA miram a Embraer em nova rodada de tarifas",
+     "texto": "Washington propôs taxar 14 economias por 'excesso de capacidade' industrial. O Brasil ganhou uma proposta à parte: 10% sobre aviões prontos, hoje isentos, e alta no açúcar fora da cota."
+    },
+    {
+     "titulo": "O que foi anunciado",
+     "texto": "Em 25 de novembro, o representante comercial Jamieson Greer concluiu investigações abertas com base na Seção 301, lei comercial que exige apurar caso a caso. México e Noruega seguem sob análise."
+    },
+    {
+     "titulo": "Quem paga quanto",
+     "texto": "China e Vietnã: 20%. Camboja, Indonésia, Malásia, Tailândia e Bangladesh: 18%. Índia: 17%. UE, Japão, Coreia do Sul, Taiwan e Suíça: até 15%. Singapura: 10%. Brasil: 10% sobre aviões."
+    },
+    {
+     "titulo": "Por que a Seção 301",
+     "texto": "Em fevereiro, a Suprema Corte derrubou as tarifas globais que Trump impôs com poderes de emergência. A Seção 301 virou o caminho alternativo. No caso brasileiro, os EUA citam desmatamento ilegal, o Pix e regras de comércio digital."
+    },
+    {
+     "titulo": "O que diz cada lado",
+     "texto": "Greer diz que as tarifas 'nivelam o jogo'. O governo Lula chamou a ação de inaceitável, disse que não cederá e não descartou reciprocidade nem a OMC. A Embraer defende tarifa zero no setor aéreo mundial."
+    },
+    {
+     "titulo": "As outras reações",
+     "texto": "A China diz que o excesso de capacidade é pretexto para protecionismo. A União Europeia rejeita a ideia de que seja fonte de superprodução. O Japão nega o problema."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "As tarifas ainda são propostas. Há consulta pública e audiências em Washington em janeiro, e a aplicação não deve vir antes disso. O Itamaraty já recebeu o presidente da Embraer para discutir a resposta."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Reuters (via Yahoo Finance), AP (via Scripps News), Korea Times, EUalive. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Os aviões da Embraer, uma das empresas mais conhecidas do Brasil no exterior, entraram na mira de Washington. Na nova rodada de tarifas proposta pelos EUA contra 14 economias, o Brasil recebeu uma proposta separada: 10% sobre aviões prontos, que hoje entram sem tarifa, e alta no açúcar fora da cota. O governo americano usa a Seção 301, que exige investigação, depois que a Suprema Corte derrubou as tarifas de emergência de Trump em fevereiro. O governo Lula chamou a medida de inaceitável e não descarta resposta. Nada está valendo ainda: há audiências públicas em janeiro. A Embraer exporta boa parte dos jatos regionais para companhias americanas. Na sua visão, o Brasil deve retaliar ou apostar na negociação?",
+   "hashtags": [
+    "#Embraer",
+    "#Tarifas",
+    "#ComércioExterior",
+    "#BrasilEUA",
+    "#Economia",
+    "#Itamaraty",
+    "#AtlasDiário"
+   ],
+   "visual": "Bandeiras do Brasil e dos EUA na capa. Foto de um jato E-Jet do acervo de imprensa da Embraer (com crédito) ou da Wikimedia Commons com licença livre. Slide 3: tabela ou mapa-múndi colorido com as alíquotas por país. Linha do tempo: fev (Suprema Corte), 25/11 (proposta), janeiro (audiências).",
+   "fontes": [
+    {
+     "titulo": "Yahoo Finance (Reuters): Trump unveils new tariffs over excess industrial capacity",
+     "url": "https://finance.yahoo.com/economy/policy/articles/us-proposes-tariffs-14-trading-131826582.html"
+    },
+    {
+     "titulo": "Scripps News (AP): US to hike tariffs on China, EU, Brazil and others over subsidized factories",
+     "url": "https://www.scrippsnews.com/politics/economy/us-to-hike-tariffs-on-china-eu-brazil-and-others-over-subsidized-factories"
+    },
+    {
+     "titulo": "Korea Times: US proposes tariffs over excess production, retains 15% cap for Korea, Japan, EU",
+     "url": "https://www.koreatimes.co.kr/world/20261126/us-proposes-tariffs-over-excess-production-retains-15-cap-for-korea-japan-eu"
+    },
+    {
+     "titulo": "EUalive: U.S. proposes new Section 301 tariffs on EU and 13 other partners over manufacturing overcapacity",
+     "url": "https://eualive.net/u-s-proposes-new-section-301-tariffs-on-eu-and-13-other-partners-over-manufacturing-overcapacity/"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "secao": "Tecnologia",
+   "titulo": "Jensen Huang no Senado: o que o chefe da Nvidia terá de explicar na quinta (3)",
+   "gancho": "O CEO da empresa que fabrica os chips da IA depõe nesta semana no Congresso, na terça a portas fechadas e na quinta em sessão pública. É o capítulo da semana na disputa entre EUA e China por chips.",
+   "slides": [
+    {
+     "titulo": "O chefe da Nvidia vai ao Senado",
+     "texto": "Jensen Huang depõe publicamente na Comissão Bancária do Senado nesta quinta (3). O tema oficial é o controle das exportações de chips. Na terça (1º), ele fala a três comissões da Câmara, a portas fechadas."
+    },
+    {
+     "titulo": "Saída e volta em 11 dias",
+     "texto": "Huang renunciou em 12 de novembro após reportagens sobre sua vida pessoal, uma delas envolvendo uma mulher que o governo suspeita trabalhar para a China. Em 23 de novembro, o conselho o reconduziu por unanimidade."
+    },
+    {
+     "titulo": "O papel de Trump",
+     "texto": "Trump disse ter convencido o conselho a devolver o cargo a Huang. A Nvidia afirma ter recebido garantias do governo de que não havia risco à segurança nacional. O procurador-geral não confirmou se houve investigação."
+    },
+    {
+     "titulo": "O caso Megaspeed",
+     "texto": "A Megaspeed, de Singapura, é investigada desde 2024 por suspeita de levar chips da Nvidia à China, driblando restrições. A empresa nega. Na semana passada, o governo a colocou na lista negra de exportação."
+    },
+    {
+     "titulo": "Os chips no Sudeste Asiático",
+     "texto": "Segundo o Financial Times, a Nvidia mandou suspender envios de servidores de IA para Malásia, Singapura, Tailândia e Indonésia. Uma nova regra exige que provedores de nuvem provem que clientes finais não são entidades restritas."
+    },
+    {
+     "titulo": "O que os senadores querem saber",
+     "texto": "Elizabeth Warren diz que a Nvidia ainda deve respostas sobre o cumprimento das regras de exportação e quer saber o que o governo disse ao conselho. A Nvidia criou um comitê interno de compliance."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Projetos como o Chip Security Act, que obriga rastrear chips vendidos ao exterior, podem entrar no pacote anual de defesa votado em dezembro. A audiência deve mexer com as ações da empresa."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "TechCrunch, Engadget, Financial Times, Bloomberg, Al Jazeera, Axios. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "A empresa que fabrica os chips por trás da inteligência artificial está no centro de uma investigação no Congresso dos EUA. Jensen Huang, CEO da Nvidia, deixou o cargo em 12 de novembro e voltou onze dias depois, com apoio público de Trump. Nesta semana, ele presta depoimento à Câmara, a portas fechadas, e ao Senado, em sessão aberta na quinta (3). Os parlamentares querem saber como chips da empresa podem ter chegado à China apesar das restrições americanas, e qual foi o papel do governo na volta dele. A disputa por chips é hoje um dos eixos da rivalidade entre EUA e China. Para você, governos devem controlar para quem empresas privadas vendem tecnologia de IA?",
+   "hashtags": [
+    "#Nvidia",
+    "#JensenHuang",
+    "#InteligênciaArtificial",
+    "#Chips",
+    "#EUAChina",
+    "#Tecnologia",
+    "#AtlasDiário"
+   ],
+   "visual": "Foto de Jensen Huang de agência (AP/Reuters) com crédito ou Wikimedia Commons com licença livre. Foto do Capitólio ou da sala do Senate Banking Committee (domínio público). Linha do tempo: 12/11 renúncia, 23/11 volta, 1º/12 Câmara, 3/12 Senado. Mapa do Sudeste Asiático marcando Malásia, Singapura, Tailândia e Indonésia.",
+   "fontes": [
+    {
+     "titulo": "TechCrunch: Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
+     "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
+    },
+    {
+     "titulo": "Engadget: NVIDIA's Jensen Huang will testify publicly before senators on December 3",
+     "url": "https://www.engadget.com/2325655/nvidia-jensen-huang-will-testify-publlicly-before-senators-on-december-3/"
+    },
+    {
+     "titulo": "Al Jazeera: Todd Blanche declines to confirm if Nvidia's Jensen Huang was investigated",
+     "url": "https://www.aljazeera.com/news/2026/11/24/todd-blanche-declines-to-confirm-if-nvidias-jensen-huang-was-investigated"
+    },
+    {
+     "titulo": "Axios: Nvidia's Jensen Huang to testify in Congress",
+     "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+    }
+   ]
+  }
+ ]
+}
