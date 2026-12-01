@@ -1,0 +1,470 @@
+{
+ "data": "2026-12-01",
+ "manchete": "Anthropic adia seu próximo modelo e, com a OpenAI, pede freio à IA de fronteira; Zelensky aceita cessar-fogo na linha de frente, e Trump vê avanço",
+ "abertura": "O dia começa com duas apostas de contenção: as maiores empresas de IA pedem regras para desacelerar a própria corrida, e a Ucrânia oferece congelar a guerra onde ela está. No Brasil, o emprego formal quase parou em outubro, e o PIB de quarta pode confirmar a primeira queda trimestral desde 2021.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "Mortes pelo ebola passam de 6 mil, e agentes de saúde voltam a ser atacados em Beni",
+   "texto": "O Ministério da Saúde do Congo contabiliza 12.254 casos e pelo menos 6.025 mortes desde meados de maio, em oito províncias. No domingo, jovens perseguiram veículos da resposta ao ebola e apedrejaram um centro de saúde em Beni, e os combates em Ituri seguem bloqueando as equipes. Os números são do governo congolês; o último boletim da OMS é de outubro.",
+   "fontes": [
+    {
+     "titulo": "STAT/AP: Deaths in Congo's Ebola outbreak reach 6,000 as health workers endure attacks",
+     "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/"
+    },
+    {
+     "titulo": "Al Jazeera: Ebola deaths surpass 6,000 in DR Congo's worst outbreak",
+     "url": "https://www.aljazeera.com/amp/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "EUA",
+    "China"
+   ],
+   "historia": "ia-ritmo-fronteira",
+   "titulo": "Anthropic adia o treino do próximo modelo e pede que o governo possa pausar a IA avançada; OpenAI ecoa o apelo",
+   "oque": "Na segunda (30), Dario Amodei anunciou que o pré-treino do próximo modelo da Anthropic passa de novembro para janeiro, um atraso de pelo menos seis semanas que pode ser prorrogado. Ele disse que nenhum incidente motivou a decisão. No mesmo dia, Sam Altman e Greg Brockman publicaram um texto defendendo 'limites para o quão capaz a superinteligência pode ficar em relação às pessoas'.",
+   "contexto": "No ensaio 'We Must Pace the Frontier, Part 2', Amodei pede avaliações de risco obrigatórias, avaliadores externos dentro das empresas, poder do governo para suspender temporariamente o desenvolvimento de IA avançada e uma pausa de 60 a 90 dias no uso dos modelos mais novos para treinar os seguintes. Ele também apoia três projetos de controle de exportação de chips, incluindo 18 meses de proibição de vendas de Blackwell à China, que parlamentares querem anexar à lei de defesa (NDAA) de fim de ano. O movimento dá sequência ao rascunho de lei que a Anthropic levou ao Congresso em outubro e acontece cerca de duas semanas depois do IPO da empresa; a ação subiu mais de 10% no dia.",
+   "lados": "Os defensores veem a primeira vez em que líderes do setor aceitam frear o próprio ritmo e dar ao Estado um 'botão de pausa'. O TechCrunch observa que a OpenAI acompanhou o apelo sem detalhar propostas. Críticos da regulação costumam argumentar que regras assim podem proteger quem já está na frente e atrasar os EUA diante da China; esse argumento não apareceu diretamente nas reportagens de hoje.",
+   "proximo": "Observar se os projetos de chips entram na NDAA antes de os republicanos perderem o Congresso em janeiro, e se outras empresas, como Google e Meta, aderem. A Reuters relata, com três fontes, um anúncio da Anthropic sobre criptografia pós-quântica, ainda não confirmado.",
+   "fontes": [
+    {
+     "titulo": "Insurance Journal/Bloomberg: Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
+    },
+    {
+     "titulo": "TechCrunch: OpenAI echoes Anthropic's call to pace AI, minus the details",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia",
+    "EUA"
+   ],
+   "historia": "guerra-ucrania",
+   "titulo": "Zelensky aceita cessar-fogo na linha de frente atual, e Trump chama de 'avanço'",
+   "oque": "Em entrevista à Al Jazeera, Volodymyr Zelensky disse que a Ucrânia está pronta para parar de lutar ao longo da linha de contato e passar às negociações, o que chamou de 'compromisso muito grande'. Perguntado se era um progresso, Donald Trump respondeu: 'Sim, acho que sim'.",
+   "contexto": "Kiev vinha resistindo a arranjos que congelassem a ocupação russa de parte do país; aceitar a linha atual como ponto de parada, sem reconhecê-la como fronteira, segue a lógica de armistícios como o da Coreia. O Kremlin disse no domingo esperar nova rodada de conversas com EUA e Ucrânia até o fim do ano. Zelensky impôs um limite: rejeita um acordo que faça a Ucrânia pagar pela guerra.",
+   "lados": "Para Kiev, congelar a frente é uma concessão grande e depende de garantias. Moscou tem exigido territórios que ainda não controla e não havia respondido à proposta nas fontes consultadas. Trump vê espaço para acordo, mas não disse se convidará Zelensky para o G20.",
+   "proximo": "O G20 em Miami, de 10 a 15 de dezembro, para o qual Putin foi convidado e Zelensky não; Zelensky aceitaria um encontro a três ali. Ele também alertou para novos ataques russos nas próximas noites.",
+   "fontes": [
+    {
+     "titulo": "Meduza: Zelensky says Ukraine is ready for a ceasefire along the front line",
+     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+    },
+    {
+     "titulo": "LB.ua: Trump Calls Zelenskyy's Readiness for Front-Line Ceasefire a Step Forward",
+     "url": "https://en.lb.ua/news/2026/11/30/52182_trump_calls_zelenskyys_readiness.html"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Suprema Corte",
+    "Green card"
+   ],
+   "historia": "suprema-corte-dezembro",
+   "titulo": "Suprema Corte sinaliza que quem perde o asilo perde também o caminho para o green card",
+   "oque": "Na segunda (30), a Corte ouviu Wassily v. Blanche, que decide se uma pessoa que recebeu asilo e depois teve o status encerrado ainda pode pedir residência permanente. Pela leitura do SCOTUSblog e de outros observadores, a maioria tende a dar razão ao governo.",
+   "contexto": "A lei permite que estrangeiros 'que receberam asilo' peçam o green card após um ano; o governo diz que isso vale só para quem ainda tem o status. A questão atinge milhares de pessoas, sem número exato divulgado, e chega quando o asilo quase deixou de existir na prática: a taxa de negação chegou a 94% em junho, segundo o TRAC, e a proibição de asilo na fronteira segue em vigor enquanto a Justiça a analisa.",
+   "lados": "Alito disse que o texto 'sugere status atual', e Thomas comparou os imigrantes a um advogado que perdeu a licença. Sotomayor falou em 'sistema fundamentalmente irracional' para cônjuges e filhos, e Jackson questionou os efeitos para refugiados. A advogada do governo, Aimee Brown, admitiu que a regra poderia mudar por regulamento, sem se comprometer com isso.",
+   "proximo": "A decisão deve sair até junho. Em 9 de dezembro, a Corte ouve o caso das deportações para terceiros países; a ação contra a proibição de asilo na fronteira (Mullin v. RAICES) foi aceita, mas só deve ser debatida em 2027.",
+   "fontes": [
+    {
+     "titulo": "SCOTUSblog: Justices appear likely to find that termination of asylum blocks green card access",
+     "url": "https://www.scotusblog.com/2026/11/justices-appear-likely-to-find-that-termination-of-asylum-blocks-green-card-access/"
+    },
+    {
+     "titulo": "Deseret News: Supreme Court conservatives skeptical in asylum green card case",
+     "url": "https://www.deseret.com/politics/2026/11/30/supreme-court-hears-arguments-in-case-that-could-decide-if-thousands-get-green-cards/"
+    },
+    {
+     "titulo": "NPR/KNPR: Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
+     "url": "https://knpr.org/npr/2026-11-27/trump-effectively-ended-asylum-advocates-look-to-the-supreme-court-to-restore-it"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Espanha",
+    "Eleições"
+   ],
+   "historia": "espanha-eleicao-2026",
+   "titulo": "Sánchez deixa a liderança do PSOE e o Parlamento",
+   "texto": "Derrotado no domingo, Pedro Sánchez renunciou ao comando do partido e segue como premiê interino até a posse do sucessor; o PSOE caiu para 116 cadeiras. PP (132) e Vox (52) somam 184 de 350, mas ainda negociam se o Vox entra no governo; o Congresso elege seu presidente em 23/12, e a investidura pode ficar para janeiro.",
+   "fontes": [
+    {
+     "titulo": "PBS/AP: After election loss, Spanish Prime Minister Pedro Sánchez resigns as leader of the Socialist Party",
+     "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Irã",
+    "EUA",
+    "Petróleo"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "EUA destroem barco-drone iraniano que tentava minar Ormuz; Teerã ameaça data centers no Golfo",
+   "texto": "O Centcom diz que um avião americano destruiu no domingo um drone de superfície da Guarda Revolucionária que lançava minas; o UKMTO contou ao menos 28 ataques a navios na região em novembro. Mohsen Rezaei disse à CNN que o Irã pode atingir data centers de empresas americanas no Golfo se a guerra recomeçar; as alegações iranianas de petroleiros atingidos por minas seguem sem confirmação independente.",
+   "fontes": [
+    {
+     "titulo": "Stars and Stripes: US forces destroy Iranian drone boat attempting to lay sea mines in Strait of Hormuz",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-11-29/us-destroys-iranian-drone-laying-mines-hormuz-23617665.html"
+    },
+    {
+     "titulo": "CNN: Iran's top security official vows to inflict 'economic crisis' if US restarts conflict",
+     "url": "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "Direito internacional",
+    "TPI",
+    "Filipinas"
+   ],
+   "historia": "duterte-tpi",
+   "titulo": "Começa no TPI o julgamento de Duterte por crimes contra a humanidade",
+   "texto": "O ex-presidente filipino, de 81 anos, responde por assassinatos ligados à 'guerra às drogas' entre 2011 e 2019; a acusação lista 84 mortes como amostra, e as estimativas do total vão de mais de 6 mil (polícia) a 30 mil (grupos de direitos humanos). A pena máxima é prisão perpétua.",
+   "fontes": [
+    {
+     "titulo": "ABC/AP: Ex-Philippine President Duterte's trial opens at International Criminal Court",
+     "url": "https://abcnews.com/International/wireStory/philippine-president-dutertes-trial-opens-international-criminal-court-138522096"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Mundo",
+   "temas": [
+    "África",
+    "CPLP",
+    "Democracia"
+   ],
+   "historia": "guine-bissau-transicao",
+   "titulo": "União Africana critica adiamento das eleições da Guiné-Bissau para 2028",
+   "texto": "As autoridades de transição moveram as eleições de 6 de dezembro de 2026 para 26 de novembro de 2028. O presidente da Comissão da UA pediu que reconsiderem, com calendário definido e libertação de presos políticos, em coordenação com Cedeao, CPLP e ONU.",
+   "fontes": [
+    {
+     "titulo": "União Africana: Chairperson of the AU Commission expresses deep concern over the postponement of elections in Guinea-Bissau",
+     "url": "https://au.int/en/pressreleases/20261130/auc-chairperson-deep-concern-over-postponement-elections-guinea-bissau"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "ONU",
+   "temas": [
+    "ONU",
+    "Política internacional e geopolítica"
+   ],
+   "historia": "sucessao-secretario-geral-onu",
+   "titulo": "10ª votação iguala o recorde de 1996: Grynspan lidera, mas Nusseibeh ganha terreno",
+   "texto": "Rebeca Grynspan teve 11 votos de incentivo e 4 contrários, com dois vetos de membros permanentes; Lana Nusseibeh, dos Emirados, teve 8 a 5, com só um permanente contra. Os EUA querem acordo até o fim de dezembro, quando Guterres sai, e já falam em opção interina se não houver consenso.",
+   "fontes": [
+    {
+     "titulo": "The National: UAE's Nusseibeh makes gains in race to become next UN leader",
+     "url": "https://thenationalnews.com/news/2026/11/30/un-secretary-general-race-grynspan-stays-ahead-in-10th-straw-poll-and-nusseibeh-gains-veto-power-backing"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "ONU",
+   "temas": [
+    "ONU",
+    "Tráfico de pessoas",
+    "Tecnologia"
+   ],
+   "historia": "unodc-trafico-2026",
+   "titulo": "ONU: tráfico de meninas para exploração sexual cresce, e o recrutamento migra para a internet",
+   "texto": "O relatório global do UNODC mostra alta de mais de 12% nas meninas identificadas como vítimas entre 2022 e 2024, 78% acima de 2019; elas já são 33% das vítimas de exploração sexual. Redes sociais, jogos, apps de namoro e deepfakes viraram ferramentas, e cresce o tráfico de homens para centros de golpes no Sudeste Asiático.",
+   "fontes": [
+    {
+     "titulo": "RTÉ: Traffickers increasingly targeting girls online - UN",
+     "url": "https://www.rte.ie/news/world/2026/1130/1601096-un-report-trafficking/"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso"
+   ],
+   "historia": "senado-democratas-lideranca",
+   "titulo": "Democratas escolhem hoje entre Schumer e Van Hollen, a 10 dias do prazo do orçamento",
+   "texto": "É a primeira disputa pela liderança democrata no Senado em décadas, em votação secreta; o vencedor precisa de 28 votos e deve virar líder da maioria em janeiro. Ao mesmo tempo, o governo fica sem verba depois de 11/12, e a Casa Branca propõe estender o financiamento até 31 de março com recursos para o Golden Dome e o programa Artemis.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Senate Democrats set to select leaders as Van Hollen takes on Schumer",
+     "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/"
+    },
+    {
+     "titulo": "CBS News: Congress returns with short timeline to avoid government shutdown",
+     "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Governo Lula",
+    "Segurança pública"
+   ],
+   "historia": "governo-lula-2027-ministerio",
+   "titulo": "Alckmin vai comandar o novo Ministério da Segurança Pública",
+   "texto": "Lula convidou o vice-presidente para a pasta, recriada após a aprovação da PEC da Segurança, com foco em crime organizado, facções e milícias. É o segundo nome confirmado do quarto mandato, depois de Trabuco, cuja transição na Fazenda com Dario Durigan começa nesta semana.",
+   "fontes": [
+    {
+     "titulo": "Gazeta do Povo: Lula confirma Alckmin como ministro da Segurança Pública",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-confirma-alckmin-como-ministro-da-seguranca-publica/"
+    },
+    {
+     "titulo": "O Povo: Lula anuncia Alckmin como ministro da Segurança Pública",
+     "url": "https://www.opovo.com.br/noticias/mundo/2026/12/01/lula-anuncia-alckmin-como-ministro-da-seguranca-publica.html"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Brasil",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Venezuela",
+    "Diplomacia"
+   ],
+   "historia": "brasil-venezuela",
+   "titulo": "Brasil e Venezuela retomam diálogo e reativam grupo sobre a dívida venezuelana",
+   "texto": "Na primeira reunião de alto nível desde que o Brasil não reconheceu a eleição de 2024, Mauro Vieira e Oliver Blanco acertaram negociar um acordo comercial e cooperação em energia. O valor da dívida diverge: cerca de US$ 1,1 bilhão ligado ao BNDES, segundo o Brasil de Fato, ou mais de US$ 1,8 bilhão, segundo o Metrópoles; sem quitação, empresas brasileiras não têm novo crédito público para exportar à Venezuela.",
+   "fontes": [
+    {
+     "titulo": "Brasil de Fato: Mauro Vieira se reúne com o chanceler venezuelano em Brasília",
+     "url": "https://www.brasildefato.com.br/2026/11/30/divida-com-o-brasil-e-autonomia-frente-aos-eua-mauro-vieira-se-reune-com-o-chanceler-venezuelano-em-brasilia/"
+    },
+    {
+     "titulo": "Metrópoles: Visita de chanceler venezuelano ao Brasil destrava diálogo sobre a dívida",
+     "url": "https://www.metropoles.com/brasil/visita-de-chanceler-venezuelano-a-brasilia-marca-reaproximacao-com-o-brasil"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Economia",
+   "temas": [
+    "Economia Brasil",
+    "Emprego"
+   ],
+   "historia": "economia-brasil-novembro",
+   "titulo": "Caged: só 3.271 vagas formais em outubro, e mercado espera PIB negativo na quarta",
+   "texto": "Foi o saldo mais fraco do ano, com cortes na construção, na indústria e na agropecuária; vários veículos falam no pior outubro desde 2020. Para o PIB do 3º trimestre, a mediana de 63 projeções é queda de 0,2%, que seria a primeira desde 2021, com a Selic em 13,75%.",
+   "fontes": [
+    {
+     "titulo": "Correio Braziliense: Brasil cria 3,2 mil empregos formais em outubro, aponta Caged",
+     "url": "https://www.correiobraziliense.com.br/economia/2026/11/7546809-brasil-cria-32-mil-empregos-formais-em-outubro-aponta-caged.html"
+    },
+    {
+     "titulo": "TV Sim Brasil: Por que o PIB brasileiro deve cair pela 1ª vez desde 2021",
+     "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/por-que-pib-deve-cair-pela-primeira-vez"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Economia",
+   "temas": [
+    "Economia EUA",
+    "Juros",
+    "Mercados"
+   ],
+   "historia": "fed-juros",
+   "titulo": "Wall Street tem o pior novembro desde 2008, e o mercado dá como certa alta de juros do Fed",
+   "texto": "S&P 500 e Nasdaq fecharam o mês com a pior performance para um novembro em 18 anos, apesar da alta de segunda. Os contratos futuros indicam 97% a 99% de chance de o Fed subir os juros para 4,00%–4,25% em 9 de dezembro; o relatório de emprego sai na sexta, com cerca de 90 mil vagas esperadas.",
+   "fontes": [
+    {
+     "titulo": "Yahoo Finance: Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Chips",
+    "China"
+   ],
+   "historia": "nvidia-china-chips",
+   "titulo": "Nvidia passa a rastrear a localização de chips, e Jensen Huang é sabatinado no Congresso",
+   "texto": "A empresa anunciou rastreamento de chips em alguns data centers no exterior e novos responsáveis por conformidade, após o escândalo que levou Huang a renunciar e ser reconduzido em 23/11. Ele tem sessões fechadas na Câmara nesta terça e depoimento público no Comitê Bancário do Senado na quinta (3).",
+   "fontes": [
+    {
+     "titulo": "PBS NewsHour: How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology",
+     "url": "https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Vistos",
+    "Dados"
+   ],
+   "historia": "eb1a-aprovacoes",
+   "titulo": "Aprovação do green card para 'habilidade extraordinária' despenca para 32%",
+   "texto": "Dados do USCIS mostram taxa de cerca de 32% no EB-1A nos três primeiros trimestres do ano fiscal de 2026, contra cerca de 75% no fim do governo Biden. O Washington Post não conseguiu confirmar se houve ordem para endurecer as análises.",
+   "fontes": [
+    {
+     "titulo": "Immigration Analytics (resumo do Washington Post): EB-1A approval rate 32 percent",
+     "url": "https://immigration-analytics.com/2026/11/27/eb-1a-approval-rate-32-percent/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro"
+   ],
+   "historia": "brasileirao-rebaixamento",
+   "titulo": "Cinco clubes brigam contra duas vagas na queda na última rodada, quarta às 21h30",
+   "texto": "Corinthians e Mirassol têm 44 pontos, Botafogo 43, Inter e Grêmio 41; Remo e Chapecoense já caíram. O Inter, que enfrenta o Cruzeiro no Mineirão, precisa vencer e torcer; o Grêmio recebe o Mirassol.",
+   "fontes": [
+    {
+     "titulo": "CNN Brasil: Veja as chances de rebaixamento no Brasileirão após a penúltima rodada",
+     "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/veja-as-chances-de-rebaixamento-no-brasileirao-apos-a-penultima-rodada/"
+    },
+    {
+     "titulo": "A Crítica: Brasileirão chega à última rodada com Grêmio e Inter na zona de rebaixamento",
+     "url": "https://acritica.net/esportes/futebol/brasileirao-chega-a-ultima-rodada-com-gremio-e-inter-na-zona-de-rebaixamento/"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro"
+   ],
+   "historia": "copa-do-brasil-2026",
+   "titulo": "Palmeiras e Grêmio fazem no domingo a primeira final única da Copa do Brasil",
+   "texto": "O jogo será no Mané Garrincha, em Brasília, às 16h de 6 de dezembro; empate leva direto aos pênaltis. O Grêmio pode ser rebaixado na quarta e decidir o título quatro dias depois.",
+   "fontes": [
+    {
+     "titulo": "CBF: Grêmio e Palmeiras decidem Copa do Brasil 2026 no dia 6 de dezembro, às 16h",
+     "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Prêmios"
+   ],
+   "historia": "gotham-awards-2026",
+   "titulo": "'The Invite', de Olivia Wilde, é o melhor filme do Gotham Awards",
+   "texto": "A premiação em Nova York teve empates em várias categorias: John Malkovich e Julianne Moore em atuação principal, e Andrey Zvyagintsev ('Minotaur') e Jane Schoenbrun em direção. Penélope Cruz levou atuação coadjuvante por 'The Invite', e 'Possible Love', de Lee Chang-dong, ganhou roteiro original e dividiu o prêmio internacional.",
+   "fontes": [
+    {
+     "titulo": "Deadline: Gotham Awards 2026 winners list",
+     "url": "https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/"
+    },
+    {
+     "titulo": "Yahoo: The Invite wins Best Feature at 2026 Gotham Awards",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/invite-wins-best-feature-2026-100841754.html"
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Ciência",
+    "Espaço"
+   ],
+   "historia": "meteorito-marte",
+   "titulo": "Meteorito achado no Saara pode ser o mais antigo de Marte já encontrado",
+   "texto": "O Teghaza 001 tem pelo menos 4,1 bilhões de anos e é a única amostra conhecida com material do manto marciano, segundo estudo na Science. Seus isótopos sugerem que água se misturou ao magma na crosta do Marte primitivo.",
+   "fontes": [
+    {
+     "titulo": "Popular Science: Martian meteorite may be oldest ever discovered on Earth",
+     "url": "https://www.popsci.com/science/oldest-martian-meteorite-sahara/"
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Política estadual"
+   ],
+   "historia": "senado-ny-sucessao",
+   "titulo": "Socialistas podem decidir quem sucede Stewart-Cousins no Senado de NY",
+   "texto": "Jamaal Bailey, presidente do Partido Democrata do Bronx, é visto como favorito, e Shelley Mayer, Zellnor Myrie, Jose Serrano e Leroy Comrie também são citados. Um bloco de quatro senadores ligados ao DSA pode definir a votação dos 47 democratas, ainda sem data.",
+   "fontes": [
+    {
+     "titulo": "CBS New York: Replacing Andrea Stewart-Cousins as New York Senate majority leader",
+     "url": "https://www.cbsnews.com/newyork/news/replacing-andrea-stewart-cousins-new-york-senate-majority-leader/"
+    },
+    {
+     "titulo": "Jewish Insider: Democratic socialists and the N.Y. State Senate",
+     "url": "https://jewishinsider.com/2026/12/andrea-stewart-cousins-democratic-socialists-n-y-state-senate"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Congelar a guerra na linha de frente: o precedente da Coreia",
+  "texto": "O cessar-fogo que Zelensky aceitou discutir lembra o armistício da Coreia, de julho de 1953: as tropas pararam onde estavam, criou-se uma zona desmilitarizada, e nenhum tratado de paz foi assinado até hoje. O modelo encerra os combates sem que nenhum lado reconheça a perda de território, mas deixa o conflito juridicamente aberto por décadas. Por isso, o debate na Ucrânia é menos sobre onde parar e mais sobre quais garantias impedem novos ataques.",
+  "fontes": [
+   {
+    "titulo": "Britannica: Korean War",
+    "url": "https://www.britannica.com/event/Korean-War"
+   },
+   {
+    "titulo": "Meduza: Zelensky says Ukraine is ready for a ceasefire along the front line",
+    "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm notícia hoje. Atualização em 'seguindo': o ebola passou de 6 mil mortes (dados do governo congolês). A eleição brasileira terminou em 25/10, sem novidade própria. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje o destaque de Tecnologia retoma o tema com o novo ensaio de Amodei. Pelas avaliações, os destaques ficaram com IA, geopolítica e imigração nos tribunais, e Israel e Gaza ficaram de fora. Correção: o caso de asilo ouvido pela Suprema Corte na segunda foi Wassily v. Blanche (green card de ex-asilados), não a proibição de asilo na fronteira, que só deve ser debatida em 2027. Avisos: o resultado da votação dos democratas no Senado não tinha saído no fechamento; a ameaça de Rezaei vem de entrevista à CNN que não consegui abrir; as notas de Brasil se apoiam em veículos secundários, porque G1 e Folha não apareceram nas buscas; o valor da dívida venezuelana diverge entre fontes; o dado do EB-1A vem de um resumo da reportagem do Washington Post.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-01T12:06:22+00:00"
+}
