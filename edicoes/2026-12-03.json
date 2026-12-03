@@ -1,0 +1,408 @@
+{
+ "data": "2026-12-03",
+ "manchete": "Claude, da Anthropic, acha atalho teórico contra a criptografia pós-quântica, e a NSA manda acelerar a troca; Suprema Corte se divide sobre fuzis AR-15, e Lula chega a um Mercosul rachado",
+ "abertura": "O dia mistura segurança digital, armas e comércio: uma descoberta matemática feita por IA movimentou governos, e a Suprema Corte dos EUA ouviu o maior caso sobre a Segunda Emenda em anos. No Sul, o Mercosul se reúne em Montevidéu dividido sobre se cada sócio pode negociar sozinho com os EUA e a China.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Segurança cibernética",
+    "EUA"
+   ],
+   "historia": "anthropic-criptografia-lattice",
+   "titulo": "Modelo inédito da Anthropic acha um novo ataque teórico à criptografia pós-quântica; NSA pede pressa, mas diz que não há ameaça imediata",
+   "oque": "Na segunda (1º), a Anthropic publicou quatro artigos dizendo que uma versão ainda não lançada do Claude descobriu um novo algoritmo quântico contra problemas de 'reticulados' (lattices), a matemática por trás de dois padrões que os EUA adotaram em 2024 para substituir a criptografia atual, o ML-KEM e o ML-DSA. Na quarta (2), a NSA citou 'descobertas' recentes de empresas de IA e pediu que os sistemas de segurança nacional acelerem a migração para a criptografia pós-quântica.",
+   "contexto": "Bancos, governos e a internet usam hoje métodos como o RSA, que um computador quântico grande poderia quebrar; por isso o NIST escolheu padrões baseados em reticulados, considerados resistentes. A Anthropic diz ter mostrado os resultados a criptógrafos de fora e ao governo antes de publicar, e um grupo de especialistas criado para avaliar o caso recebeu o material em 16/11. O episódio é um dos primeiros em que uma IA produz um resultado matemático com peso de segurança nacional, o que pesa no debate sobre ritmo e controle da IA de fronteira que as próprias empresas levaram ao Congresso nesta semana.",
+   "lados": "Os especialistas ouvidos pela Fortune dizem que o método exigiria recursos 'de ficção científica' e não melhora os ataques contra os padrões do NIST nas configurações atuais; para eles, a novidade é a ideia matemática, que ainda precisa ser entendida. Parte deles vê nos designs mais 'estruturados', que são mais rápidos e menores, o ponto fraco explorado e defende opções mais conservadoras no longo prazo. A NSA, a CISA e o escritório do Diretor Nacional de Cibersegurança afirmaram em nota conjunta que não há 'ameaça imediata e ampla' à criptografia atual. Os artigos não trazem nenhuma prova de quebra do RSA, ao contrário de boatos que circularam antes do anúncio.",
+   "proximo": "A recomendação dos especialistas é não parar a migração: usar o nível de segurança mais alto possível, combinar algoritmos de matemáticas diferentes (criptografia híbrida) e montar sistemas capazes de trocar de algoritmo rápido. Os artigos vêm com provas verificáveis por máquina, e a comunidade deve passar as próximas semanas conferindo o resultado. Vale observar se o NIST revê alguma recomendação.",
+   "fontes": [
+    {
+     "titulo": "Fortune: Days after Anthropic's cryptography breakthrough, NSA urges national security systems to speed up quantum-safe upgrades",
+     "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/"
+    },
+    {
+     "titulo": "CyberInsider: Anthropic's Claude finds theoretical quantum attack on lattice cryptography",
+     "url": "https://cyberinsider.com/anthropic-claude-quantum-algorithm-post-quantum-cryptography/"
+    },
+    {
+     "titulo": "Fortune: After Musk's RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack",
+     "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Suprema Corte",
+    "Armas"
+   ],
+   "historia": "suprema-corte-ar15",
+   "titulo": "Suprema Corte parece dividida sobre se estados podem proibir fuzis estilo AR-15",
+   "oque": "Na quarta (2), a Corte ouviu por duas horas a contestação às proibições de Connecticut (criada em 2013, depois do massacre de Sandy Hook) e do condado de Cook, que inclui Chicago (em vigor desde 1993). Thomas e Alito sinalizaram que derrubariam as leis, Sotomayor e Jackson que as manteriam, e Roberts e Barrett fizeram perguntas duras aos dois lados. Gorsuch, de forma inesperada, criticou o teste de 'uso comum' defendido pelos donos de armas.",
+   "contexto": "A Corte vem ampliando a Segunda Emenda: em Heller (2008) reconheceu o direito individual de ter arma em casa e protegeu as pistolas; em Bruen (2022) passou a exigir que qualquer restrição tenha paralelo na 'tradição histórica' do país. A proibição federal de fuzis de assalto vigorou de 1994 a 2004 e não foi renovada. Hoje, além de Connecticut e Cook, outros 10 estados, a capital Washington e algumas cidades proíbem esses fuzis, e o AR-15 é o rifle mais vendido do país, com dezenas de milhões de donos.",
+   "lados": "Os donos de armas, com apoio do governo Trump, dizem que o AR-15 é de 'uso comum' por cidadãos que cumprem a lei e por isso é protegido. Os defensores das leis, representados pela ex-procuradora-geral Elizabeth Prelogar, dizem que Heller permite banir armas 'perigosas e incomuns' e que esses fuzis são feitos para 'um atirador matar o maior número de pessoas o mais rápido possível'. Barrett perguntou se o AR-15 é muito diferente de uma pistola semiautomática; Kagan sugeriu que os estados poderiam regular pesado sem proibir.",
+   "proximo": "A decisão deve sair até o fim de junho ou início de julho de 2027. Se as proibições caírem, as leis dos outros estados ficam ameaçadas; se ficarem, a Corte terá posto um limite ao uso do critério histórico de Bruen.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Supreme Court appears closely split over constitutionality of AR-15 bans",
+     "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/"
+    },
+    {
+     "titulo": "NBC News: Supreme Court conservatives appear skeptical of AR-15 rifle bans",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289"
+    },
+    {
+     "titulo": "Time: SCOTUS Appears Divided Over AR-15 Bans",
+     "url": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Política internacional e geopolítica",
+    "Comércio"
+   ],
+   "historia": "mercosul-cupula-2026",
+   "titulo": "Lula chega à cúpula do Mercosul para barrar acordos individuais dos sócios com EUA e China",
+   "oque": "Lula participa nesta quinta (3) e sexta (4) da 69ª cúpula do Mercosul, em Montevidéu, onde o Uruguai passa a presidência rotativa à Argentina de Javier Milei. O governo brasileiro quer um discurso firme contra sócios que negociam acordos comerciais por conta própria, e Lula e Milei não terão reunião bilateral.",
+   "contexto": "O Mercosul é uma união aduaneira: pelo Tratado de Assunção (1991), os sócios cobram a mesma tarifa de importação (a TEC) e negociam juntos com outros países, como fizeram com a União Europeia, cujo acordo vale provisoriamente desde 1º de maio. A Argentina assinou em fevereiro um acordo com os EUA, ainda não ratificado pelo Congresso argentino, que zera tarifas para 221 categorias de produtos americanos, e o Uruguai busca um acordo direto com a China. O Itamaraty teme que a Argentina vire uma porta de entrada de produtos americanos no Brasil sem pagar a TEC, e diplomatas brasileiros veem pressão de Washington sobre o Paraguai para travar o acordo Mercosul-Canadá, em meio à guerra comercial de Trump com os canadenses.",
+   "lados": "O Brasil diz que acordos bilaterais violam as regras do bloco e podem levá-lo a uma crise que os EUA explorariam. Argentina e Uruguai defendem liberdade para negociar sozinhos. O Paraguai, agora sob Pedro Alliana, que assumiu depois da queda de Santiago Peña em meio a escândalos de corrupção, resiste ao acordo com o Canadá e quer dividir igualmente entre os quatro sócios as cotas de exportação para a UE, hoje distribuídas por ordem de chegada. O governo brasileiro nega negociar à parte com os EUA.",
+   "proximo": "Analistas não esperam decisão sobre a TEC nesta cúpula. A escolha de fundo é manter a união aduaneira ou virar apenas uma área de livre comércio; se a tarifa comum cair, o Brasil tentaria acelerar o acordo com o Canadá. O comissário europeu de Comércio, Maroš Šefčovič, deve participar, e Lula também se reúne com Alliana e com o uruguaio Yamandú Orsi.",
+   "fontes": [
+    {
+     "titulo": "CNN Brasil: Brasil alerta para crise no Mercosul e teme ação dos EUA contra o bloco",
+     "url": "https://www.cnnbrasil.com.br/blogs/americo-martins/internacional/brasil-alerta-para-crise-no-mercosul-e-teme-acao-dos-eua-contra-o-bloco/"
+    },
+    {
+     "titulo": "O Povo: Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
+     "url": "https://www.opovo.com.br/noticias/mundo/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.html"
+    },
+    {
+     "titulo": "Brasil de Fato: Lula vai reforçar atuação conjunta no Mercosul e se reunirá com o novo presidente do Paraguai",
+     "url": "https://www.brasildefato.com.br/2026/12/02/lula-vai-reforcar-atuacao-conjunta-no-mercosul-e-se-reunira-com-o-novo-presidente-do-paraguai/"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "OTAN",
+    "Rússia",
+    "Ucrânia"
+   ],
+   "historia": "guerra-ucrania",
+   "titulo": "Polônia pede à OTAN para derrubar mísseis russos ainda sobre a Ucrânia, e Rubio diz que não vê polêmica nisso",
+   "texto": "Depois que três mísseis de cruzeiro russos caíram em território polonês em 20/11, Varsóvia voltou a pedir aval para interceptá-los no espaço aéreo ucraniano. Na reunião de chanceleres da OTAN, em Bruxelas, Rubio disse que guerras longas tendem a 'se espalhar' e que isso exigiria coordenação com Kiev, mas a aliança não tomou decisão e os sócios seguem divididos.",
+   "fontes": [
+    {
+     "titulo": "CBS News: U.S. warns Russia's war in Ukraine could 'metastasize' as Poland renews push to shoot down missiles",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/"
+    },
+    {
+     "titulo": "Euronews: Rubio says not 'controversial' if Poland wants to shoot down Russian missiles over Ukraine",
+     "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Ucrânia",
+    "EUA"
+   ],
+   "historia": "guerra-ucrania",
+   "titulo": "38 congressistas dos dois partidos pedem a Trump que tire Witkoff da negociação sobre a Ucrânia",
+   "texto": "A carta acusa o enviado de deferência ao Kremlin, conflitos de interesse financeiros não resolvidos e exclusão de diplomatas de carreira, e pede um negociador confirmado pelo Senado. A Casa Branca disse que Trump tem 'total confiança' na equipe.",
+   "fontes": [
+    {
+     "titulo": "Kyiv Independent: 38 US lawmakers tell Trump to remove Steve Witkoff from Ukraine peace talks",
+     "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "Petróleo"
+   ],
+   "historia": "ira-ormuz",
+   "titulo": "Trump diz não precisar mais de acordo com o Irã, e Teerã ameaça os terminais de petróleo da região",
+   "texto": "O chefe das Forças Armadas iranianas disse que, se as refinarias do país forem atacadas, o Irã destruirá os terminais de petróleo do Golfo; a Guarda Revolucionária alega que quatro petroleiros bateram em minas em Ormuz, sem confirmação independente. O Brent passou de US$ 96 o barril.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Sudão",
+    "África"
+   ],
+   "historia": "sudao-guerra",
+   "titulo": "Emirados saem do grupo que tenta mediar o fim da guerra no Sudão",
+   "texto": "Os Emirados deixaram o 'Quad' (com EUA, Egito e Arábia Saudita) por discordar sobre cessar-fogo e transição civil; o governo militar sudanês, que acusa Abu Dhabi de armar as RSF, comemorou. Rubio pediu uma trégua humanitária de 60 a 90 dias e disse ser 'frustrante' que os países não usem toda a sua influência.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso"
+   ],
+   "historia": "arquivos-epstein",
+   "titulo": "Câmara aprova por 419 a 4 nova lei para forçar a divulgação do resto dos arquivos Epstein",
+   "texto": "O projeto, de Thomas Massie, permite que vítimas, procuradores estaduais e parlamentares processem o governo por documentos retidos ou mal censurados, e prevê punição criminal para quem os esconder de propósito. Ainda precisa passar pelo Senado.",
+   "fontes": [
+    {
+     "titulo": "Just Security: Early Edition: December 2, 2026",
+     "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+    },
+    {
+     "titulo": "Democracy Now: Headlines for December 02, 2026",
+     "url": "https://www.democracynow.org/2026/12/2/headlines"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "EUA"
+   ],
+   "historia": "ia-ritmo-fronteira",
+   "titulo": "Sanders declara a IA uma 'emergência nacional' no plenário do Senado e pede pausa nos modelos avançados",
+   "texto": "Citando Geoffrey Hinton e Yoshua Bengio, ele defendeu proibir a superinteligência; a 'declaração' é só política, porque só o presidente pode decretar emergência nacional. O projeto dele e de Ocasio-Cortez para suspender novos data centers de IA não tem apoio republicano nem votação marcada.",
+   "fontes": [
+    {
+     "titulo": "Startup Fortune: Sanders calls AI a national emergency and asks Congress to pause advanced systems",
+     "url": "https://startupfortune.com/sanders-calls-ai-a-national-emergency-and-asks-congress-to-pause-advanced-systems/"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Fiscalização",
+    "Dados"
+   ],
+   "historia": "ice-treinamento",
+   "titulo": "Inspetoria do DHS conclui que o ICE cortou até 45% do treinamento para cumprir a meta de contratações",
+   "texto": "Para novatos sem experiência policial, o curso caiu de 543 horas em 72 dias para 297 horas em 42, sem nenhuma análise prévia, e veteranos de outras polícias passaram a um curso virtual que alguns terminaram em menos de duas horas. O ICE aceitou todas as recomendações, e o secretário Markwayne Mullin diz que agentes sem treino completo foram afastados.",
+   "fontes": [
+    {
+     "titulo": "ClickOnDetroit/AP: Watchdog finds ICE weakened officer readiness by sharply cutting training for hiring spree",
+     "url": "https://www.clickondetroit.com/news/politics/2026/12/02/watchdog-finds-ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Governo Lula"
+   ],
+   "historia": "governo-lula-2027",
+   "titulo": "Lula sinaliza Rui Costa para Minas e Energia e entrega Turismo e Integração ao União Brasil",
+   "texto": "Isnaldo Bulhões Jr. (MDB-AL) deve ir para as Relações Institucionais, a pasta que negocia com o Congresso, e Moses Rodrigues e Pedro Lucas Fernandes (União Brasil) assumem Turismo e Integração Regional. Os dois primeiros nomes ainda são sinalizações, não anúncios oficiais.",
+   "fontes": [
+    {
+     "titulo": "Diário do Centro do Mundo: De senador do PT a apoiador de Flávio Bolsonaro: Lula define mais 5 ministros para 2027",
+     "url": "https://www.diariodocentrodomundo.com.br/lula-rui-costa-minas-energia-centrao-ministerio"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Economia",
+   "temas": [
+    "Brasil",
+    "Contas públicas"
+   ],
+   "historia": "economia-brasil-novembro",
+   "titulo": "Lula discute hoje com Motta e Alcolumbre um novo ajuste fiscal, possivelmente por emenda constitucional",
+   "texto": "O foco é conter despesas obrigatórias, com Trabuco, futuro ministro da Fazenda, já na negociação; o tamanho e a data ainda não foram definidos. O pacote aprovado em novembro (efeito de R$ 45 bi a R$ 56 bi em 2027) é visto no Congresso como insuficiente, e o Ibovespa caiu 1,15% na quarta, puxado pelos bancos.",
+   "fontes": [
+    {
+     "titulo": "Agenda do Poder: Lula discute novo ajuste fiscal com Alcolumbre e Motta em reunião nesta quinta",
+     "url": "https://agendadopoder.com.br/lula-discute-novo-ajuste-fiscal-com-alcolumbre-e-motta-em-reuniao-nesta-quinta/"
+    },
+    {
+     "titulo": "Rio Times: Brazil's financial morning call for Thursday, December 3, 2026",
+     "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-thursday-december-3-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Economia",
+   "temas": [
+    "EUA",
+    "Emprego",
+    "Juros"
+   ],
+   "historia": "fed-dezembro-2026",
+   "titulo": "Setor privado dos EUA cria só 76 mil vagas em novembro, a seis dias da decisão do Fed",
+   "texto": "O dado da ADP veio pouco abaixo do esperado, e outubro foi revisado para 67 mil, mas os salários seguem subindo 3,3% ao ano. O mercado ainda espera nova alta de juros em 9/12; o relatório oficial de emprego sai na sexta (4).",
+   "fontes": [
+    {
+     "titulo": "Political.org/Reuters: US private payrolls rise 76,000 in November, just under forecasts",
+     "url": "https://political.org/2026/12/02/us-private-payrolls-rise-76000-in-november-just-under-forecasts-as-adp-cuts-october-gain-to-67000/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Brasileirão"
+   ],
+   "historia": "brasileirao-2026",
+   "titulo": "Inter é rebaixado pela segunda vez, Botafogo cai pela quarta, e Grêmio se salva",
+   "texto": "O Inter perdeu por 3 a 2 para o Cruzeiro no Mineirão e terminou em 18º; o Botafogo levou 4 a 0 do Santos e ficou em 17º. O Grêmio venceu o Mirassol por 1 a 0 e escapou; Remo e Chapecoense já estavam rebaixados.",
+   "fontes": [
+    {
+     "titulo": "Agência Brasil: Brasileirão: Inter é rebaixado e Botafogo cai pela 4ª vez",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Listas"
+   ],
+   "historia": "melhores-filmes-2026",
+   "titulo": "'Fatherland', de Pawel Pawlikowski, é o melhor filme do ano para os críticos da Sight and Sound",
+   "texto": "A revista britânica ouviu 132 críticos; completam o topo Hamaguchi Ryusuke ('All of a Sudden') e o documentário de Nathan Fielder e Lance Oppenheim. 'O Agente Secreto', de Kleber Mendonça Filho, ficou em 23º.",
+   "fontes": [
+    {
+     "titulo": "BFI Sight and Sound: The 50 best films of 2026",
+     "url": "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "El Niño"
+   ],
+   "historia": "clima-recordes-2026",
+   "titulo": "Novembro é o primeiro mês da história com a Terra 2°C acima do nível pré-industrial",
+   "texto": "Pelo Copernicus, o mês ficou 2,05°C acima de 1850-1900, batendo o recorde anterior em 0,27°C, com pico de 2,3°C em 28/11. O El Niño explica boa parte do salto, e os modelos só previam algo assim, com 35% de chance, para o início de 2027.",
+   "fontes": [
+    {
+     "titulo": "Insurance Journal/Bloomberg: Global Warming Reached 2C in November With El Niño Spiking Heat",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/02/894223.htm"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "ONU",
+   "temas": [
+    "Fome",
+    "África",
+    "Ajuda humanitária"
+   ],
+   "historia": "fome-chifre-africa",
+   "titulo": "Guterres diz que os sinais de fome estão 'piscando em vermelho' no Sudão, Sudão do Sul e Somália",
+   "texto": "No Sudão são mais de 19 milhões em insegurança alimentar aguda, e no Sudão do Sul mais da metade da população está em crise ou pior. A ONU liberou US$ 118 milhões de emergência, mas os planos dos três países não têm nem metade do dinheiro, com rombo de US$ 2,8 bilhões.",
+   "fontes": [
+    {
+     "titulo": "UN News: 'Famine is never inevitable': Guterres calls for immediate action to save lives",
+     "url": "https://news.un.org/en/story/2026/12/1168919"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "ONU",
+   "temas": [
+    "Migração",
+    "Haiti"
+   ],
+   "historia": "haiti-crise",
+   "titulo": "Haiti chega a 1,5 milhão de deslocados internos, recorde da OIM",
+   "texto": "Além disso, mais de 283 mil haitianos foram devolvidos por países vizinhos só em 2026. A agência pede investimento em estabilização, não só ajuda emergencial.",
+   "fontes": [
+    {
+     "titulo": "UN News: Record 1.5 million displaced in Haiti, UN migration agency reports",
+     "url": "https://news.un.org/en/story/2026/12/1168907"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Educação",
+    "Orçamento"
+   ],
+   "historia": "nyc-escolas-matriculas",
+   "titulo": "Escolas públicas de NY perderam 17% dos alunos em dez anos, e governo Mamdani estuda cortes",
+   "texto": "Foram quase 166 mil alunos a menos enquanto o gasto anual subiu US$ 10,6 bilhões; cerca de 800 escolas matricularam menos que o previsto e podem perder verba no meio do ano, segundo o Gothamist, mas a prefeitura não confirmou. Um painel vota em 16/12 o fechamento de duas escolas no Harlem.",
+   "fontes": [
+    {
+     "titulo": "amNY: Budget cuts and closures? NYC public schools face an uncertain future in Mamdani era",
+     "url": "https://www.amny.com/politics/budget-cuts-school-closures-mamdani-nyc/"
+    },
+    {
+     "titulo": "Gothamist: Mamdani administration plans NYC school budget cuts as enrollment shrinks, sources say",
+     "url": "https://gothamist.com/news/mamdani-administration-plans-nyc-school-budget-cuts-as-enrollment-shrinks-sources-say"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Por que um mês a 2°C não significa que o Acordo de Paris já foi rompido",
+  "texto": "As metas de Paris (ficar bem abaixo de 2°C e tentar 1,5°C) se referem à média de 20 anos, não a um mês ou ano isolado, porque fenômenos como o El Niño empurram a temperatura para cima por alguns meses e depois ela recua. O primeiro mês acima de 1,5°C foi janeiro de 2016; a média de 20 anos deve chegar a 1,5°C por volta de 2029, e a 2°C nos anos 2040 no ritmo atual. Por isso cientistas tratam novembro de 2026 como um sinal de alerta da tendência, não como a meta oficialmente ultrapassada.",
+  "fontes": [
+   {
+    "titulo": "Insurance Journal/Bloomberg: Global Warming Reached 2C in November With El Niño Spiking Heat",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/02/894223.htm"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm notícia hoje. Sem atualizações em 'seguindo': não achei boletim novo do ebola depois dos números já publicados, e a eleição brasileira terminou em 25/10. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje o destaque de Tecnologia traz a descoberta matemática do Claude, e a nota de Sanders continua o debate sobre frear a IA. Pelas avaliações, os destaques ficaram com IA, história e política dos EUA e geopolítica do comércio; Israel e Gaza ficaram de fora. Avisos: as minas em Ormuz são alegação do Irã, sem confirmação independente; os ministros de Rui Costa e Bulhões são sinalizações, não anúncios oficiais; os cortes nas escolas de NY vêm de fontes ouvidas pelo Gothamist e não foram confirmados pela prefeitura; a votação do Epstein se apoia em resumos (Just Security e Democracy Now). Axios, CNBC, AILA, Sudan Tribune e o site do Planalto bloquearam ou falharam no acesso.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-03T11:59:13+00:00"
+}
