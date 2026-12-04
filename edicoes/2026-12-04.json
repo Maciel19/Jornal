@@ -1,0 +1,381 @@
+{
+ "data": "2026-12-04",
+ "manchete": "Congresso negocia usar o orçamento para frear a guerra contra o Irã, a uma semana do prazo de paralisação; distúrbios em Papua deixam 62 mortos, e OpenAI abaixo da meta derruba ações de IA",
+ "abertura": "A sexta começa com o Senado americano tentando amarrar o fim da paralisação do governo a limites para a guerra contra o Irã, uma disputa clássica sobre quem decide ir à guerra. Lá fora, a Indonésia enfrenta a pior onda de violência em Papua em anos, e os mercados reagem mal a sinais de que a receita da IA cresce menos do que o prometido.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Diretor da OMS para a África vai ao epicentro do ebola no Congo",
+   "titulo": "Primeiras doses de uma vacina experimental contra a cepa Bundibugyo são aplicadas no Congo",
+   "texto": "Na terça (1º), foram aplicadas em Bunia, no Ituri, as primeiras doses de um ensaio clínico com uma vacina experimental contra o vírus Bundibugyo, que causa o surto e não tem vacina aprovada, segundo o escritório humanitário da ONU (OCHA). Ao mesmo tempo, combates no território de Djugu deslocaram quase 50 mil pessoas desde 19/11, e alguns parceiros de saúde suspenderam o trabalho. O surto já passa de 12 mil infecções e 6 mil mortes.",
+   "fontes": [
+    {
+     "titulo": "UN News: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+     "url": "https://news.un.org/en/story/2026/12/1168914"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Política internacional e geopolítica",
+    "Irã"
+   ],
+   "historia": "eua-orcamento-guerra-ira",
+   "titulo": "Senado tenta fechar acordo para evitar paralisação do governo em troca de limites à guerra contra o Irã",
+   "oque": "O dinheiro do governo federal acaba à meia-noite de 11 de dezembro. O líder republicano no Senado, John Thune, abriu na quinta (3) a tramitação de um projeto vazio que vai receber o acordo e disse que o texto precisa sair neste fim de semana. O ponto central: democratas querem proibir verbas para operações ofensivas contra o Irã sem autorização do Congresso, e republicanos pedem em troca dinheiro extra para repor munições e interceptores.",
+   "contexto": "A guerra começou em 28 de fevereiro, com ataques dos EUA e de Israel, e desde julho a Marinha americana mantém um bloqueio aos portos iranianos. Trump nunca pediu autorização formal ao Congresso, que pela Constituição tem o poder de declarar guerra e de controlar o orçamento. Uma emenda dos senadores Duckworth, Kaine e Merkley corta verbas para ações ofensivas, inclusive o bloqueio, mas mantém a defesa de tropas e a retirada de americanos. Os democratas assumem as duas Casas em 3 de janeiro, o que pesa na estratégia de cada lado.",
+   "lados": "Democratas como Kaine dizem que o acordo se resume a 'freios à guerra e verba do Pentágono'; Van Hollen defende não votar nenhum orçamento com dinheiro para a guerra. A republicana Susan Collins estuda pagar a reposição de munições sem financiar novas ofensivas. Já o republicano John Kennedy chama de 'ficção' a divisão entre ofensivo e defensivo e diz que cortar o bloqueio levaria à paralisação. Trump escreveu que os EUA estão 'acabando com o Irã' com o bloqueio e pode vetar limites que não aceite. O bloqueio é o ponto mais difícil: senadores dos dois partidos resistem a cortar sua verba.",
+   "proximo": "Texto previsto para o fim de semana e primeira votação processual no início da semana que vem. Os republicanos têm 53 cadeiras e precisam de ao menos 7 democratas para chegar a 60 votos. Depois, a Câmara: o presidente Mike Johnson não se comprometeu a votar o pacote. Seria a quarta paralisação do segundo mandato de Trump.",
+   "fontes": [
+    {
+     "titulo": "HNGN: Senate readies funding megabill as Iran blockade divides talks",
+     "url": "https://www.hngn.com/articles/274036/20261203/senate-readies-funding-megabill-iran-blockade-divides-talks.htm"
+    },
+    {
+     "titulo": "Yahoo News: Thune says funding text needed by weekend to avoid shutdown",
+     "url": "https://www.yahoo.com/news/politics/articles/thune-funding-text-needed-weekend-204954255.html"
+    },
+    {
+     "titulo": "IBTimes UK: Congress faces Dec 11 shutdown deadline with Iran war funding limits still in dispute",
+     "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Indonésia",
+    "Autodeterminação"
+   ],
+   "historia": "papua-indonesia-2026",
+   "titulo": "Distúrbios em Papua deixam ao menos 62 mortos e 11 mil retirados de casa na Indonésia",
+   "oque": "Protestos viraram distúrbios em várias regiões de Papua desde terça (1º), com casas, lojas e carros incendiados e confrontos com a polícia. A polícia nacional fala em ao menos 62 mortos, 69 feridos e mais de 11 mil pessoas retiradas de casa, e enviou cerca de 1.900 agentes de fora da região.",
+   "contexto": "Papua, antiga colônia holandesa na metade ocidental da Nova Guiné, declarou independência em 1º de dezembro de 1961, data que os papuas lembram todo ano. A Indonésia assumiu o território nos anos 1960 e o incorporou em 1969, num processo apoiado pela ONU em que só cerca de mil representantes escolhidos votaram, o que muitos papuas contestam até hoje. Desde então há uma rebelião separatista de baixa intensidade. Desta vez, o estopim foi a repressão a um ato de estudantes papuas pelo aniversário, seguido de notícias de violência contra estudantes papuas na ilha de Sulawesi: a Al Jazeera fala em um incêndio num alojamento com um morto, e o Jakarta Post, em boatos de que 18 estudantes teriam sido mortos.",
+   "lados": "O presidente Prabowo Subianto mandou polícia e Forças Armadas restabelecerem a ordem e evitarem que o conflito se espalhe; o porta-voz do governo disse que Papua é 'parte da grande família indonésia'. A Anistia Internacional cobra uso de força 'necessário e proporcional' e contava ao menos 38 mortos na quinta, abaixo do número da polícia. Os militares dizem ter matado cinco separatistas numa operação no centro de Papua, mas o Exército de Libertação Nacional de Papua Ocidental afirma que só um era combatente e que os outros eram civis. Os números ainda divergem entre fontes.",
+   "proximo": "Observar se a calma volta com o reforço policial, se haverá cortes de internet (comuns em crises anteriores na região) e se a ONU ou países vizinhos do Pacífico vão se manifestar. A comissão nacional de direitos humanos (Komnas HAM) pediu contenção.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Indonesian police report at least 62 people killed in Papua unrest",
+     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+    },
+    {
+     "titulo": "The Jakarta Post: At least 62 killed in Papua riots since Tuesday",
+     "url": "http://www.thejakartapost.com/indonesia/2026/12/04/at-least-62-killed-in-papua-riots-since-tuesday"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Mercados"
+   ],
+   "historia": "ia-bolha-receita",
+   "titulo": "OpenAI fica perto de 20% abaixo da própria meta de receita, e ações ligadas à IA caem antes da abertura",
+   "oque": "Segundo o Wall Street Journal, a receita anualizada da OpenAI estava em cerca de US$ 50 bilhões no fim de novembro, praticamente a mesma de fim de setembro e quase 20% abaixo do que a empresa esperava para o trimestre. Antes da abertura desta sexta, os futuros da Nasdaq caíam mais de 2%; AMD, Intel, Broadcom e Nvidia recuavam entre 4% e 6%, e empresas de nuvem para IA, como CoreWeave, entre 6% e 7,5%.",
+   "contexto": "A OpenAI se comprometeu a gastar cerca de US$ 750 bilhões em capacidade de computação até o fim da década, e boa parte do setor de chips e data centers foi precificada contando com esse crescimento. Pelo relato, os gastos de consumidores e empresas ficaram abaixo do plano desde setembro, em parte pela recepção morna ao GPT-6.2; a publicidade no ChatGPT já rende cerca de US$ 3 bilhões por ano. A empresa também teria dificuldade para fechar uma captação de US$ 20 bilhões e já teria reduzido o valor e a avaliação pretendidos.",
+   "lados": "Para os céticos, o dado reforça o temor de que os investimentos em IA estejam à frente da receita, como numa bolha. Para os otimistas, US$ 50 bilhões por ano ainda é um negócio enorme, e a OpenAI tinha mais de US$ 130 bilhões em caixa no fim de setembro. A empresa não comentou publicamente o relato até o fechamento.",
+   "proximo": "Ver como Wall Street fecha hoje, se a OpenAI conclui a captação e o que dizem os resultados trimestrais de fornecedores de chips e de nuvem nas próximas semanas. O relatório de emprego dos EUA, às 8h30 de Nova York, também pesa no humor do mercado.",
+   "fontes": [
+    {
+     "titulo": "Reuters via Yahoo Finance: Wall St futures retreat as OpenAI report rekindles AI concerns",
+     "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+    },
+    {
+     "titulo": "StockAnalysis: OpenAI trails its internal Q4 revenue targets (resumo da reportagem do WSJ)",
+     "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia",
+    "OTAN"
+   ],
+   "historia": "guerra-ucrania",
+   "titulo": "Rubio diz a aliados da OTAN, a portas fechadas, que Putin não leva a sério a paz",
+   "texto": "Segundo o Wall Street Journal e a Reuters, o secretário de Estado disse na reunião de chanceleres em Bruxelas que Moscou não negocia de verdade e pediu mais ajuda militar europeia a Kiev, um tom bem mais duro que o dos enviados Witkoff e Kushner no Senado na véspera. Conselheiros de segurança de França, Reino Unido e Alemanha se reúnem com Rubio nesta sexta para discutir garantias de segurança à Ucrânia.",
+   "fontes": [
+    {
+     "titulo": "Kyiv Post: Rubio tells NATO Putin is not serious about peace",
+     "url": "https://www.kyivpost.com/post/92018"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Justiça"
+   ],
+   "historia": "arco-trump",
+   "titulo": "Juíza mantém bloqueado o arco de 250 pés que Trump quer erguer perto do Cemitério de Arlington",
+   "texto": "Na noite de quinta, Tanya Chutkan converteu o bloqueio temporário em liminar até o fim do processo, por entender que o Congresso 'não aprovou nenhuma lei' autorizando a obra, e aceitou como autores veteranos do Vietnã e nove membros da família Kennedy. O governo diz que o arco celebra os 250 anos do país e já recorre de outra liminar, obtida pelo condado de Arlington.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Judge extends block on Trump's triumphal arch, siding with veterans and Kennedy family",
+     "url": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Eleições"
+   ],
+   "historia": "eleicoes-eua-2026",
+   "titulo": "Recontagem confirma vitória democrata em Minnesota, a última disputa da Câmara em aberto",
+   "texto": "Jake Johnson venceu o republicano Brad Finstad por 317 votos, segundo o resultado não oficial da recontagem manual de mais de 325 mil cédulas. Pelas contagens da imprensa, os democratas chegam a cerca de 260 cadeiras na próxima Câmara.",
+   "fontes": [
+    {
+     "titulo": "KTTC: Jake Johnson wins CD-1 election after state-funded recount",
+     "url": "https://www.kttc.com/2026/12/03/jake-johnson-wins-cd-1-election-after-state-funded-recount/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Segurança pública"
+   ],
+   "historia": "pec-seguranca-publica",
+   "titulo": "Congresso promulga a PEC da Segurança Pública, e Lula cria o ministério que Alckmin vai comandar",
+   "texto": "A Emenda Constitucional 142 põe o Sistema Único de Segurança Pública na Constituição, permite que cidades criem polícias municipais e prevê regime especial para líderes de facções e milícias, com presídios de segurança máxima e confisco de bens. Quase tudo ainda depende de regulamentação, e a maioridade penal segue em 18 anos.",
+   "fontes": [
+    {
+     "titulo": "O Tempo: PEC da Segurança Pública é promulgada; veja o que muda e o que depende de regulamentação",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/3/pec-da-seguranca-publica-e-promulgada-veja-o-que-muda-e-o-que-depende-de-regulamentacao"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "STF",
+    "Bolsonaro"
+   ],
+   "historia": "lei-dosimetria-stf",
+   "titulo": "STF começa hoje a julgar a Lei da Dosimetria, que pode reduzir a pena de Bolsonaro",
+   "texto": "O julgamento no plenário virtual vai de 4 a 15 de dezembro; Moraes negou o pedido do PSOL-Rede para levá-lo ao plenário físico. A lei muda os critérios de pena para crimes contra o Estado Democrático de Direito e está suspensa por decisão de Moraes até o julgamento.",
+   "fontes": [
+    {
+     "titulo": "Times Brasil: Moraes decide manter julgamento da Lei da Dosimetria em plenário virtual",
+     "url": "https://timesbrasil.com.br/brasil/moraes-decide-manter-julgamento-da-lei-da-dosimetria-em-plenario-virtual/"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Brasil",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Mercosul",
+    "Comércio"
+   ],
+   "historia": "mercosul-cupula-2026",
+   "titulo": "Na véspera da cúpula, Brasil avisa Argentina e Uruguai que pode negociar sozinho se a união aduaneira ruir",
+   "texto": "O chanceler Mauro Vieira disse que o Brasil 'não está disposto a conviver com essa erosão unilateral do Mercosul', numa referência ao acordo tarifário da Argentina com os EUA. O chanceler argentino respondeu que a prioridade de Buenos Aires, que assume a presidência do bloco, será a flexibilidade para negociar com terceiros; os presidentes se reúnem hoje em Montevidéu.",
+   "fontes": [
+    {
+     "titulo": "TMC (com RFI): Brasil ameaça agir sozinho no comércio se Argentina e Uruguai romperem",
+     "url": "https://tmc.com.br/mundo/vieira-ultimato-argentina-uruguai-uniao-alfandegaria-mercosul/"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Mercados",
+    "Criptomoedas",
+    "Tecnologia e IA"
+   ],
+   "historia": "anthropic-criptografia-lattice",
+   "titulo": "Bitcoin cai à mínima em dois anos depois do alerta da NSA sobre IA e criptografia",
+   "texto": "A moeda chegou a cair cerca de 14% na quinta, de mais de US$ 59 mil para perto de US$ 51 mil, e se recuperou parcialmente; Coinbase caiu 9,8%, e a Cloudflare, que vende proteção pós-quântica, subiu 12,5%. A agência de cibersegurança CISA reforça que os avanços não são uma ameaça imediata à criptografia em uso.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Bitcoin is tanking amid rising quantum computing risks",
+     "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Economia",
+   "temas": [
+    "Juros",
+    "Emprego",
+    "EUA"
+   ],
+   "historia": "fed-dezembro-2026",
+   "titulo": "Relatório de emprego sai hoje, a quatro dias de uma provável alta de juros do Fed",
+   "texto": "Economistas ouvidos pela Reuters esperam cerca de 90 mil vagas em novembro, contra 165 mil em outubro, com desemprego estável em 4,1%. O mercado já dá como quase certa uma alta de 0,25 ponto na reunião do Fed de 8 e 9 de dezembro; Trump, por sua vez, segue pedindo cortes.",
+   "fontes": [
+    {
+     "titulo": "Reuters via Yahoo Finance: Wall St futures retreat as OpenAI report rekindles AI concerns",
+     "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Justiça",
+    "Deportações"
+   ],
+   "historia": "ice-tribunais",
+   "titulo": "Juiz manda o governo trazer de volta mulher deportada para Gana e pede que o Congresso contenha o ICE",
+   "texto": "O juiz federal William Martínez, do Colorado, considerou ilegais a prisão e a deportação de uma mulher sem antecedentes, que tinha desde 2013 uma ordem judicial impedindo sua remoção para a Guiné, e disse que a prisão violenta 'choca a consciência judicial'. O governo admitiu tê-la enviado a Gana em 12/10; ICE e DHS não comentaram.",
+   "fontes": [
+    {
+     "titulo": "Colorado Politics: Colorado judge urges Congress to intervene in 'violent' ICE arrests",
+     "url": "https://www.coloradopolitics.com/2026/12/03/colorado-judge-urges-congress-to-intervene-in-violent-ice-arrests/"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Estudantes",
+    "Nova Jersey"
+   ],
+   "historia": "ice-tribunais",
+   "titulo": "Justiça manda soltar doutoranda chinesa de Princeton presa pelo ICE",
+   "texto": "O juiz Anthony Trenga, na Virgínia, considerou legal a prisão de Eva Yi Xie em 19/11, mas não a detenção continuada, porque o ICE não avaliou individualmente se ela oferecia risco de fuga ou perigo. O pedido de asilo dela segue pendente.",
+   "fontes": [
+    {
+     "titulo": "VisaVerge: Judge orders Princeton Ph.D. student Eva Yi Xie released from ICE",
+     "url": "https://www.visaverge.com/f1visa/judge-orders-princeton-ph-d-student-eva-yi-xie-released-ice/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro"
+   ],
+   "historia": "futebol-brasil-2026",
+   "titulo": "Campeão brasileiro, Flamengo perde o técnico Leonardo Jardim; Palmeiras e Grêmio decidem a Copa do Brasil no domingo",
+   "texto": "A saída de Jardim foi confirmada na quarta, depois da última rodada, e o diretor José Boto também deixa o clube. No domingo, às 16h de Brasília, Grêmio e Palmeiras fazem no Mané Garrincha a primeira final da Copa do Brasil em jogo único, com pênaltis direto em caso de empate.",
+   "fontes": [
+    {
+     "titulo": "ESPN: Muricy diz qual técnico do Brasileirão 'tem a cara' do Flamengo para substituir Jardim",
+     "url": "https://espn.com.br/futebol/flamengo/artigo/_/id/17595271/muricy-ramalho-diz-tecnico-brasileirao-tem-cara-flamengo-substituir-jardim-muito-bom"
+    },
+    {
+     "titulo": "GC Mais: Grêmio x Palmeiras, onde assistir e horário da final da Copa do Brasil",
+     "url": "https://gcmais.com.br/noticias/2026/12/04/gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes-da-final-da-copa-do-brasil"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Prêmios"
+   ],
+   "historia": "temporada-premios-2027",
+   "titulo": "AFI divulga seus 10 filmes do ano, com 'The Odyssey', 'Dune: Parte Três' e 'Project Hail Mary'",
+   "texto": "A lista do American Film Institute também inclui 'The Invite', de Olivia Wilde, que venceu o Gotham Awards, e 'Obsession', e funciona como termômetro para o Oscar. 'La Bola Negra' e 'You Can See Everything' receberam prêmios especiais.",
+   "fontes": [
+    {
+     "titulo": "Filmotomy: The American Film Institute announces Top 10 Films of 2026",
+     "url": "https://filmotomy.com/the-american-film-institute-announces-top-10-films-of-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "Meio ambiente"
+   ],
+   "historia": "el-nino-2026",
+   "titulo": "OMM diz que este El Niño é o mais forte já registrado e deve durar até março de 2027",
+   "texto": "A Organização Meteorológica Mundial dá chance de quase 100% de o fenômeno seguir até março e de 80% até maio; Peru e Equador já decretaram emergência por chuvas, e países da América Central, por seca. A agência americana NOAA ainda não classifica o evento como recorde.",
+   "fontes": [
+    {
+     "titulo": "ABC11: El Niño reaches record strength, will continue to bring impacts well into 2027",
+     "url": "https://abc11.com/story/el-nino-reaches-record-strength-will-continue-bring-impacts-2027-report/20114334/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Segurança marítima",
+    "Irã"
+   ],
+   "historia": "onu-marinheiros-ormuz",
+   "titulo": "Conselho de Segurança debate a proteção de marinheiros presos entre guerras em Ormuz, no Mar Vermelho e no Mar Negro",
+   "texto": "A Organização Marítima Internacional confirma 146 incidentes com navios no Oriente Médio desde o início da guerra com o Irã, com ao menos 25 marinheiros mortos; no Mar Negro foram ao menos 40 mortos neste ano. Em abril, China e Rússia vetaram uma resolução sobre a proteção da navegação em Ormuz.",
+   "fontes": [
+    {
+     "titulo": "UN News: Security Council LIVE: Protecting seafarers caught in the crossfire",
+     "url": "https://news.un.org/en/story/2026/12/1168924"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Política estadual"
+   ],
+   "historia": "senado-ny-lideranca",
+   "titulo": "Mamdani apoia a moderada Shelley Mayer para liderar o Senado de NY, mas quer uma socialista como vice",
+   "texto": "Segundo NYT e New York Post, o prefeito passou a apoiar Mayer para suceder Andrea Stewart-Cousins, que morreu no fim de novembro, e pressiona para que Julia Salazar, do DSA, seja vice-líder. O gabinete nega apoio formal a qualquer nome, e grupos judaicos dizem a parlamentares que não aceitam um socialista no comando.",
+   "fontes": [
+    {
+     "titulo": "Jewish Insider: Mamdani backing moderate to lead N.Y. Senate but wants DSA deputy",
+     "url": "https://jewishinsider.com/2026/12/mamdani-new-york-state-denate-majority-leader-shelley-mayer/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Quando o Congresso fecha a torneira de uma guerra",
+  "texto": "A Constituição americana dá ao presidente o comando das Forças Armadas, mas deixa com o Congresso o poder de declarar guerra e de liberar dinheiro. Quando quis encerrar conflitos, o Legislativo usou o orçamento: a emenda Cooper-Church (1971) proibiu verbas para tropas terrestres no Camboja, e a Case-Church (1973) cortou o dinheiro para combates no Vietnã, Laos e Camboja 'a menos que especificamente autorizados' pelo Congresso. Em 1993, depois da batalha de Mogadíscio, uma lei fixou 31 de março de 1994 como data-limite para operações na Somália, com exceções para proteger diplomatas e cidadãos americanos, o mesmo tipo de exceção da emenda que o Senado discute agora sobre o Irã.",
+  "fontes": [
+   {
+    "titulo": "Congressional Research Service: Congressional Restrictions on U.S. Military Operations in Vietnam, Cambodia, Laos, Somalia, and Kosovo",
+    "url": "https://www.everycrsreport.com/reports/RL33803.html"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm notícia hoje (Tecnologia aparece no destaque, sem nota própria). Atualização em 'seguindo': começaram os testes de uma vacina contra a cepa do ebola no Congo, notícia de terça que ainda não tinha saído aqui; a eleição brasileira terminou em 25/10, sem novidade própria. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje o tema da IA aparece pela receita da OpenAI e pela queda do bitcoin após o alerta da NSA. Pelas avaliações, os destaques ficaram com política dos EUA (guerra e poder do Congresso), geopolítica e IA, e Israel e Gaza ficaram de fora. Avisos: o relatório de emprego dos EUA só sai às 8h30 de Nova York, depois do fechamento; os números da OpenAI vêm de resumos da reportagem do WSJ, que não consegui abrir; o total de mortos em Papua diverge (62 pela polícia, ao menos 38 pela Anistia na quinta), assim como a versão sobre o estopim; as 260 cadeiras democratas são contagem da imprensa; a frase de Rubio vem de relatos de quem estava na sala. Washington Post, CNBC, The Hill, France 24, Washington Times, Colorado Sun e Nature bloquearam ou falharam no acesso.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-04T12:06:38+00:00"
+}
