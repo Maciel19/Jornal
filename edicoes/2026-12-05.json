@@ -1,0 +1,390 @@
+{
+ "data": "2026-12-05",
+ "manchete": "Edmundo González volta à Venezuela depois de dois anos de exílio; Casa Branca dá prazo até 31/12 para seis gigantes da IA contratarem auditores, e EUA perdem 6 mil vagas a dias de uma provável alta de juros",
+ "abertura": "O retorno do opositor venezuelano testa até onde vai a abertura do governo interino de Delcy Rodríguez, num país que ainda não tem data para nova eleição. Em Washington, o dia misturou guerra (um F-16 caiu perto de Ormuz), regulação de IA e um mercado de trabalho que parou de crescer.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Diretor da OMS para a África vai ao epicentro do ebola no Congo",
+   "titulo": "Ebola passa de 12.500 casos; Nigéria e Quênia contam os dias para declarar fim do surto",
+   "texto": "O Africa CDC informou na sexta (4) 12.515 casos confirmados e 6.166 mortes (letalidade de 49,3%), com o surto já passando de 200 dias. A RD Congo é o único país com transmissão ativa, em 45 das 69 zonas de saúde afetadas; a Nigéria pode ser declarada livre do ebola em 7 de dezembro, e o Quênia, em 23 de dezembro. A agência aponta falhas no rastreio de contatos, insegurança e infecções de profissionais de saúde, e diz que este é o surto de crescimento mais rápido já registrado.",
+   "fontes": [
+    {
+     "titulo": "Social News XYZ (IANS): Ebola outbreak tops 12,500 cases as response sees mixed progress: Africa CDC",
+     "url": "https://www.socialnews.xyz/2026/12/04/ebola-outbreak-tops-12500-cases-as-response-sees-mixed-progress-africa-cdc/"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Venezuela",
+    "América Latina"
+   ],
+   "historia": "venezuela-transicao-2026",
+   "titulo": "Edmundo González, reconhecido por vários países como vencedor da eleição de 2024, volta à Venezuela depois de dois anos de exílio",
+   "oque": "O diplomata aposentado Edmundo González desembarcou em Caracas na quinta (3), vindo da Espanha, e foi recebido no aeroporto por apoiadores aos gritos de 'presidente' e por María Corina Machado. Em vídeo, disse ser 'custódio de um mandato' que pertence ao povo venezuelano. O governo interino de Delcy Rodríguez não comentou a volta.",
+   "contexto": "González disputou a eleição de julho de 2024 no lugar de Machado, que foi impedida de concorrer. A oposição publicou atas que apontavam vitória folgada dele, mas o órgão eleitoral declarou Nicolás Maduro vencedor, e González se exilou em setembro de 2024, sob ordem de prisão. Em janeiro de 2026, forças americanas capturaram Maduro em Caracas e o levaram a Nova York, onde responde por narcotráfico. Desde então, Washington deixou Machado de lado e passou a trabalhar com Delcy Rodríguez, aliada de Maduro, cujo mandato interino autorizado pela Justiça venceu em julho, embora ela siga no cargo. Na lente de RI, é um caso de transição tutelada de fora: os EUA priorizam estabilidade e petróleo, enquanto a legitimidade eleitoral continua em disputa.",
+   "lados": "Machado diz que González volta após uma 'perseguição cruel e implacável' e cobra que se marque uma eleição presidencial para 2027. O governo de Rodríguez prepara indultos para este mês a acusados de 'violência política', termo que inclui protestos da oposição, e apresenta a medida como forma de curar divisões. Governo e oposição conversam sob pressão americana, mas sem Machado e seu partido, que está banido; ela diz que não vai obstruir o diálogo. A AP lembra que não está claro se González corre risco de ser preso.",
+   "proximo": "Os indultos devem sair ainda em dezembro, e a ONG Foro Penal estima mais de 300 presos políticos no país. O ponto a observar é se o governo aceita marcar data de eleição e qual papel González e Machado terão nas negociações. A reconstrução depois dos terremotos de junho, que deixaram a maioria dos aeroportos fechados, também pesa sobre o governo interino.",
+   "fontes": [
+    {
+     "titulo": "OPB (AP): Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "url": "https://www.opb.org/article/2026/12/04/edmundo-gonzalez-returns-to-venezuela/"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "EUA"
+   ],
+   "historia": "ia-regulacao-eua",
+   "titulo": "Casa Branca dá até 31 de dezembro para Anthropic, OpenAI, Google, Meta, Nvidia e SpaceX montarem equipes de segurança e contratarem auditores externos",
+   "oque": "A força-tarefa de IA do governo Trump, presidida pelo diretor de Inteligência Nacional Jay Clayton, reuniu as seis empresas na quinta (3) e fixou prazos para o acordo voluntário que elas assinaram em setembro. Até 31 de dezembro, cada uma deve ter uma equipe interna de segurança, contratar um auditor externo e informar como vai usar controles internos para impedir que modelos acessem sistemas de forma inesperada. Até 31 de janeiro, devem criar um comitê independente no conselho para checar o cumprimento e definir padrões mínimos de controle.",
+   "contexto": "O 'Acordo da Casa Branca sobre Superinteligência' foi assinado em 29 de setembro, junto com uma ordem executiva que manda o governo usar 'superinteligência' no lugar de 'inteligência artificial'. O texto previa quatro camadas de controle (cibersegurança, biossegurança e ameaças químicas, entre outras), mas não tinha datas. O governo Trump prefere a autorregulação a uma lei, enquanto o Congresso discute propostas mais duras, como a que permitiria à Justiça suspender modelos de alto risco. A pressão subiu nas últimas semanas, depois de alertas sobre IA e criptografia e de casos de ataques hackers feitos com ajuda de IA.",
+   "lados": "Para o governo, os prazos mostram que o modelo voluntário funciona e vira compromisso concreto. Críticos e analistas notam que o acordo segue sem punição para quem descumprir e que ainda não está claro quais 'áreas críticas' serão monitoradas; para a segunda meta, as empresas só dizem que 'vão buscar' cumpri-la. No Congresso, parte dos parlamentares defende transformar os compromissos em lei.",
+   "proximo": "Observe se as empresas divulgam quem serão os auditores até o fim do ano e se a força-tarefa publica resultados da revisão de 120 dias aberta em outubro. Em paralelo, o Congresso deve incluir na lei de defesa (NDAA) novas restrições à venda de chips de IA para a China, e o secretário de Comércio, Howard Lutnick, depõe sobre a Nvidia no Senado em 17 de dezembro.",
+   "fontes": [
+    {
+     "titulo": "AI Affairs: White House task force sets 31 December deadline for AI safety teams and auditors",
+     "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+    },
+    {
+     "titulo": "TipRanks: White House Sets Dec. 31 AI Audit Targets",
+     "url": "https://www.tipranks.com/news/white-house-sets-dec-31-ai-audit-targets-for-nvidia-alphabet-meta-and-spacex"
+    },
+    {
+     "titulo": "Crowell & Moring: White House AI Accord, executive orders and Super Intelligence Task Force",
+     "url": "https://www.crowell.com/en/insights/client-alerts/white-house-announces-ai-responsibility-accord-executive-orders-and-super-intelligence-task-force"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Política internacional e geopolítica",
+    "Comércio"
+   ],
+   "historia": "mercosul-cupula-2026",
+   "titulo": "Na cúpula do Mercosul, Lula diz que acordos individuais cruzam uma 'linha vermelha' e ameaça rever regras do bloco; Milei assume a presidência",
+   "oque": "Na 69ª cúpula do Mercosul, em Montevidéu, na sexta (4), Lula disse que acordos fechados por sócios individualmente, com EUA, Emirados e outros, violam a letra e o espírito do bloco, e ameaçou rever as regras de origem, os controles alfandegários e a Tarifa Externa Comum. Milei respondeu que não aceita 'de forma alguma' vetos aos acordos argentinos. A Argentina assumiu a presidência rotativa por seis meses, e o comunicado final deixou o tema de fora.",
+   "contexto": "O Mercosul é uma união aduaneira: pelo artigo 1º do Tratado de Assunção, citado por Lula, os sócios negociam juntos com terceiros e cobram a mesma tarifa de fora. A Argentina fechou no início de 2026 um acordo comercial com os EUA, que ainda depende do Congresso argentino, e o Uruguai também busca parceiros próprios. Na véspera, o Brasil já tinha avisado que poderia negociar sozinho se a união aduaneira ruir. Na lente de RI, é o dilema clássico de integração: abrir mão de autonomia em troca de peso coletivo, num momento em que EUA e China disputam a região.",
+   "lados": "Lula chamou de 'decepcionantes' as respostas dos sócios e disse que o Brasil também tem interesse em negociar com Canadá, Japão, Vietnã, Coreia do Sul e China. Milei defende o direito de a Argentina fazer acordos próprios. O uruguaio Yamandú Orsi propôs um meio-termo: negociar em bloco onde houver consenso e buscar alternativas onde não houver. Não houve reunião entre Lula e Milei; Lula conversou com os presidentes de Paraguai, Bolívia e Uruguai.",
+   "proximo": "Não há confirmação de que o Brasil tenha apresentado proposta formal de revisão, e as fontes divergem sobre se a ameaça depende de os sócios seguirem negociando sozinhos. Observe se o tema entra na pauta da presidência argentina e como o Congresso argentino trata o acordo com os EUA.",
+   "fontes": [
+    {
+     "titulo": "Mix Vale: Lula ameaça rever regras de origem do Mercosul; Milei defende acordos próprios",
+     "url": "https://www.mixvale.com.br/2026/12/05/lula-ameaca-rever-regras-de-origem-do-mercosul-milei-defende-acordos-proprios/"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "EUA"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Caça F-16 americano cai perto do estreito de Ormuz; piloto é resgatado por um barco-drone",
+   "texto": "O avião caiu na sexta (4), e o Pentágono trata como provável um abate por míssil terra-ar iraniano, segundo relatos de imprensa; o Comando Central não confirmou a causa, e Trump disse que ainda não se sabe se foi tiro ou falha mecânica. A queda veio depois de os EUA destruírem um drone marítimo iraniano que lançava minas, num momento em que o Congresso negocia limitar a verba da guerra e a Guarda Revolucionária diz que mais três petroleiros foram atingidos (alegação sem confirmação independente).",
+   "fontes": [
+    {
+     "titulo": "Air & Space Forces Magazine: US Air Force F-16 downed near Iran, pilot rescued by drone boat",
+     "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+    },
+    {
+     "titulo": "The Week: Iran's maritime gambit",
+     "url": "https://www.theweek.in/news/middle-east/2026/12/05/f16-crash-strait-of-hormuz-us-iran.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia",
+    "OTAN"
+   ],
+   "historia": "guerra-ucrania",
+   "titulo": "Kiev sofre o terceiro dia seguido de ataques, e França e Reino Unido acusam Moscou de 'enrolar' nas negociações",
+   "texto": "Mísseis russos atingiram um shopping e casas em Kiev na sexta (4), com mortos e feridos, e Moscou ameaçou 'ações simétricas' se a Polônia derrubar mísseis sobre a Ucrânia. Paris e Londres falaram em 'táticas descaradas de protelação' da Rússia, e a Comissão Europeia disse que não pode haver negociação de paz que afete a Europa sem a Europa à mesa.",
+   "fontes": [
+    {
+     "titulo": "Kyiv Independent: News feed",
+     "url": "https://kyivindependent.com/news-archive/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Justiça"
+   ],
+   "historia": "bolton-documentos",
+   "titulo": "John Bolton, ex-conselheiro de Trump, é condenado a seis meses de prisão por guardar informação sigilosa",
+   "texto": "O juiz Theodore Chuang disse que não pode haver 'dois pesos' para altos funcionários; a promotoria pedia cinco anos, e a defesa, liberdade condicional. Bolton, que admitiu ter 'errado seriamente' ao registrar dados sigilosos num diário compartilhado com parentes, se apresenta à prisão em 8 de fevereiro e vê no caso uma perseguição de Trump a críticos, o que o governo nega.",
+   "fontes": [
+    {
+     "titulo": "CBS News: John Bolton sentenced to 6 months in prison",
+     "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "ONU"
+   ],
+   "historia": "casa-branca-porta-voz",
+   "titulo": "Trump tira Mike Waltz da embaixada na ONU para ser porta-voz da Casa Branca",
+   "texto": "Waltz assume em 1º de janeiro como terceiro porta-voz do segundo mandato, cargo praticamente vago desde a saída de Karoline Leavitt, em agosto. Trump não indicou quem vai para a ONU, o que deixa a vaga aberta justamente quando o Conselho de Segurança tenta escolher o próximo secretário-geral.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Trump names UN envoy Mike Waltz as White House press secretary",
+     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "STF",
+    "Justiça"
+   ],
+   "historia": "lei-dosimetria-stf",
+   "titulo": "STF tem 5 a 0 para validar a Lei da Dosimetria, que pode reduzir a pena de Bolsonaro",
+   "texto": "No plenário virtual, Moraes (relator), Gilmar, Toffoli, Zanin e Nunes Marques votaram pela validade da lei, que acaba com a soma das penas de golpe de Estado e de abolição violenta do Estado de Direito e facilita a progressão de regime; Moraes ressalvou que anistia ou indulto para esses crimes seriam inconstitucionais. Falta um voto para a maioria, e os outros cinco ministros têm até 15 de dezembro.",
+   "fontes": [
+    {
+     "titulo": "SBT News: STF tem 5 x 0 a favor da dosimetria que pode beneficiar Bolsonaro",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-tem-5x0-a-favor-da-dosimetria-que-pode-beneficiar-bolsonaro"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Economia",
+   "temas": [
+    "EUA",
+    "Juros",
+    "Emprego"
+   ],
+   "historia": "fed-dezembro-2026",
+   "titulo": "EUA perdem 6 mil vagas em novembro, mas desemprego cai a 4%, e alta de juros do Fed segue provável",
+   "texto": "Os meses de setembro e outubro foram revisados para baixo em 78 mil vagas, e o desemprego caiu porque menos gente procura trabalho, não porque se contratou mais. Wall Street caiu na sexta (S&P 500 -1,5%, Nasdaq -2,4%), puxada por ações de IA, e o mercado ainda aposta numa alta de 0,25 ponto do Fed na semana que vem.",
+   "fontes": [
+    {
+     "titulo": "HousingWire: U.S. job market cools in November, payrolls fall 6,000",
+     "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
+    },
+    {
+     "titulo": "US News America: The Morning Briefing, December 5, 2026",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-5-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Brasil e eleição",
+    "Câmbio",
+    "Contas públicas"
+   ],
+   "historia": "economia-brasil-novembro",
+   "titulo": "Dólar sobe 3,5% na semana e fecha a R$ 5,71 com o adiamento do novo pacote fiscal",
+   "texto": "O governo adiou pela terceira vez a apresentação do ajuste fiscal, que mexe em emendas parlamentares e despesas obrigatórias, por divergências sobre saúde, educação e emendas; a meta é aprovar antes de 22 de dezembro. O Ibovespa perdeu 3,55% na semana, e o Copom decide a Selic na quarta (9), com expectativa de manutenção em 13,75%.",
+   "fontes": [
+    {
+     "titulo": "SBT News: Dólar sobe a R$ 5,71 e Ibovespa perde 3,55% na semana",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/dolar-sobe-a-r-5-71-e-ibovespa-perde-3-55-na-semana"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "China",
+    "Política internacional e geopolítica"
+   ],
+   "historia": "nvidia-china-chips",
+   "titulo": "Congresso põe três restrições a chips de IA para a China na lei de defesa",
+   "texto": "Os textos vetam a venda de chips da classe Blackwell à China por ao menos 18 meses, exigem rastreamento de localização de chips avançados e pressionam países que fabricam máquinas de chips, como a Holanda da ASML, a copiar os controles americanos. Como a NDAA é aprovada há mais de 60 anos seguidos, a chance de virar lei é alta; a Casa Branca não apoiou publicamente.",
+   "fontes": [
+    {
+     "titulo": "N Globe: US Congress moves to attach three China AI-chip curbs to defence bill",
+     "url": "https://nglobenews.com/en/article/us-congress-ndaa-chip-export-controls-china-2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Congresso",
+    "Afeganistão"
+   ],
+   "historia": "tps-afeganistao",
+   "titulo": "Petição para forçar votação que devolve o TPS aos afegãos chega a 211 de 218 assinaturas na Câmara",
+   "texto": "O projeto bipartidário protegeria da deportação cerca de 11,7 mil afegãos até meados de 2029; o governo Trump acabou com o status de proteção temporária deles em julho de 2025. Uma 'petição de descarga' com 218 assinaturas obriga a liderança a levar o texto ao plenário, segundo a ONG AfghanEvac, que fez a contagem.",
+   "fontes": [
+    {
+     "titulo": "KabulNow: 211 US lawmakers sign petition seeking vote on restoring TPS for Afghans",
+     "url": "https://kabulnow.com/2026/12/211-us-lawmakers-sign-petition-seeking-vote-on-restoring-tps-for-afghans"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro"
+   ],
+   "historia": "futebol-brasil-2026",
+   "titulo": "Palmeiras e Grêmio decidem a Copa do Brasil neste domingo, em Brasília, repetindo a final de 2020",
+   "texto": "O jogo é às 16h (de Brasília) no Mané Garrincha; o Palmeiras, campeão da Libertadores, busca a 'tríplice coroa', e o Grêmio tem Weverton e Marcos Rocha, ex-palmeirenses. Logo depois, o Palmeiras viaja ao Catar para a Copa Intercontinental, com estreia contra o Toluca na quarta (9) e possível final contra o PSG em 16 de dezembro.",
+   "fontes": [
+    {
+     "titulo": "Gazeta Esportiva: Palmeiras revê Weverton e Marcos Rocha em decisão contra o Grêmio",
+     "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-gremio-reencontros-final-copa-do-brasil/"
+    },
+    {
+     "titulo": "Terra: Palmeiras disputará Copa Intercontinental no Catar; veja datas e adversários",
+     "url": "https://www.terra.com.br/esportes/futebol/copa-intercontinental/palmeiras-disputara-copa-intercontinental-no-catar-veja-datas-e-adversarios,23b3f3413fb8401e0b078a3ce8962d50nndbd9n1.html"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Nova York"
+   ],
+   "historia": "temporada-premios-2027",
+   "titulo": "Nova York cria fundo de US$ 3 milhões para cineastas, e os indicados ao Globo de Ouro saem na segunda",
+   "texto": "O programa 'Open for Production', anunciado por Mamdani na quinta (3), cria o fundo Made in NY a partir de 2027, simplifica licenças de filmagem e põe filmes independentes locais de graça no app NYC Media; a produção audiovisual gastou US$ 1,6 bilhão na cidade no 3º trimestre. Os indicados ao Globo de Ouro serão anunciados na segunda (7), às 7h55 de Nova York, e a cerimônia, apresentada por Nikki Glaser, é em 10 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "6sqft: Mamdani launches initiative to boost NYC's film industry",
+     "url": "https://www.6sqft.com/mamdani-launches-initiative-to-boost-nycs-film-industry-and-support-local-filmmakers/"
+    },
+    {
+     "titulo": "Golden Globes: site oficial",
+     "url": "https://goldenglobes.com/"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "Política internacional e geopolítica"
+   ],
+   "historia": "ipcc-cronograma",
+   "titulo": "Painel do clima da ONU aprova orçamento, mas segue travado sobre quando publicar seus próximos relatórios",
+   "texto": "Após reunião virtual encerrada na sexta (4), os países aprovaram 10 milhões de francos suíços para o IPCC em 2027, depois que Arábia Saudita, Índia e Rússia recuaram diante de uma coalizão de cinco continentes e de uma mudança de posição da China. A briga continua sobre o prazo: Europa, África e ilhas do Pacífico querem os relatórios a tempo do balanço global de 2028, e o trio quer adiar partes para 2029; mais de 250 autores do IPCC pediram um acordo.",
+   "fontes": [
+    {
+     "titulo": "Digital Journal (AFP): Climate panel settles budget row but report deadlock persists",
+     "url": "https://www.digitaljournal.com/article/climate-panel-settles-budget-row-but-report-deadlock-persists/"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde pública",
+    "Clima",
+    "África"
+   ],
+   "historia": "el-nino-2026",
+   "titulo": "Cólera dispara na Somália com as enchentes do El Niño",
+   "texto": "A ONU alertou na sexta (4) para a alta de casos suspeitos de cólera em áreas inundadas da Somália, efeito do El Niño que a OMM já classificou como o mais forte registrado. O alerta se soma ao aviso de fome no Chifre da África e ao apelo de quase US$ 3 bilhões da FAO para ajudar 80 milhões de pessoas a produzir a própria comida.",
+   "fontes": [
+    {
+     "titulo": "UN News: Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+     "url": "https://news.un.org/en/story/2026/12/1168932"
+    },
+    {
+     "titulo": "UN News: UN food agency seeks nearly $3 billion",
+     "url": "https://news.un.org/en/story/2026/12/1168936"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "ONU",
+   "temas": [
+    "ONU",
+    "Política internacional e geopolítica"
+   ],
+   "historia": "sucessao-secretario-geral-onu",
+   "titulo": "A menos de quatro semanas do fim do mandato de Guterres, Conselho de Segurança ainda não tem nome para a ONU",
+   "texto": "Na décima rodada de votações indicativas, em 1º de dezembro, a costarriquenha Rebeca Grynspan liderou com 11 votos de incentivo e 4 contrários (2 de membros permanentes), e a emiradense Lana Nusseibeh subiu para 8 a 5; o argentino Rafael Grossi teve 8 votos contrários. Guterres diz ser 'essencial' escolher logo; a ONU não diz o que acontece se ninguém for escolhido até 31 de dezembro, e diplomatas falam num chefe interino.",
+   "fontes": [
+    {
+     "titulo": "ABC News (AP): UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears",
+     "url": "https://abcnews.com/US/wireStory/agreed-secretary-general-dec-31-deadline-nears-138656632"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Educação"
+   ],
+   "historia": "nyc-escolas-matriculas",
+   "titulo": "Mamdani e o chanceler Kamar Samuels preparam o primeiro plano de educação, com foco em integração escolar",
+   "texto": "O plano deve sair nas próximas semanas, e Samuels já começou a apresentá-lo a vereadores; ao mesmo tempo, o governo estuda cortes em escolas que perderam alunos, mas diz que nada está decidido. Pesquisas mostram que menos de 2% das escolas da cidade refletem a composição demográfica de NY, e as notas de leitura caíram 6 pontos este ano.",
+   "fontes": [
+    {
+     "titulo": "WiseVoter: Mamdani, Samuels plan first education overhaul",
+     "url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/04/mamdani-samuels-nyc-education-plan-integration"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "E se a ONU ficar sem secretário-geral em 1º de janeiro?",
+  "texto": "Pela Carta da ONU (artigo 97), o secretário-geral é nomeado pela Assembleia Geral por recomendação do Conselho de Segurança, o que dá a cada um dos cinco membros permanentes (EUA, Rússia, China, Reino Unido e França) poder de veto. As 'votações indicativas' são secretas e usam cédulas coloridas para separar os permanentes, justamente para sinalizar vetos sem formalizá-los. A Carta não prevê o que fazer se o prazo vencer, mas há precedentes: em 1950, com o Conselho travado, a Assembleia estendeu sozinha o mandato de Trygve Lie, e em 1961, após a morte de Dag Hammarskjöld, U Thant virou secretário-geral interino. Pela rotação regional informal, agora seria a vez da América Latina, e há pressão para eleger a primeira mulher no cargo.",
+  "fontes": [
+   {
+    "titulo": "ABC News (AP): UN still hasn't agreed on its next secretary-general",
+    "url": "https://abcnews.com/US/wireStory/agreed-secretary-general-dec-31-deadline-nears-138656632"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm notícia hoje. Atualização em 'seguindo': novo balanço do ebola pelo Africa CDC; a eleição brasileira terminou em 25/10, sem novidade própria. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje o tema da regulação de IA está no destaque sobre os prazos da Casa Branca para as empresas de IA. Pelas avaliações, os destaques ficaram com geopolítica (Venezuela e Mercosul) e regulação de IA; Israel e Gaza ficaram de fora. Avisos: a causa da queda do F-16 não foi confirmada, e os petroleiros atingidos são alegação do Irã; a petição sobre o TPS afegão é de quarta (3), com contagem feita por uma ONG; as fontes divergem sobre se a ameaça de Lula ao Mercosul é condicional. CNBC, Washington Post, Gothamist, Bloomberg, Security Council Report e phys.org bloquearam ou falharam no acesso.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-05T12:04:39+00:00"
+}
