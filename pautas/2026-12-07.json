@@ -1,0 +1,365 @@
+{
+ "semana": "2026-12-07",
+ "geradoEm": "2026-12-07T11:46:57+00:00",
+ "topicos": [
+  {
+   "id": "p1",
+   "titulo": "A IA achou uma brecha na criptografia do futuro: o que a Anthropic descobriu e por que o bitcoin caiu",
+   "secao": "Tecnologia",
+   "gancho": "Foi a história de tecnologia da semana: um modelo interno da Anthropic encontrou um ataque teórico contra os padrões de criptografia pós-quântica, a NSA pediu pressa na troca de sistemas e o bitcoin foi à mínima em dois anos. Dá para explicar sem pânico e sem minimizar.",
+   "slides": [
+    {
+     "titulo": "A IA mexeu com a criptografia",
+     "texto": "Uma IA interna da Anthropic achou um ataque teórico contra a matemática que protege a criptografia 'à prova de computador quântico'. Não quebra nada hoje, mas sacudiu governos e o mercado de criptomoedas."
+    },
+    {
+     "titulo": "O que foi anunciado",
+     "texto": "Em 30 de novembro, a Anthropic publicou quatro artigos sobre criptografia baseada em reticulados. Um deles descreve um algoritmo quântico que resolve certos problemas mais rápido do que se sabia. A empresa avisou especialistas e o governo antes."
+    },
+    {
+     "titulo": "Quais padrões",
+     "texto": "O alvo são o ML-KEM e o ML-DSA, padrões que o NIST, o instituto de normas dos EUA, finalizou em 2024 para substituir a criptografia que um computador quântico poderia quebrar no futuro."
+    },
+    {
+     "titulo": "É ameaça real?",
+     "texto": "Hoje, não. Um grupo de criptógrafos chamou a escala do ataque de 'galáctica': exige computação quântica em larga escala e custa mais que métodos já conhecidos. O temor é que versões melhores apareçam depois."
+    },
+    {
+     "titulo": "A reação de Washington",
+     "texto": "Em 2 de dezembro, a NSA pediu que operadores de sistemas de segurança nacional acelerem a migração para algoritmos pós-quânticos. A Casa Branca disse que não há ameaça imediata e ampla à criptografia atual."
+    },
+    {
+     "titulo": "O tombo do bitcoin",
+     "texto": "Na quinta (3), o bitcoin caiu mais de 9% e chegou a cerca de US$ 53,8 mil, o menor nível desde outubro de 2024. Já perdeu mais da metade do recorde de US$ 126 mil de 2025."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Especialistas dizem que o erro seria frear a migração para a criptografia nova. A dúvida é como redes descentralizadas, como a do bitcoin, vão se atualizar a tempo, já que dependem de consenso entre milhares de participantes."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Al Jazeera, SecurityWeek, eSecurity Planet, The Block, City AM, AP (via Star-Advertiser), Anthropic. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Uma inteligência artificial ainda não lançada da Anthropic encontrou um ataque teórico contra a matemática por trás dos novos padrões de criptografia pós-quântica, o ML-KEM e o ML-DSA, adotados pelos EUA em 2024. Na prática, nada foi quebrado: criptógrafos que analisaram o trabalho dizem que o ataque exige um computador quântico de escala 'galáctica'. Mesmo assim, a NSA pediu que sistemas de segurança nacional acelerem a troca de algoritmos, e o bitcoin caiu à mínima em dois anos, com investidores preocupados com a capacidade da rede de se atualizar. O episódio mostra a IA entrando em uma área em que descobertas costumavam levar anos. Para você, a IA fazendo pesquisa desse tipo deixa a internet mais segura ou mais vulnerável?",
+   "hashtags": [
+    "#Criptografia",
+    "#InteligenciaArtificial",
+    "#Anthropic",
+    "#Bitcoin",
+    "#ComputacaoQuantica",
+    "#Tecnologia",
+    "#AtlasDiario"
+   ],
+   "visual": "Capa com um cadeado digital simples (ícone vetorial livre) sobre fundo escuro. Linha do tempo com as datas 30/11 (artigos), 2/12 (NSA) e 3/12 (queda do bitcoin). Gráfico simples do preço do bitcoin: recorde de ~US$ 126 mil em 2025 x ~US$ 53,8 mil em 3/12. Sem imagens geradas por IA; usar logotipos apenas se houver licença, ou só texto.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Anthropic unveils method to theoretically break post-quantum encryption",
+     "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"
+    },
+    {
+     "titulo": "SecurityWeek: Amid encryption rumors, Anthropic reveals AI found attack on PQC",
+     "url": "https://securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc"
+    },
+    {
+     "titulo": "eSecurity Planet: Claude finds a theoretical attack on post-quantum cryptography",
+     "url": "https://www.esecurityplanet.com/artificial-intelligence/news-claude-ai-quantum-attack-encryption/"
+    },
+    {
+     "titulo": "The Block: NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research",
+     "url": "https://theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
+    },
+    {
+     "titulo": "City AM: Bitcoin tumbles to two-year low after encryption bombshell",
+     "url": "https://www.cityam.com/?p=2486568"
+    },
+    {
+     "titulo": "Honolulu Star-Advertiser (AP): Crypto prices plunge as AI security fears rattle investors",
+     "url": "https://www.staradvertiser.com/2026/12/03/breaking-news/crypto-prices-plunge-as-ai-security-fears-rattle-investors/"
+    },
+    {
+     "titulo": "Anthropic: Discovering cryptographic weaknesses",
+     "url": "https://anthropic.com/research/discovering-cryptographic-weaknesses"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "titulo": "Entenda a corrida pela ONU: por que o mundo pode ficar sem secretário-geral em 1º de janeiro",
+   "secao": "ONU",
+   "gancho": "O mandato de António Guterres acaba em 31 de dezembro e o Conselho de Segurança fez dez votações sem chegar a um nome. Ainda por cima, os EUA tiraram Mike Waltz da ONU. É um bom explicador sobre como funciona o poder dentro da organização.",
+   "slides": [
+    {
+     "titulo": "A ONU pode ficar sem chefe",
+     "texto": "O mandato de António Guterres termina em 31 de dezembro. Depois de dez votações secretas, o Conselho de Segurança ainda não tem um nome. Entenda como funciona a escolha."
+    },
+    {
+     "titulo": "Como se escolhe",
+     "texto": "O Conselho de Segurança recomenda um candidato e a Assembleia Geral, com 193 países, aprova. Na prática, EUA, Rússia, China, Reino Unido e França têm poder de veto."
+    },
+    {
+     "titulo": "As votações de teste",
+     "texto": "São as 'straw polls': cada membro do Conselho marca 'incentivar', 'desencorajar' ou 'sem opinião'. Os cinco permanentes usam cédulas vermelhas, o que mostra quando um possível veto aparece."
+    },
+    {
+     "titulo": "O placar de 1º de dezembro",
+     "texto": "Rebeca Grynspan (Costa Rica): 11 a favor, 4 contra. Lana Nusseibeh (Emirados) e Carolyn Rodrigues Birkett (Guiana): 8 a 5. Rafael Grossi (Argentina): 7 a 8. Todos têm votos contrários de permanentes."
+    },
+    {
+     "titulo": "Pressões e críticas",
+     "texto": "É a vez da América Latina, e há pressão por uma mulher, o que seria inédito. Nusseibeh é criticada pelo suposto apoio dos Emirados a uma milícia no Sudão, o que o país nega. Republicanos americanos pedem veto a Grynspan."
+    },
+    {
+     "titulo": "E se ninguém for escolhido?",
+     "texto": "A ONU não diz. Diplomatas falam num interino. Há precedentes: em 1950 a Assembleia estendeu o mandato de Trygve Lie e, em 1961, U Thant assumiu como interino. Waltz falou em 'planos de contingência'."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "O Conselho tenta fechar um nome antes do fim do ano. Waltz deixa a embaixada para virar porta-voz da Casa Branca em 1º de janeiro, e Trump ainda não indicou substituto."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "AP (via WPXI), Al Jazeera, Al-Monitor, Atlas Diário. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Faltam três semanas para o fim do mandato de António Guterres e a ONU ainda não sabe quem vem depois. Pela Carta, o Conselho de Segurança recomenda um nome e a Assembleia Geral aprova, mas cada um dos cinco membros permanentes pode barrar qualquer candidato. Em dez votações de teste, ninguém passou sem votos contrários desses países. A costarriquenha Rebeca Grynspan lidera, seguida pela emiradense Lana Nusseibeh e pela guianense Carolyn Rodrigues Birkett; o argentino Rafael Grossi perdeu força. Se não houver acordo até 31 de dezembro, a organização pode ter um chefe interino, algo que não acontece desde 1961. Na sua opinião, o veto dos membros permanentes ainda faz sentido na escolha do secretário-geral?",
+   "hashtags": [
+    "#ONU",
+    "#SecretarioGeral",
+    "#ConselhoDeSeguranca",
+    "#Geopolitica",
+    "#RelacoesInternacionais",
+    "#AtlasDiario"
+   ],
+   "visual": "Foto oficial da sala do Conselho de Segurança (UN Photo, com crédito) na capa. Quadro com as quatro candidatas e candidatos e o placar da 10ª votação em barras simples (a favor x contra). Fotos oficiais dos candidatos via UN Photo ou Wikimedia Commons com licença. Infográfico do caminho: Conselho de Segurança → Assembleia Geral.",
+   "fontes": [
+    {
+     "titulo": "AP (via WPXI): UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears",
+     "url": "https://www.wpxi.com/news/politics/un-still-hasnt/IYRR3QPXJI5F3IRQVKV4Q7NXIQ/"
+    },
+    {
+     "titulo": "Al Jazeera: Secret votes and vetoes: How will the next UN chief be picked?",
+     "url": "https://www.aljazeera.com/news/2026/11/15/secret-votes-and-vetoes-how-will-the-next-un-chief-be-picked"
+    },
+    {
+     "titulo": "Al-Monitor: Grynspan leads latest straw poll for UN chief, UAE's Nusseibeh makes gains",
+     "url": "https://www.al-monitor.com/originals/2026/11/grynspan-leads-latest-straw-poll-un-chief-uaes-nusseibeh-makes-gains"
+    },
+    {
+     "titulo": "Al Jazeera: Trump names UN ambassador Mike Waltz as White House press secretary",
+     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "titulo": "Lei da Dosimetria: o STF formou maioria. O que muda para Bolsonaro e os condenados do 8 de janeiro",
+   "secao": "Brasil",
+   "gancho": "Com o voto de Flávio Dino no domingo (6), o STF chegou a 6 a 0 pela validade da lei que muda o cálculo das penas por golpe de Estado. O julgamento vai até 15 de dezembro, e a pergunta que todo mundo faz é se Bolsonaro sai mais cedo.",
+   "slides": [
+    {
+     "titulo": "STF tem maioria pela Lei da Dosimetria",
+     "texto": "Seis ministros já votaram pela validade da lei que muda o cálculo das penas por crimes contra a democracia. Ela pode reduzir a pena de Jair Bolsonaro, mas nada é automático."
+    },
+    {
+     "titulo": "De onde veio a lei",
+     "texto": "O Congresso aprovou a Lei 15.402, Lula vetou o texto inteiro e os parlamentares derrubaram o veto. A lei foi promulgada em maio, e Alexandre de Moraes suspendeu sua aplicação no dia seguinte."
+    },
+    {
+     "titulo": "O que muda",
+     "texto": "Em crimes no mesmo contexto, como golpe de Estado e abolição violenta do Estado de Direito, vale a pena do mais grave, com aumento de um sexto à metade, em vez da soma. A progressão de regime fica mais fácil."
+    },
+    {
+     "titulo": "O placar",
+     "texto": "Votaram a favor Moraes (relator), Toffoli, Gilmar Mendes, Zanin, Nunes Marques e Flávio Dino. Faltam Fachin, Cármen Lúcia, Fux e André Mendonça. Dino apontou falhas técnicas e pediu que o Congresso revise pontos da lei."
+    },
+    {
+     "titulo": "E Bolsonaro?",
+     "texto": "Ele foi condenado a 27 anos e 3 meses. A defesa estima que a pena pode cair para pouco mais de 19 anos, mas isso depende de recálculo individual pelo juiz. A maioria no STF não reduz nada de imediato."
+    },
+    {
+     "titulo": "O que cada lado diz",
+     "texto": "Congresso e PGR defendem a lei como escolha legítima de política criminal. Governo e AGU são contra. Para Dino, não é anistia, porque as condenações continuam valendo; críticos dizem que a lei foi feita sob medida."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "O julgamento virtual termina às 23h59 de 15 de dezembro. Se um ministro pedir destaque, o caso vai ao plenário físico e pode ficar para 2027. Depois, cada pena terá de ser recalculada."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Correio (Salvador), IstoÉ, Congresso em Foco, CNN Brasil, Migalhas, STF. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "O Supremo formou maioria para validar a Lei da Dosimetria, aprovada pelo Congresso depois da derrubada do veto de Lula. A lei não apaga condenações, mas muda a conta: quando crimes como golpe de Estado e abolição violenta do Estado Democrático de Direito acontecem no mesmo contexto, aplica-se a pena do mais grave com um acréscimo, e não a soma das duas. Isso pode reduzir as penas de Jair Bolsonaro, condenado a 27 anos e 3 meses, e de condenados pelo 8 de janeiro. A redução não é automática: cada caso terá de ser recalculado. O julgamento virtual vai até 15 de dezembro e ainda faltam quatro votos. Você acha que cabe ao Congresso mudar regras de pena para casos já julgados?",
+   "hashtags": [
+    "#STF",
+    "#LeiDaDosimetria",
+    "#Bolsonaro",
+    "#8deJaneiro",
+    "#PoliticaBrasileira",
+    "#Justica",
+    "#AtlasDiario"
+   ],
+   "visual": "Capa com foto da fachada do STF (Agência Brasil ou Wikimedia Commons, com crédito). Placar 6 a 0 em quadro com os nomes dos ministros que votaram e dos que faltam. Comparação simples 'soma das penas' x 'pena do crime mais grave + aumento'. Linha do tempo: maio (promulgação e suspensão), 4/12 (início), 15/12 (fim previsto).",
+   "fontes": [
+    {
+     "titulo": "Correio: STF começa a julgar Lei da Dosimetria que pode reduzir pena e antecipar liberdade de Bolsonaro",
+     "url": "https://www.correio24horas.com.br/brasil/stf-comeca-a-julgar-lei-da-dosimetria-que-pode-reduzir-pena-e-antecipar-liberdade-de-bolsonaro-1226"
+    },
+    {
+     "titulo": "IstoÉ: STF forma maioria pela Lei da Dosimetria; veja impacto para Bolsonaro",
+     "url": "https://istoe.com.br/stf-maioria-lei-dosimetria-bolsonaro-6-dezembro-2026"
+    },
+    {
+     "titulo": "Congresso em Foco: Moraes vota pela constitucionalidade integral da Lei da Dosimetria",
+     "url": "https://www.congressoemfoco.com.br/noticia/132181/moraes-vota-pela-constitucionalidade-integral-da-lei-da-dosimetria"
+    },
+    {
+     "titulo": "CNN Brasil: STF julga constitucionalidade da Lei da Dosimetria",
+     "url": "https://www.cnnbrasil.com.br/politica/stf-julga-constitucionalidade-lei-da-dosimetria/"
+    },
+    {
+     "titulo": "Migalhas: STF começa a julgar Lei da Dosimetria nesta sexta-feira",
+     "url": "https://www.migalhas.com.br/quentes/469859/stf-comeca-a-julgar-lei-da-dosimetria-nesta-sexta-feira"
+    },
+    {
+     "titulo": "STF: STF recebe primeiras ações contra Lei da Dosimetria",
+     "url": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-primeiras-acoes-contra-lei-da-dosimetria/"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "titulo": "Edmundo González volta à Venezuela: quem manda no país depois da queda de Maduro",
+   "secao": "Mundo",
+   "gancho": "O opositor reconhecido por vários países como vencedor da eleição de 2024 voltou do exílio na quinta (3), e dois dias depois o comboio de María Corina Machado foi atacado com pedras. A transição venezuelana, vizinha do Brasil, está em um momento decisivo.",
+   "slides": [
+    {
+     "titulo": "González volta à Venezuela",
+     "texto": "Depois de mais de dois anos exilado na Espanha, Edmundo González, apontado pela oposição como vencedor da eleição de 2024, desembarcou perto de Caracas. O país ainda não tem data para votar."
+    },
+    {
+     "titulo": "A eleição de 2024",
+     "texto": "González substituiu María Corina Machado, impedida de concorrer. A oposição divulgou atas indicando vitória folgada, mas o órgão eleitoral declarou Maduro vencedor. EUA e outros países reconheceram González."
+    },
+    {
+     "titulo": "A queda de Maduro",
+     "texto": "Maduro tomou posse para um terceiro mandato em janeiro de 2025. Cerca de um ano depois, forças americanas o capturaram em Caracas e o levaram a Nova York para responder por acusações de narcotráfico."
+    },
+    {
+     "titulo": "Quem governa hoje",
+     "texto": "Delcy Rodríguez, aliada de Maduro, é presidente interina, embora o prazo dado pela Justiça tenha vencido em julho. O governo Trump preferiu negociar com ela, e não com Machado, o que surpreendeu muitos venezuelanos."
+    },
+    {
+     "titulo": "Machado e o ataque",
+     "texto": "Machado voltou ao país em 25 de outubro e cobra eleição presidencial em 2027. No sábado (5), seu comboio foi atingido por pedras e garrafas a caminho de uma peregrinação. Não houve feridos, e os autores não foram identificados."
+    },
+    {
+     "titulo": "Presos políticos",
+     "texto": "Rodríguez anunciou indultos ainda neste mês para presos por 'violência política'. A ONG Foro Penal estima mais de 300 presos políticos no país."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Governo e parte da oposição negociam sob pressão dos EUA, sem Machado à mesa. Os pontos a observar são os indultos de dezembro e se haverá data para uma eleição presidencial."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "AP (via OPB), Al Jazeera, Reuters. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Edmundo González voltou à Venezuela na quinta-feira (3), depois de mais de dois anos de exílio na Espanha. Ele disputou a eleição de 2024 no lugar de María Corina Machado, e a oposição apresentou atas que apontavam sua vitória, mas o resultado oficial deu Maduro. Desde a captura de Maduro por forças americanas, o país é comandado pela presidente interina Delcy Rodríguez, com quem o governo Trump decidiu negociar. Machado, de volta desde outubro, pede eleição em 2027, e seu comboio foi atacado com pedras no sábado. Rodríguez promete indultos a presos políticos ainda em dezembro. O que você acha que precisa acontecer para a Venezuela ter uma eleição considerada legítima por todos os lados?",
+   "hashtags": [
+    "#Venezuela",
+    "#EdmundoGonzalez",
+    "#MariaCorinaMachado",
+    "#AmericaLatina",
+    "#Geopolitica",
+    "#AtlasDiario"
+   ],
+   "visual": "Mapa da Venezuela com Caracas e Guanare (estado de Portuguesa) marcados e a fronteira com o Brasil destacada. Linha do tempo: jul/2024 eleição; set/2024 exílio; jan/2025 posse de Maduro; captura de Maduro; 25/10/2026 volta de Machado; 3/12 volta de González. Fotos de agência (AP/Reuters) apenas com licença, ou fotos de domínio público na Wikimedia Commons com crédito.",
+   "fontes": [
+    {
+     "titulo": "AP (via OPB): Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "url": "https://www.opb.org/article/2026/12/04/edmundo-gonzalez-returns-to-venezuela/"
+    },
+    {
+     "titulo": "Al Jazeera: Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+     "url": "https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+    },
+    {
+     "titulo": "Al Jazeera: Stones thrown at Venezuelan opposition leader Machado's convoy",
+     "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "titulo": "Superquarta: Fed deve subir os juros nos EUA e Copom deve manter a Selic na quarta (9)",
+   "secao": "EUA",
+   "gancho": "Na quarta (9), o Fed e o Copom decidem os juros no mesmo dia. Nos EUA a expectativa é de alta e, no Brasil, de pausa. É o assunto econômico da semana para o público brasileiro, com efeito no dólar e no crédito.",
+   "slides": [
+    {
+     "titulo": "Superquarta: juros nos EUA e no Brasil",
+     "texto": "Na quarta (9), o Banco Central dos EUA e o Copom decidem os juros no mesmo dia. Lá, a aposta é de alta. Aqui, de manutenção. Entenda por quê."
+    },
+    {
+     "titulo": "O Fed deve subir",
+     "texto": "Os 93 economistas de uma pesquisa recente esperam alta de 0,25 ponto, levando a taxa americana para a faixa de 4% a 4,25%. O mercado ainda dá uma pequena chance de alta de 0,5 ponto."
+    },
+    {
+     "titulo": "Por que subir agora",
+     "texto": "A inflação americana (PCE) deve fechar o ano perto de 3,5%, quase o dobro da meta de 2%. Pesam o choque de energia da guerra com o Irã, iniciada em fevereiro, e as tarifas de importação."
+    },
+    {
+     "titulo": "Um sinal misto",
+     "texto": "Os EUA perderam 6 mil vagas em novembro, mas o desemprego caiu a 4%. O Fed, comandado por Kevin Warsh desde maio, também divulga as projeções para 2027. Trump vem pedindo cortes de juros."
+    },
+    {
+     "titulo": "E o Brasil?",
+     "texto": "A Selic está em 13,75%, depois de cortes ao longo do ano. O mercado espera que o Copom mantenha a taxa e só volte a cortar em 2027. A decisão sai às 18h de Brasília."
+    },
+    {
+     "titulo": "Por que isso pesa aqui",
+     "texto": "Juros mais altos nos EUA tendem a atrair dinheiro para lá e pressionar o dólar. O real já fechou a semana passada a R$ 5,71, com alta de 3,5%, também pelo adiamento do ajuste fiscal."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "O Fed anuncia às 16h de Brasília. Na quinta (10) sai a inflação de novembro nos EUA, e na sexta (11), o IPCA. No mesmo dia termina o prazo do orçamento americano."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Federal Reserve, Political.org (pesquisa com economistas), Space Money, Investidor10, Atlas Diário. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Quarta-feira (9) é dia de superquarta. O Federal Reserve, banco central dos EUA, deve subir os juros em 0,25 ponto, para a faixa de 4% a 4,25%, porque a inflação americana segue perto do dobro da meta, puxada pela energia mais cara desde a guerra com o Irã e pelas tarifas. No Brasil, o Copom deve manter a Selic em 13,75%, depois de uma série de cortes neste ano. Para quem vive aqui, a decisão americana importa: juros mais altos lá costumam fortalecer o dólar, que já subiu 3,5% na semana passada. As decisões saem às 16h (Fed) e às 18h (Copom), no horário de Brasília. Você acha que o Brasil deveria voltar a cortar juros mesmo com o Fed subindo?",
+   "hashtags": [
+    "#Superquarta",
+    "#Fed",
+    "#Copom",
+    "#Selic",
+    "#Juros",
+    "#Economia",
+    "#AtlasDiario"
+   ],
+   "visual": "Capa dividida com bandeiras dos EUA e do Brasil e as taxas atuais (3,75%-4% e 13,75%). Gráfico simples de barras: taxa do Fed hoje x esperada; Selic hoje x esperada. Card com horários das decisões. Foto oficial do prédio do Federal Reserve (federalreserve.gov, domínio público) e do Banco Central (Agência Brasil, com crédito).",
+   "fontes": [
+    {
+     "titulo": "Federal Reserve: calendário de reuniões do FOMC",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+     "titulo": "Political.org: Fed expected to raise interest rates on December 9 and again in early 2027, economists say",
+     "url": "https://political.org/2026/12/02/fed-expected-to-raise-interest-rates-on-december-9-and-again-in-early-2027-economists-say/"
+    },
+    {
+     "titulo": "Space Money: Copom e Fed decidem juros na Superquarta; veja a agenda",
+     "url": "https://www.spacemoney.com.br/economia/macroeconomia/superquarta-copom-fed-decisao-juros-agenda-semana"
+    },
+    {
+     "titulo": "Investidor10: Copom deve manter Selic em 13,75% na última reunião de 2026",
+     "url": "https://investidor10.com.br/noticias/copom-deve-manter-selic-em-13-75-na-ultima-reuniao-de-2026-124316/"
+    }
+   ]
+  }
+ ]
+}
