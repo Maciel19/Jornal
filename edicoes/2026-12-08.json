@@ -1,0 +1,425 @@
+{
+ "data": "2026-12-08",
+ "manchete": "Faltando quatro dias para a paralisação, Congresso negocia limites à guerra contra o Irã em troca de verba militar; governo Lula apresenta PEC fiscal de R$ 78 bi para 2027, e Amodei diz que só pausaria a IA com a China junto",
+ "abertura": "A terça começa com a Suprema Corte ouvindo o caso da prova de cidadania para votar no Arizona e com Washington contando os dias até o prazo de sexta (11) para financiar o governo. No Brasil, o mercado recebeu com cautela a segunda etapa do ajuste fiscal, a um dia da decisão de juros do Fed e do Copom.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "Mortes por ebola chegam ao maior nível semanal em três meses, e a Nigéria se declara livre do vírus",
+   "texto": "O Congo registrou 280 mortes confirmadas na semana até 3/12, o pior número desde o início de setembro, segundo análise da Bloomberg com dados do governo; o total chega a 12.668 casos e 6.289 mortes em oito províncias. No Kivu do Norte, só 77,7% dos contatos de doentes estão sendo acompanhados, contra a meta de 95%. A Nigéria se declarou livre do ebola após 42 dias sem casos novos, e Tedros (OMS) avisa que, se a violência não parar, conter o vírus Bundibugyo ficará 'quase impossível'.",
+   "fontes": [
+    {
+     "titulo": "Bloomberg via News Tribune: Ebola deaths reach three-month high as violence threatens Congo response",
+     "url": "https://www.newstribune.com/news/2026/dec/08/ebola-deaths-reach-three-month-high-as-violence/"
+    },
+    {
+     "titulo": "ABC News: DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain",
+     "url": "https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id=138719658"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Política internacional e geopolítica",
+    "Irã",
+    "Congresso"
+   ],
+   "historia": "paralisacao-dezembro-2026",
+   "titulo": "A quatro dias da paralisação, o preço do acordo no Congresso é limitar a guerra contra o Irã",
+   "oque": "O dinheiro do governo federal acaba às 23h59 de sexta (11). O acordo em discussão é uma lei provisória que mantém os gastos atuais até março, com uma trava: Democratas querem proibir o uso de verba para 'força contra o Irã' sem autorização do Congresso, em troca de liberar dinheiro para repor munições e navios. Ainda não há texto fechado, e uma prorrogação de só uma semana é o plano B.",
+   "contexto": "A emenda de Duckworth, Kaine e Merkley foi apresentada em 1º/12; na versão de Duckworth, até manter o bloqueio naval aos portos iranianos contaria como operação ofensiva. Segundo a Marinha, o bloqueio custa cerca de US$ 1 bilhão por mês, a guerra já custou US$ 48,3 bilhões e 17 militares americanos morreram. A disputa é um capítulo da velha briga entre Congresso e Casa Branca sobre quem decide ir à guerra: sem conseguir aprovar uma autorização ou proibição direta, o Congresso usa o 'poder da bolsa' (ver Vale Saber). Pesa também o calendário: o novo Senado, de maioria democrata (56 a 44), toma posse em 3 de janeiro.",
+   "lados": "Democratas dizem que a guerra nunca foi autorizada e que o orçamento é a última alavanca; Duckworth aceita cerca de US$ 48 bilhões extras para a Defesa se a trava passar. Entre republicanos há divisão: Hawley chamou a proposta de 'viável' e Collins se diz aberta a 'restrições razoáveis', mas o presidente da Câmara, Mike Johnson, rejeita limitar as opções do presidente, e Scalise quer uma prorrogação 'limpa'. O governo reage: um funcionário do Tesouro chamou a ideia de 'posição não séria', e Hegseth diz que, sem orçamento, armas não chegarão às tropas e aliados. A Casa Branca não disse se Trump assinaria.",
+   "proximo": "Para votar até sexta, o Senado precisa de texto nos próximos dias; Thune já abriu o trâmite usando como veículo um projeto da Câmara sobre ajuda à Ucrânia e sanções à Rússia. Observe se o acordo inclui a lei de defesa (NDAA) e a lei agrícola, e se vence a prorrogação curta. Sem acordo, a paralisação parcial começa no sábado (12).",
+   "fontes": [
+    {
+     "titulo": "HNGN: Senate Delays Shutdown Vote as Iran War Limits Stall Deal",
+     "url": "https://www.hngn.com/articles/274070/20261207/iran-war-limits-emerge-price-shutdown-deal.htm"
+    },
+    {
+     "titulo": "The Washington Sun: Senate Leaders Don't Rule Out a Weeklong Stopgap",
+     "url": "https://www.washingtonsun.com/congress/senate-leaders-government-funding-shutdown-weeklong-stopgap-iran-war"
+    },
+    {
+     "titulo": "NPR: Lawmakers face deadline to make a deal before government funding runs out",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6065580/lawmakers-face-deadline-to-make-a-deal-before-government-funding-runs-out"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Economia",
+   "temas": [
+    "Brasil e eleição",
+    "Economia",
+    "Contas públicas"
+   ],
+   "historia": "ajuste-fiscal-lula-2027",
+   "titulo": "Governo Lula apresenta a segunda etapa do ajuste fiscal: R$ 100 bilhões em 2027, com freio nos gastos quando a dívida sobe",
+   "oque": "O pacote anunciado na segunda (7) soma cerca de R$ 100,4 bilhões para 2027: R$ 78,4 bilhões em cortes via PEC e uns R$ 18 bilhões em receitas, como mais imposto sobre bancos, uma taxa nova sobre grandes empresas de tecnologia e mudanças na tributação da renda agrícola. A peça central é uma trava: sempre que a dívida bruta subir em relação ao PIB, o gasto só poderá crescer até 1,8% acima da inflação, e não mais 2,5%. O governo diz que a economia chega a R$ 300 bilhões até 2030.",
+   "contexto": "A dívida bruta está perto de 84% do PIB, uns 12 pontos acima do início do terceiro mandato, em 2023, e o dólar subiu forte na semana passada com o adiamento do pacote. A PEC também corta 30% de emendas parlamentares, dos fundos partidário e eleitoral e de despesas administrativas (fora saúde e educação), proíbe novas vinculações de gastos até 2030 e exige fonte de receita para qualquer despesa obrigatória nova. Ficaram de fora a regra do salário mínimo e os pisos de saúde e educação. Metade do que for economizado irá para um fundo de infraestrutura e produtividade. O anúncio foi feito pelo futuro ministro da Fazenda, Luiz Carlos Trabuco, ao lado do atual, Dario Durigan.",
+   "lados": "Trabuco diz que 'tempos difíceis pedem medidas complexas', que Lula não vetou nenhum corte e que o pacote não é 'bala de prata'. O mercado reagiu com cautela: o Ibovespa caiu 0,83%, para 168.867 pontos, com analistas dizendo que esperavam mais corte e menos imposto, e o economista Ivo Chermont disse à Reuters que gostou da intenção, mas não acha o plano crível. O dólar recuou 0,2%, a R$ 5,69. Há ainda o risco de o texto ser desidratado: cortar emendas mexe com o bolso dos próprios parlamentares que vão votá-lo.",
+   "proximo": "A PEC precisa de três quintos dos votos em dois turnos na Câmara e no Senado, que entram em recesso em duas semanas e trocam de composição em fevereiro, com o PL bem maior no Senado. Na quarta (9), o Copom decide a Selic, hoje em 13,75%, e vai comentar o pacote no comunicado.",
+   "fontes": [
+    {
+     "titulo": "Reuters via Yahoo Finance: Brazil unveils new fiscal package worth $17.7 billion",
+     "url": "https://finance.yahoo.com/economy/policy/articles/brazil-unveil-fiscal-package-reports-125311039.html"
+    },
+    {
+     "titulo": "InfoMoney: 'Tempos difíceis pedem medidas complexas', diz Trabuco sobre novo ajuste fiscal",
+     "url": "https://www.infomoney.com.br/politica/tempos-dificeis-pedem-medidas-complexas-diz-trabuco-sobre-novo-ajuste-fiscal/"
+    },
+    {
+     "titulo": "CNN Brasil: Bolsa cede após pacote fiscal aquém de expectativas; dólar cai a R$ 5,69",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-7-dezembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "China",
+    "Política internacional e geopolítica"
+   ],
+   "historia": "ia-regulacao-eua",
+   "titulo": "Amodei, da Anthropic, diz que só apoiaria uma pausa na IA se fosse global, verificável e com a China",
+   "oque": "Num post no X no fim de semana, Dario Amodei, CEO da Anthropic, escreveu que 'se houvesse uma pausa realmente global e verificável, que incluísse a China, então sim, deveríamos fazê-la', mas que as chances são 'muito baixas'. Ele descartou uma pausa só das empresas americanas e defendeu, no lugar, uma 'desaceleração global'. As ações da Anthropic caíram mais de 7% na manhã de segunda.",
+   "contexto": "O debate sobre pausar a IA ganhou força com o aumento de ataques hackers feitos com ajuda de IA; na semana passada, a NSA e as grandes empresas, Anthropic incluída, divulgaram um alerta conjunto pedindo reforço urgente da cibersegurança, e a Casa Branca deu até 31/12 para seis gigantes contratarem auditores externos. Mais cedo neste ano, Amodei liderou, com apoio de Sam Altman e Elon Musk, um apelo para 'cadenciar' o lançamento de modelos de ponta. A posição dele repete um dilema clássico das Relações Internacionais, o do controle de armas: ninguém quer se desarmar sozinho sem como verificar o que o rival faz.",
+   "lados": "Para Amodei, o caminho realista é atrasar a China com controle de exportação de chips, combate à 'destilação' (copiar modelos americanos treinando outros sobre suas respostas), segurança reforçada nos laboratórios e acordos mínimos, como linhas diretas para incidentes e a proibição dos usos militares 'mais horríveis'; isso daria 'pelo menos um ou dois anos a mais' para trabalho de segurança. Ele também argumenta que o próprio Partido Comunista pode frear a IA por vê-la como ameaça política. Quem defende uma pausa ampla diz que a corrida é justamente o risco, e críticos das empresas lembram que quem lucra com a corrida tem interesse em dizer que não dá para parar. Pequim não comentou.",
+   "proximo": "O prazo de 31/12 da Casa Branca para as equipes de segurança e auditores segue valendo. No Congresso, as restrições de chips para a China entraram na lei de defesa (NDAA), que pode ir no pacote de fim de ano. Observe a reação chinesa e se outros laboratórios assinam a ideia de 'desaceleração negociada'.",
+   "fontes": [
+    {
+     "titulo": "Bloomberg via Yahoo Finance: Anthropic CEO Says US Shouldn't Pause AI Unless China Joins",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-says-us-shouldn-083750200.html"
+    },
+    {
+     "titulo": "Fox News (live): China unlikely to abide by global AI pause, Anthropic CEO now admits",
+     "url": "https://www.foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "Petróleo"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Irã diz que quatro petroleiros bateram em minas em Ormuz; EUA negam que haja minas nas rotas principais",
+   "texto": "A Guarda Revolucionária afirmou na segunda (7) que petroleiros pegaram fogo ao usar 'canais não autorizados', sem dizer nomes, bandeiras ou vítimas; Reuters e AFP não conseguiram confirmar, e o Comando Central dos EUA chama alegações semelhantes de falsas. Ao mesmo tempo, os EUA disseram ter imobilizado um petroleiro no golfo de Omã para manter o bloqueio, e o petróleo subiu mais de US$ 1 por barril.",
+   "fontes": [
+    {
+     "titulo": "Khaleej Times: live updates, December 7, 2026",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026"
+    },
+    {
+     "titulo": "The Factum: Iran says four oil tankers hit mines and caught fire",
+     "url": "https://thefactum.ai/articles/2f2f3c1d-de4f-4b08-901b-25c971452679"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia"
+   ],
+   "historia": "ucrania-negociacoes-2026",
+   "titulo": "Kremlin diz que não há nova rodada de negociação sobre a Ucrânia marcada antes do Ano-Novo",
+   "texto": "Dmitri Peskov afirmou que Moscou não 'concordou oficialmente com nada' sobre outra reunião com EUA e Ucrânia, mas que é cedo para dizer que o processo travou; a última, em Abu Dhabi, em novembro, só rendeu troca de prisioneiros. A Europa pediu entrar na mesa, e Putin faz sua entrevista anual de fim de ano na quinta (10).",
+   "fontes": [
+    {
+     "titulo": "Latin Times: Kremlin says no new Ukraine talks are scheduled before New Year",
+     "url": "https://www.latintimes.com/kremlin-no-new-ukraine-talks-before-new-year-602341"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Eleições",
+    "Suprema Corte"
+   ],
+   "historia": "suprema-corte-arizona-cidadania",
+   "titulo": "Suprema Corte ouve hoje se o Arizona pode exigir prova documental de cidadania para registrar eleitores",
+   "texto": "Estão em jogo duas leis barradas pelas instâncias inferiores: a exigência de documento de cidadania no formulário estadual e o cancelamento de registros de supostos não cidadãos nos 90 dias antes da eleição. Os opositores dizem que a lei federal de 1993 (NVRA) só pede declaração sob juramento; o Partido Republicano diz que os estados mandam nas regras de quem vota, e a decisão pode valer para 2028, num país onde um estudo estima que 21 milhões de eleitores não têm o documento à mão.",
+   "fontes": [
+    {
+     "titulo": "ABC News: Supreme Court weighs Arizona proof-of-citizenship rule, voter purges",
+     "url": "https://abcnews.com/Politics/supreme-court-weighs-arizona-proof-citizenship-rule-voter/story?id=138726839"
+    },
+    {
+     "titulo": "CBS News: Supreme Court to hear fight over Arizona voting laws",
+     "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "STF",
+    "Bolsonaro"
+   ],
+   "historia": "stf-lei-dosimetria",
+   "titulo": "STF forma maioria de 6 a 0 para validar a Lei da Dosimetria, que pode reduzir a pena de Bolsonaro",
+   "texto": "O voto de Flávio Dino formou a maioria no plenário virtual, que vai até 15/12; faltam Cármen Lúcia, Fux, Fachin e Mendonça. A lei impede somar penas de crimes golpistas cometidos no mesmo contexto e pode baixar a pena de Bolsonaro de 27 anos e 3 meses para algo entre 20 e 22 anos; não é anistia, e Moraes decidirá caso a caso para pelo menos 455 condenados.",
+   "fontes": [
+    {
+     "titulo": "O Tempo: Com maioria já formada, julgamento sobre dosimetria continua no STF",
+     "url": "https://www.otempo.com.br/politica/judiciario/2026/12/7/com-maioria-ja-formada-julgamento-sobre-dosimetria-que-pode-beneficiar-bolsonaro-continua-no-stf"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Segurança pública",
+    "Congresso"
+   ],
+   "historia": "pec-maioridade-penal",
+   "titulo": "Comissão da Câmara vota hoje PEC que reduz a maioridade penal para 16 anos em todos os crimes",
+   "texto": "O texto do relator Mendonça Filho (PL-PE) prevê que jovens de 16 e 17 anos cumpram pena separados dos adultos e destina 10% da arrecadação das apostas à segurança. Aliados de Lula querem limitar a mudança a crimes hediondos, posição que o presidente defendeu na campanha; se aprovada, a PEC ainda precisa de dois turnos no plenário e passar pelo Senado.",
+   "fontes": [
+    {
+     "titulo": "Agenda do Poder: Câmara vota proposta que reduz maioridade penal de 18 para 16 anos",
+     "url": "https://agendadopoder.com.br/camara-vota-proposta-que-reduz-maioridade-penal-de-18-para-16-anos-em-todos-os-crimes/"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Juros",
+    "Inflação",
+    "EUA"
+   ],
+   "historia": "fed-dezembro-2026",
+   "titulo": "Fed começa hoje a reunião em que deve subir os juros, e a inflação de novembro sai na quinta",
+   "texto": "O mercado dá como quase certa uma alta de 0,25 ponto na quarta (9), o que levaria a taxa para 4%-4,25%, com a primeira entrevista de Kevin Warsh com novas projeções; os contratos futuros já embutem mais duas ou três altas em 2027. Na quinta, a inflação ao consumidor de novembro deve ficar em 3,7% em 12 meses, número que pode vir distorcido pela coleta interrompida na paralisação de 2025.",
+   "fontes": [
+    {
+     "titulo": "Gotrade: Fed Decision Dec 9 and CPI, US Stocks This Week",
+     "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/"
+    },
+    {
+     "titulo": "CNBC: Fed interest rate hike December 2026: What borrowers should know",
+     "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Ciência",
+    "Matemática"
+   ],
+   "historia": "ia-matematica-poincare",
+   "titulo": "OpenAI diz que sua IA refutou uma versão da conjectura de Poincaré, mas o resultado ainda não foi revisado",
+   "texto": "A empresa afirma que o modelo construiu infinitas 'esferas exóticas' em quatro dimensões, o que derrubaria a versão suave generalizada da conjectura, um dos problemas abertos mais famosos da topologia; publicou seis manuscritos, e só um parece verificado no provador Lean. Matemáticos independentes ainda precisam conferir; no mesmo dia, o DeepMind divulgou quase 28 mil traduções de artigos para o Lean feitas por IA, também sem validação humana.",
+   "fontes": [
+    {
+     "titulo": "The Neuron: Everything that happened in AI today, December 7",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Suprema Corte",
+    "Federalismo"
+   ],
+   "historia": "estados-regulam-centros-ice",
+   "titulo": "Suprema Corte rejeita recursos da GEO e mantém o poder de Washington sobre centro de detenção do ICE",
+   "texto": "A Corte se recusou na segunda (7) a ouvir dois recursos da operadora privada: ficam valendo a condenação a pagar salário mínimo a detentos que recebiam cerca de US$ 1 por dia e a lei estadual que permite inspeções sanitárias no centro de Tacoma. O governo federal comprou o prédio da GEO há semanas por US$ 453 milhões, o que pode complicar a aplicação, e outro processo ainda decide se o estado pode entrar no local.",
+   "fontes": [
+    {
+     "titulo": "Seattle Times via Yakima Herald: WA wins 2 ICE detention center cases as Supreme Court denies appeals",
+     "url": "https://www.yakimaherald.com/news/northwest/wa-wins-2-ice-detention-center-cases-as-supreme-court-denies-appeals/article_008b5224-ecf3-5a4a-875b-ce6107608158.html"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Justiça"
+   ],
+   "historia": "estados-regulam-centros-ice",
+   "titulo": "Juiz trava plano de transformar prisão desativada no Colorado em centro do ICE",
+   "texto": "O juiz federal S. Kato Crews decidiu que o governo não pode operar a antiga prisão de Hudson, que a GEO reformaria por um contrato de cinco anos, antes de fazer o estudo de impacto ambiental exigido por lei. A ação foi movida pelo procurador-geral do Colorado, mais um caso de estados usando leis ambientais e administrativas para frear a expansão da detenção.",
+   "fontes": [
+    {
+     "titulo": "The Gazette: Judge temporarily halts plans for ICE facility in Hudson",
+     "url": "https://gazette.com/2026/12/07/judge-temporarily-halts-plans-for-ice-facility-in-hudson/"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol",
+    "Champions League"
+   ],
+   "historia": "champions-2026-27",
+   "titulo": "Champions tem Barcelona x Manchester City hoje e Arsenal x Real Madrid amanhã",
+   "texto": "A sexta rodada da fase de liga tem ainda Aston Villa x PSG e Bayern x Slavia Praga nesta terça, e Liverpool x Porto e Dortmund x Inter na quarta. Gabriel Jesus, agora no Barça, reencontra o City, onde marcou 95 gols em 236 jogos.",
+   "fontes": [
+    {
+     "titulo": "UEFA: Champions League matchday 6 key stats and what to look out for",
+     "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Flamengo"
+   ],
+   "historia": "flamengo-tecnico-2027",
+   "titulo": "Flamengo avança por André Jardine para 2027, mas ainda sem anúncio oficial",
+   "texto": "O clube ofereceu contrato de um ano ao ex-técnico do São Paulo e da seleção olímpica, que deixou o Shabab Al Ahli, e passou à frente de clubes mexicanos, segundo a ESPN. Sites relatam acerto fechado no domingo, mas o Flamengo não confirmou; a janela de transferências no Brasil abre em 4 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "ESPN: Flamengo oferece um ano de contrato a Jardine",
+     "url": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17605631/flamengo-oferece-um-ano-contrato-jardine-da-mais-um-passo-fechar-com-treinador"
+    },
+    {
+     "titulo": "Lance!: Mercado da bola, movimentações desta segunda (7/12)",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-7-12.html"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Séries",
+    "Prêmios"
+   ],
+   "historia": "globo-de-ouro-2027",
+   "titulo": "'A Odisseia', de Christopher Nolan, lidera as indicações ao Globo de Ouro, com nove",
+   "texto": "O filme concorre a melhor drama, direção e trilha, com indicações para Matt Damon, Anne Hathaway, John Leguizamo e Samantha Morton; o espanhol 'La Bola Negra' (Netflix) e 'The Invite' (A24) vêm em seguida, com sete cada. Na TV, 'Beef' é o favorito, e a cerimônia será em 10 de janeiro, na CBS.",
+   "fontes": [
+    {
+     "titulo": "PBS NewsHour: Christopher Nolan's 'Odyssey' leads Golden Globes nominations with 9 nods",
+     "url": "https://www.pbs.org/newshour/arts/christopher-nolans-odyssey-leads-golden-globes-nominations-with-9-nods"
+    },
+    {
+     "titulo": "Yahoo: Golden Globes 2027 nominations live updates",
+     "url": "https://www.yahoo.com/entertainment/music/live/golden-globes-2027-nominations-live-updates-cara-delevingne-and-mike-colter-to-announce-the-nominees-this-morning-102309393.html"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde pública",
+    "Sarampo",
+    "Vacinas"
+   ],
+   "historia": "sarampo-eua-2026",
+   "titulo": "Sarampo: EUA têm o pior ano desde 1991, e estados e CDC divergem sobre quantos morreram",
+   "texto": "São 6.943 casos em 2026, o triplo de 2025, e o CDC emitiu na sexta um alerta nacional antes das viagens de fim de ano, criticado por médicos como tardio; o país perdeu o status de 'livre do sarampo' em novembro. Estados contam ao menos 17 mortes e o CDC, 12, porque o governo federal passou a usar só atestados de óbito; os epidemiologistas estaduais votaram na segunda uma definição comum de 'morte por sarampo'.",
+   "fontes": [
+    {
+     "titulo": "Latin Times: U.S. measles cases hit 6,943 in 2026, the highest since 1991",
+     "url": "https://www.latintimes.com/cdc-measles-advisory-us-cases-highest-since-1991-602315"
+    },
+    {
+     "titulo": "CNN via KIFI: What counts as a measles death?",
+     "url": "https://localnews8.com/health/cnn-health/2026/12/07/what-counts-as-a-measles-death-an-update-today-should-align-federal-and-state-totals/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "ONU",
+   "temas": [
+    "ONU",
+    "Ajuda humanitária",
+    "Política internacional e geopolítica"
+   ],
+   "historia": "apelo-humanitario-2027",
+   "titulo": "ONU pede US$ 37 bilhões para ajudar 148 milhões de pessoas em 2027, com Gaza no topo da lista",
+   "texto": "O apelo, lançado em Genebra, cobre 41 países e mira 13 milhões de pessoas a mais que o de 2026, que só recebeu cerca de 46% do que pediu. No mesmo dia, Guterres disse que o direito humanitário está 'sob ataque sério', com hospitais e escolas atingidos e a fome usada como arma, e a Assembleia Geral reafirmou apoio à UNRWA, cobrando que Israel suspenda restrições à agência.",
+   "fontes": [
+    {
+     "titulo": "UN News: Humanitarians seek $37 billion for aid operations in 2027",
+     "url": "https://news.un.org/en/story/2026/12/1168943"
+    },
+    {
+     "titulo": "UN News: Guterres: International humanitarian law under serious attack worldwide",
+     "url": "https://news.un.org/en/story/2026/12/1168944"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Trânsito",
+    "Segurança viária"
+   ],
+   "historia": "super-speeders-nyc",
+   "titulo": "Motorista com 1.159 multas de radar vira símbolo da lei que obriga 'super velozes' a instalar limitador",
+   "texto": "Segundo o Streetsblog, Eli Mbazbaz, que vive entre o Brooklyn e Nova Jersey, acumulou as multas desde 2023, quase todas por excesso de velocidade perto de escolas, e a família já pagou mais de US$ 71 mil. A lei estadual permite exigir limitador de velocidade de quem leva 16 multas em 12 meses, mas a cidade ainda precisa aprovar sua regulamentação, o que a presidente da Câmara Municipal, Julie Menin, promete para o ano que vem.",
+   "fontes": [
+    {
+     "titulo": "Streetsblog NYC: The man with a thousand speeding tickets",
+     "url": "https://nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "O 'poder da bolsa': quando o Congresso usa o orçamento para parar uma guerra",
+  "texto": "A Constituição americana dá ao presidente o comando das Forças Armadas, mas ao Congresso o poder de declarar guerra e de liberar dinheiro. Como declarações formais caíram em desuso desde 1942, o orçamento virou a principal arma do Legislativo. O exemplo clássico é a Emenda Case-Church, de junho de 1973, que proibiu gastar verba em combates no Vietnã, Laos e Camboja a partir de 15 de agosto daquele ano; depois vieram as Emendas Boland (1982-84), que vetaram dinheiro aos Contras na Nicarágua (e cujo desrespeito gerou o escândalo Irã-Contras), e o corte de fundos para a missão na Somália em 1994. A proposta democrata sobre o Irã segue essa tradição: não manda parar a guerra, mas proíbe pagar por ela sem autorização. O ponto fraco é que a lei de orçamento precisa da assinatura do presidente, que pode vetá-la, e um veto só cai com dois terços das duas Casas.",
+  "fontes": [
+   {
+    "titulo": "Congressional Research Service: Congressional Restrictions on U.S. Military Operations (RL33803)",
+    "url": "https://www.everycrsreport.com/reports/RL33803.html"
+   },
+   {
+    "titulo": "Foreign Policy: What Congress Could Do to Stop the War",
+    "url": "https://foreignpolicy.com/2026/04/28/congress-stop-iran-war-budget/"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm notícia hoje. Atualização em 'seguindo': novo balanço do ebola e o fim do surto na Nigéria; a eleição brasileira terminou em 25/10, sem novidade própria. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje a Anthropic volta no destaque sobre a pausa global da IA. Pelas avaliações, os destaques ficaram com política dos EUA ligada à geopolítica (Irã), Brasil/economia e regulação de IA; Israel ficou de fora (o governo Eisenkot só vai a voto no Knesset no fim da semana). Avisos: as minas em Ormuz são alegação do Irã, sem confirmação independente; o acerto do Flamengo com Jardine não foi confirmado pelo clube; a refutação da conjectura de Poincaré pela OpenAI ainda não passou por revisão independente; as projeções de juros e inflação nos EUA são expectativas do mercado. NPR, CNBC, The Hill, Washington Post, Gothamist, US News, Security Council Report e ReliefWeb bloquearam ou falharam no acesso; quando citados, os dados vêm de outras fontes que repercutiram o mesmo fato.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-08T12:14:05+00:00"
+}
