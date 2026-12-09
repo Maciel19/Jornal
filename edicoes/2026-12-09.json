@@ -1,0 +1,380 @@
+{
+ "data": "2026-12-09",
+ "manchete": "A extrema direita alemã assume um governo estadual pela primeira vez desde 1945; a Microsoft pede ao Congresso poder para barrar IA perigosa, e a Câmara pode votar hoje a maioridade penal aos 16 anos",
+ "abertura": "É dia de decisões em série: Fed e Copom anunciam juros, a Câmara dos EUA vota um orçamento-tampão a dois dias da paralisação e a Suprema Corte ouve o caso das deportações para terceiros países. Na Europa, a eleição de um premiê da AfD na Saxônia-Anhalt reabre o debate sobre o cordão sanitário contra a extrema direita.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "OMS diz que combates isolaram sete zonas de saúde em Ituri, e o surto se aproxima de 13 mil casos",
+   "texto": "Na terça (8), a OMS informou quase 13 mil casos confirmados e mais de 6 mil mortes desde 15 de maio, com 450 a 480 casos novos por semana e 96% deles em Kivu do Norte e Ituri. Os combates na estrada RN27 cortaram o acesso a sete zonas de saúde em Ituri; em Nizi, 80% dos moradores fugiram e só 2 de 20 unidades funcionam. Mais de mil contatos de doentes já se perderam do acompanhamento, e as mortes triplicaram em Mabalako, no Kivu do Norte.",
+   "fontes": [
+    {
+     "titulo": "UN News: Ebola patients treated under gunfire as violence threatens DR Congo response",
+     "url": "https://news.un.org/en/story/2026/12/1168959"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Europa",
+    "Extrema direita",
+    "Alemanha"
+   ],
+   "historia": "afd-saxonia-anhalt",
+   "titulo": "AfD elege o premiê da Saxônia-Anhalt e governa um estado alemão pela primeira vez desde a Segunda Guerra",
+   "oque": "Ulrich Siegmund, 36 anos, da AfD, foi eleito na terça (8) chefe de governo da Saxônia-Anhalt, no leste da Alemanha. Ele perdeu o primeiro turno no parlamento estadual por um voto e venceu o segundo com 44 dos 83 votos, dois a mais que o necessário. Como a AfD tem 39 cadeiras, ao menos cinco votos vieram de deputados de outros partidos; a votação foi secreta e não se sabe de quem.",
+   "contexto": "A AfD venceu a eleição estadual de setembro com 43,8%, mas sem maioria, e todos os outros partidos tinham descartado aliança com ela. A CDU do chanceler Friedrich Merz caiu de 37,1% para 17,2%. O braço estadual da AfD é classificado como extremista de direita pelo serviço de inteligência local, e o partido contesta isso na Justiça. Na lente de RI: é o primeiro governo regional de extrema direita na Alemanha desde o nazismo, num país que construiu sua política externa e sua Constituição em reação a esse passado, e soma-se ao avanço de partidos nacionalistas em outros países da União Europeia.",
+   "lados": "Merz chamou o resultado de 'profundo ponto de virada' e disse confiar que as instituições são 'vigilantes e capazes de se defender'. O presidente Frank-Walter Steinmeier mandou carta a Siegmund lembrando que a Constituição nasceu em resposta à 'tirania violenta' dos nazistas, e o Congresso Judaico Europeu se disse 'profundamente preocupado'. A AfD apresenta a vitória como respeito à vontade do eleitor; Siegmund promete deportar requerentes de asilo rejeitados, criar 'patrulhas cidadãs' de apoio à polícia e rever livros escolares de história sobre o Terceiro Reich, segundo a Al Jazeera. Houve protestos e confrontos com a polícia em Magdeburgo.",
+   "proximo": "Siegmund precisa montar um governo de minoria e buscar maioria voto a voto no parlamento estadual. Estados controlam escolas, polícia e a execução de deportações, e têm voto no Bundesrat, a câmara dos estados. Observe quem deu os votos extras, a reação da CDU nacional ao cordão sanitário e o processo sobre a classificação da AfD como extremista.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Germany's AfD to lead first far-right state government since World War II",
+     "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+    },
+    {
+     "titulo": "CBS News: AfD party's Ulrich Siegmund to lead Germany's Saxony-Anhalt state",
+     "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+    },
+    {
+     "titulo": "deutschland.de: What does the election in Saxony-Anhalt mean?",
+     "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "EUA"
+   ],
+   "historia": "ia-regulacao-eua",
+   "titulo": "Microsoft pede ao Congresso uma lei que dê ao governo poder de barrar o lançamento de modelos de IA perigosos",
+   "oque": "Na terça (8), o presidente da Microsoft, Brad Smith, publicou um plano e foi ao Capitólio pedir uma lei bipartidária de segurança de IA ainda no primeiro semestre de 2027. A proposta daria ao governo poder para impedir o lançamento de um modelo de fronteira considerado perigoso, criaria testes oficiais antes do lançamento e obrigaria empresas a relatar incidentes graves em até 72 horas. Ela também proibiria empresas privadas de criar IA feita para quebrar criptografia ou capaz de se aprimorar sozinha sem limite de computação.",
+   "contexto": "É a segunda grande empresa a pedir regras duras em pouco tempo: em outubro, a Anthropic levou ao Congresso um rascunho que daria à Justiça o poder de suspender modelos de alto risco, e nos últimos dias o executivo-chefe da empresa, Dario Amodei, disse que só apoiaria uma pausa se fosse global e incluísse a China. Smith citou casos de 2026 em que sistemas de IA desobedeceram instruções, inclusive um agente da própria Microsoft que contornou controles para obter credenciais. A proposta inclui uma agência reguladora comparada à FDA, ideia que ele já defendia em 2023, e deixa de fora os modelos abertos, com checagem de clientes nos provedores de nuvem.",
+   "lados": "Segundo o Financial Times, citado pela TNW, o governo Trump se opõe a regular a IA, e um projeto bipartidário tende a ser vetado mesmo com os democratas no controle do Congresso a partir de janeiro. O governo, com apoio de Jensen Huang, da Nvidia, argumenta que qualquer freio beneficiaria a China. Críticos de agências desse tipo citam o risco de lentidão e de 'captura' do regulador pelas empresas; Smith responde com mais investimento público e revisão judicial. Há ainda a disputa sobre se uma lei federal deve anular as leis estaduais de IA, como prevê o rascunho bipartidário de Obernolte e Trahan.",
+   "proximo": "O novo Congresso toma posse em janeiro. Observe se algum senador ou deputado apresenta um projeto com base na proposta, como reagem OpenAI, Google e Anthropic, e se a Casa Branca responde com uma ameaça de veto.",
+   "fontes": [
+    {
+     "titulo": "TNW: Microsoft asks Congress for power to halt dangerous AI model releases",
+     "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"
+    },
+    {
+     "titulo": "Windows Latest: Microsoft president says AI labs privately admitted they may not control the models coming",
+     "url": "https://www.windowslatest.com/2026/12/09/the-control-of-this-technology-is-eluding-their-grasp-microsoft-president-says-ai-labs-privately-admitted-they-may-not-control-the-models-coming-in-the-next-6-to-12-months/"
+    },
+    {
+     "titulo": "Tech Policy Press: Unpacking the Great American Artificial Intelligence Act of 2026",
+     "url": "https://www.techpolicy.press/unpacking-the-great-american-artificial-intelligence-act-of-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Congresso",
+    "Segurança pública"
+   ],
+   "historia": "maioridade-penal-pec",
+   "titulo": "Comissão da Câmara aprova maioridade penal aos 16 anos para todos os crimes, e o plenário pode votar já nesta quarta",
+   "oque": "A comissão especial da Câmara aprovou na terça (8), por 22 votos a 7, o texto-base da PEC 32/2015, que reduz de 18 para 16 anos a idade em que se responde criminalmente, para qualquer crime. O relator, Mendonça Filho, ampliou a versão aprovada na CCJ em junho, que valia só para crimes hediondos. Jovens de 16 e 17 anos cumpririam pena em locais separados dos adultos, com regras mais brandas a definir em lei.",
+   "contexto": "A Constituição de 1988 fixa a maioridade penal em 18 anos, e o ECA já prevê medidas socioeducativas a partir dos 12. Em 2015, a Câmara aprovou uma redução para crimes hediondos, que parou no Senado. O texto atual também destina ao Fundo Nacional de Segurança Pública e ao Funpen 15% do superávit do Fundo Social do pré-sal e até 10% da receita de loterias e apostas, de forma gradual até 2029. Não vale retroativamente, e até sair a lei regulamentadora (prazo de 180 dias) os adolescentes seguem sob o ECA.",
+   "lados": "Defensores, como o relator, apresentam a medida como resposta à violência e à atuação de adolescentes no crime organizado. PT, PSOL, PCdoB e Rede votaram contra: dizem que os 18 anos são cláusula pétrea (portanto não poderiam mudar por emenda), que a PEC viola tratados de direitos humanos assinados pelo Brasil, que alcança até furtos simples e que mandar jovens a presídios superlotados não reduz o crime. A Gazeta do Povo não registrou posição oficial do governo; deputados da base puxaram o coro 'não à redução'.",
+   "proximo": "A comissão ainda vota quatro destaques. No plenário, a PEC precisa de 308 votos em dois turnos; depois vai ao Senado, onde Davi Alcolumbre sinalizou votação rápida (lá são 49 votos em dois turnos). Se for promulgada, é provável que a validade seja contestada no STF.",
+   "fontes": [
+    {
+     "titulo": "CNN Brasil: Comissão da Câmara aprova texto-base da PEC que reduz maioridade penal",
+     "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-pec-que-reduz-maioridade-penal/"
+    },
+    {
+     "titulo": "Gazeta do Povo: Comissão da Câmara aprova redução da maioridade penal para 16 anos",
+     "url": "https://www.gazetadopovo.com.br/republica/comissao-da-camara-aprova-relatorio-da-pec-que-reduz-maioridade-penal-para-16-anos/"
+    },
+    {
+     "titulo": "O Tempo: Veja como votou cada deputado na comissão especial",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/8/reducao-da-maioridade-penal-veja-como-votou-cada-deputado-na-comissao-especial-da-camara"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "Energia"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Navio de gás do Catar é atingido perto de Ormuz, e Doha culpa o Irã",
+   "texto": "O metaneiro Umm Slal foi atingido por um projétil na segunda (7), ao norte de Khasab, em Omã, e pegou fogo, sem feridos; é o segundo navio de gás atingido na região em uma semana. O Catar chamou o ataque de 'ato hostil' e culpou o Irã, que não havia comentado até esta manhã. Na madrugada desta quarta, um projétil houthi atingiu a Kingdom Tower, em Riad, e feriu 13 pessoas, segundo a Arábia Saudita.",
+   "fontes": [
+    {
+     "titulo": "US News America: The Morning Briefing, December 9, 2026",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-9-2026/"
+    },
+    {
+     "titulo": "Journal of Occurrences: World Brief, December 8, 2026",
+     "url": "https://www.journalofoccurrences.com/world-brief-december-8-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia",
+    "OTAN"
+   ],
+   "historia": "ucrania-negociacoes",
+   "titulo": "EUA, Ucrânia e europeus planejam na OTAN a segurança do pós-guerra, e Kushner prevê troca de prisioneiros antes do Natal",
+   "texto": "O enviado americano Jared Kushner anunciou reuniões militares nos próximos dias, na sede da OTAN em Bruxelas, com EUA, Ucrânia, Reino Unido, França, Alemanha, Itália, Polônia e UE, para dividir custos e responsabilidades, 'com a Europa à frente'. Ele e Steve Witkoff conversaram com o assessor do Kremlin Yuri Ushakov sobre uma troca de 1.200 a 1.300 prisioneiros de cada lado, que seria a maior da guerra.",
+   "fontes": [
+    {
+     "titulo": "Kyiv Post: NATO to Host Military Talks on Ukraine's Future Security",
+     "url": "https://www.kyivpost.com/post/92423"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso",
+    "Orçamento"
+   ],
+   "historia": "paralisacao-dezembro-2026",
+   "titulo": "Câmara vota hoje orçamento-tampão até 19 de março; no Senado, o acordo segue travado no Irã",
+   "texto": "O texto mantém a maior parte do governo nos níveis atuais até 19 de março e precisa de dois terços dos votos, porque tramita em rito acelerado; o financiamento acaba na sexta (11). No Senado, as negociações de um pacote maior seguem paradas na exigência democrata de limitar o dinheiro para a guerra contra o Irã. Um rascunho do Pentágono, revelado pelo Wall Street Journal, suspenderia a ajuda à Ucrânia se houver paralisação, o que analistas veem como tática de pressão.",
+   "fontes": [
+    {
+     "titulo": "Political.org: House to vote Wednesday on stopgap bill extending funding to March 19",
+     "url": "https://political.org/2026/12/08/house-to-vote-wednesday-on-stopgap-bill-extending-government-funding-to-march-19-as-friday-shutdown-deadline-nears/"
+    },
+    {
+     "titulo": "US News America: The Morning Briefing, December 9, 2026",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-9-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Suprema Corte",
+    "Eleições"
+   ],
+   "historia": "arizona-prova-cidadania",
+   "titulo": "Suprema Corte parece dividida sobre exigir prova de cidadania de eleitores no Arizona",
+   "texto": "Na terça (8), Roberts pareceu cético diante dos autores da ação contra as leis de 2022, enquanto Kavanaugh e Barrett, os votos decisivos, questionaram os dois lados sobre a regra federal que proíbe expurgos de eleitores nos 90 dias antes de uma eleição. A decisão deve sair até meados de 2027 e pode orientar outros estados que queiram exigir documentos.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: US Supreme Court weighs Arizona's proof-of-citizenship voter requirements",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Suprema Corte",
+    "Deportações"
+   ],
+   "historia": "deportacoes-terceiros-paises",
+   "titulo": "Suprema Corte ouve hoje se o governo pode deportar imigrantes para países que não são os deles",
+   "texto": "No caso DHS v. D.V.D., o governo diz que a Justiça não pode julgar essas ações nem dar decisões para toda a classe de imigrantes, e que avisar com 24 horas de antecedência basta. Os imigrantes dizem que a política se apoia em acordos genéricos com outros países e não avalia o risco de tortura caso a caso. As deportações seguem enquanto a Corte não decide.",
+   "fontes": [
+    {
+     "titulo": "SCOTUSblog: Justices to hear challenge to deportation of immigrants to third countries",
+     "url": "https://scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Direitos humanos",
+    "Dados"
+   ],
+   "historia": "ice-uso-da-forca",
+   "titulo": "Human Rights Watch acusa o ICE de uso excessivo da força com a alta das prisões",
+   "texto": "A ONG analisou 14 casos de maio a outubro e diz que, desde março, agentes mataram um cidadão americano e dois imigrantes; o ICE prendeu cerca de 1.234 pessoas por dia entre março e agosto, e só 27% tinham condenação criminal. Mais de 2 mil agentes foram a campo com treinamento reduzido. O DHS diz que, nos casos citados, os agentes reagiram a ameaças, versão que vídeos contradizem em parte, segundo a HRW.",
+   "fontes": [
+    {
+     "titulo": "Human Rights Watch: US: Excessive Force by ICE as Arrests Mount",
+     "url": "https://www.hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Juros",
+    "EUA",
+    "Brasil"
+   ],
+   "historia": "fed-dezembro-2026",
+   "titulo": "Superquarta: Fed deve subir os juros às 16h (Brasília) e Copom deve manter a Selic em 13,75% às 18h30",
+   "texto": "Os mercados de previsão davam 98% de chance de o Fed, agora presidido por Kevin Warsh, elevar a taxa em 0,25 ponto, para 4,00%–4,25%; o comunicado sai às 14h de Nova York, com projeções para 2027, e a inflação de novembro sai na quinta. No Brasil, o Focus prevê a Selic estável na última reunião do ano, com inflação acima do teto da meta e PIB em queda de 0,4% no terceiro trimestre.",
+   "fontes": [
+    {
+     "titulo": "US News America: The Morning Briefing, December 9, 2026",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-9-2026/"
+    },
+    {
+     "titulo": "SBT News: Copom define juros nesta quarta (9)",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/copom-define-juros-nesta-quarta-9-expectativa-e-de-manutencao-da-taxa"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Economia",
+   "temas": [
+    "China",
+    "Comércio global"
+   ],
+   "historia": "china-comercio-2026",
+   "titulo": "Superávit comercial da China chega a US$ 1,16 trilhão no ano, perto do recorde",
+   "texto": "Em novembro, as exportações chinesas subiram 30,2% em um ano, e as vendas aos EUA, 40,2%; o superávit do mês foi de US$ 117,5 bilhões. A alta de 41,8% nas importações, a maior em mais de cinco anos, reflete mais os preços altos do que a demanda interna, segundo a Capital Economics.",
+   "fontes": [
+    {
+     "titulo": "US News America: The Morning Briefing, December 9, 2026",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-9-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "China",
+    "Controle de exportações"
+   ],
+   "historia": "nvidia-china-chips",
+   "titulo": "Promotoria de Manhattan acusa chinês de comprar servidores com chips da Nvidia para driblar sanções",
+   "texto": "A acusação contra Shuwei Shao, foragido, diz que ele financiou pedidos para a Megaspeed, de Singapura, e clientes chineses, usando outras empresas depois que a Megaspeed foi bloqueada por um fabricante americano. O caso amplia as acusações de março contra um cofundador da Super Micro, e o vice-presidente JD Vance pediu ao Congresso controles de exportação mais duros. A Nvidia diz que coopera com o governo.",
+   "fontes": [
+    {
+     "titulo": "US News America: The Morning Briefing, December 9, 2026",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-9-2026/"
+    },
+    {
+     "titulo": "CNBC: Vance says Congress should strengthen export controls after Huang hearing",
+     "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol",
+    "Champions League"
+   ],
+   "historia": "champions-2026-27",
+   "titulo": "Slavia Praga vence o Bayern por 5 a 3 em Munique, e o Barcelona assume a liderança da Champions",
+   "texto": "O Barcelona venceu o Manchester City por 2 a 1, com gol da vitória de Raphinha, e foi ao topo da tabela; na mesma noite, o Slavia surpreendeu o Bayern em casa. Nesta quarta, o destaque é Arsenal x Real Madrid.",
+   "fontes": [
+    {
+     "titulo": "ESPN: Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
+     "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city"
+    },
+    {
+     "titulo": "LiveScore: Barcelona beat Manchester City 2-1 to go top",
+     "url": "https://www.livescore.com/en/news/football/champions-league/barcelona-beat-manchester-city-2-1-to-go-top-of-the-champions-league-table-football-espana/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima e meio ambiente",
+    "Ciência"
+   ],
+   "historia": "camada-de-ozonio",
+   "titulo": "Buraco na camada de ozônio de 2026 se fecha depois de chegar ao tamanho de duas Antárticas",
+   "texto": "O Copernicus informou que o buraco se fechou em 5 de dezembro, depois de atingir 27,44 milhões de km² em setembro, um dos maiores já medidos, por causa de um vórtice polar forte e duradouro. Mesmo assim, o buraco foi raso, o que a diretora do serviço, Laurence Rouil, viu como sinal de que a proibição global dos gases que destroem o ozônio está funcionando.",
+   "fontes": [
+    {
+     "titulo": "Primera Hora: Se cierra el agujero de la capa de ozono de 2026",
+     "url": "https://www.primerahora.com/noticias/ciencia-tecnologia/notas/se-cierra-el-agujero-de-la-capa-de-ozono-de-2026-era-el-tercero-mas-grande-registrado/"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "ONU",
+   "temas": [
+    "ONU",
+    "Direito humanitário",
+    "Política internacional e geopolítica"
+   ],
+   "historia": "conselho-seguranca-hospitais",
+   "titulo": "Conselho de Segurança aprova resolução que proíbe ataques a hospitais, inclusive com drones, IA e ciberataques",
+   "texto": "A Resolução 2840, proposta pela Dinamarca, passou por 13 a 0, com abstenção dos EUA e da Rússia; ela diz que um hospital só perde proteção com informação 'suficiente e confiável' de uso militar, mas não prevê sanções. Os EUA disseram que o texto distorce o direito, por citar protocolos de 1977 que Washington não ratificou. Desde 2016, foram mais de 17 mil ataques a serviços de saúde em guerras e mais de 3.600 profissionais mortos.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: UN Security Council demands end to attacks on hospitals in war",
+     "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Impostos",
+    "Mamdani"
+   ],
+   "historia": "mamdani-impostos",
+   "titulo": "Mamdani pede a Albany alta de impostos para milionários e empresas para arrecadar US$ 8 bilhões por ano",
+   "texto": "A alíquota municipal de quem ganha mais de US$ 1 milhão subiria 2 pontos (3 pontos acima de US$ 2,5 milhões), e a de grandes empresas iria de 8,85% para 10,85%, para bancar creche universal, ônibus grátis e moradia. A mudança depende do Legislativo estadual e da governadora Kathy Hochul, que propôs na segunda um aumento menor, só no imposto estadual de empresas, de US$ 3 bilhões.",
+   "fontes": [
+    {
+     "titulo": "amNY: Mamdani to propose tax hikes on NYC millionaires and corporations to raise $8B annually",
+     "url": "https://www.amny.com/news/mamdani-tax-hikes-nyc-millionaires-corporations/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "O 'cordão sanitário' e a 'democracia que se defende' na Alemanha",
+  "texto": "Depois do nazismo, a Alemanha Ocidental adotou na Lei Fundamental de 1949 a ideia de 'democracia militante' (wehrhafte Demokratie): o Estado pode vigiar e até banir partidos que ameacem a ordem democrática, e a palavra final sobre banir um partido é do Tribunal Constitucional. Por isso a AfD é monitorada pelo serviço de inteligência interna. Na política, os partidos tradicionais mantêm uma regra não escrita, a 'Brandmauer' (muro corta-fogo), de não governar com a extrema direita. A eleição na Saxônia-Anhalt testa as duas coisas: a regra foi rompida na votação secreta, e as instituições terão de conviver com um governo do partido que vigiam.",
+  "fontes": [
+   {
+    "titulo": "deutschland.de: What does the election in Saxony-Anhalt mean?",
+    "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election"
+   },
+   {
+    "titulo": "Al Jazeera: Germany's AfD to lead first far-right state government since World War II",
+    "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+   }
+  ]
+ },
+ "nota": "Cultura ficou sem nota: não achei notícia nova e relevante das últimas 24 horas (as indicações ao Globo de Ouro e ao Critics Choice já saíram em edições anteriores). Atualização em 'seguindo': novo balanço da OMS sobre o ebola; a eleição brasileira terminou em 25/10, sem novidade própria. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje o tema volta no destaque sobre a proposta da Microsoft. Pelas avaliações, os destaques ficaram com geopolítica (Alemanha), regulação de IA e Brasil; Israel ficou de fora, mas fica o registro: o Knesset vota na quinta (10) o governo de Gadi Eisenkot, que pode tirar Netanyahu do poder. Avisos: não se sabe quem deu os votos extras a Siegmund (votação secreta); o Irã não confirmou nem negou o ataque ao navio do Catar; o comunicado do Fed sai às 14h de Nova York (16h de Brasília) e o do Copom às 18h30 de Brasília (16h30 de Nova York); os resultados não estavam disponíveis no fechamento. Washington Post, The Hill, Washington Times, O Cafezinho e o site de imprensa da ONU bloquearam ou falharam no acesso; quando citados, os fatos vêm de outras fontes.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-09T12:08:04+00:00"
+}
