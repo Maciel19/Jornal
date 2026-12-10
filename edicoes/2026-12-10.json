@@ -1,0 +1,404 @@
+{
+ "data": "2026-12-10",
+ "manchete": "Knesset vota hoje o governo de Eisenkot, que pode encerrar a era Netanyahu; Câmara aprova taxação de bancos e big techs, e Fed sobe os juros enquanto o Copom segura a Selic",
+ "abertura": "Israel pode trocar de primeiro-ministro no fim da tarde, num governo de minoria que depende da abstenção dos partidos árabes. Nos EUA, a Suprema Corte pareceu dividida sobre deportações para terceiros países, e o Senado ainda não fechou o orçamento a dois dias da paralisação.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "Tedros pede ao Conselho de Segurança uma trégua humanitária de seis meses para conter o ebola",
+   "texto": "Na quarta (9), o diretor-geral da OMS pediu ao Conselho uma resolução nos moldes da 2532, de 2020, que cobrou pausas nos conflitos durante a Covid. O surto soma cerca de 12.700 casos confirmados e 6.300 mortes desde maio; a transmissão já parou em quatro das oito províncias afetadas, mas segue nas quatro em guerra. O chefe da missão da ONU, James Swan, alertou que a epidemia pode superar a da África Ocidental (2013-2016).",
+   "fontes": [
+    {
+     "titulo": "UN News: Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+     "url": "https://news.un.org/en/story/2026/12/1168970"
+    },
+    {
+     "titulo": "AP/ABC News: UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
+     "url": "https://abcnews.com/US/wireStory/health-chief-urges-demand-truce-tackle-ebola-epidemic-138798437"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Israel",
+    "Eleições"
+   ],
+   "historia": "israel-governo-eisenkot",
+   "titulo": "Knesset vota hoje o governo de minoria de Gadi Eisenkot, que tiraria Netanyahu do poder",
+   "oque": "O Parlamento de Israel faz às 17h30 locais (10h30 em Nova York) o voto de confiança no governo do ex-chefe do Exército Gadi Eisenkot. Se aprovado, ele toma posse na hora e Netanyahu, o premiê mais longevo do país, vai para a oposição.",
+   "contexto": "Nenhum bloco fez 61 das 120 cadeiras na eleição de 27 de outubro, e o presidente Herzog deu a Eisenkot a primeira chance de formar governo. A coalizão dele chegou a cerca de 54 cadeiras depois que o partido ultraortodoxo Judaísmo Unido da Torá (7) trocou de lado, em troca da volta da isenção do serviço militar para estudantes religiosos, e de deserções no partido de Bennett. Como abstenções não contam, basta ter mais votos a favor do que contra: os partidos árabes (19 cadeiras) prometeram se abster, o que dá a Eisenkot uma maioria técnica sem precisar deles na coalizão. Na quarta, o novo bloco já aprovou por 65 a 44 a revogação de uma lei central da reforma judicial de Netanyahu.",
+   "lados": "Netanyahu chama a coalizão de 'governo da esquerda e de apoiadores do terror' e pediu que a base 'pare' Eisenkot; houve protesto da direita na frente do Knesset na quarta. Os partidos árabes rejeitam o rótulo, dizem querer Netanyahu fora, mas reclamam de serem excluídos; o Ra'am negou ter acordo informal com Eisenkot. Os números de cadeiras divergem um pouco entre veículos.",
+   "proximo": "Se passar, a primeira meta declarada de Eisenkot é criar uma comissão de inquérito estatal sobre o 7 de outubro, que o governo Netanyahu evitou. Um governo sem 61 cadeiras é frágil: se cair, Israel volta às urnas. Fora do cargo, Netanyahu perde influência sobre o próprio julgamento por corrupção e sobre o mandado de prisão do TPI.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
+    },
+    {
+     "titulo": "AP/KSAT: Israeli parliament set to vote on Eisenkot coalition government",
+     "url": "https://www.ksat.com/news/world/2026/12/10/israeli-parliament-set-to-vote-on-eisenkot-coalition-government-and-other-mideast-news/"
+    },
+    {
+     "titulo": "Haaretz: Knesset to Vote on Eisenkot's Government",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Suprema Corte",
+    "Deportações"
+   ],
+   "historia": "deportacoes-terceiros-paises",
+   "titulo": "Suprema Corte parece dividida sobre deportar imigrantes para países que não são os deles com aviso de 24 horas",
+   "oque": "Na quarta (9), a Corte ouviu o caso DHS v. D.V.D., sobre deportações para 'terceiros países' como El Salvador, Líbia e Sudão do Sul, usadas quando o país de origem não aceita a pessoa ou quando um juiz viu risco de tortura lá. A questão é se essas remoções, e o pouco processo que os imigrantes recebem antes delas, são legais e constitucionais.",
+   "contexto": "Um juiz federal de Massachusetts, Brian Murphy, havia suspendido a política, mas a Suprema Corte deixou o governo continuar enquanto julga o mérito. Pela regra atual, o imigrante tem 24 horas para alegar risco de tortura no novo destino, e o governo se apoia em garantias diplomáticas genéricas dos países receptores. É um caso que junta direito internacional (a proibição de devolver alguém a um lugar onde será torturado) e o poder do presidente em política externa.",
+   "lados": "O procurador-geral D. John Sauer disse que as deportações dependem de negociações e prazos apertados, que até 72 horas de atraso seriam 'um enorme problema' e que a lei proíbe os tribunais de revisar essas decisões. O advogado dos imigrantes, Matthew Adams, disse que o governo rompe com cerca de 50 anos de prática ao negar audiência. Kavanaugh questionou o prazo de 24 horas; Roberts mostrou receio de interferir em diplomacia; Gorsuch sugeriu uma saída mais estreita, com contestações individuais; Alito disse que processos longos podem adiar remoções indefinidamente.",
+   "proximo": "A decisão deve sair até o fim do ano judiciário, em junho. Enquanto isso, os voos para terceiros países continuam.",
+   "fontes": [
+    {
+     "titulo": "Roll Call: Supreme Court wrestles with Trump’s deportations",
+     "url": "https://www.rollcall.com/2026/12/09/supreme-court-wrestles-with-trumps-deportations"
+    },
+    {
+     "titulo": "SCOTUSblog: Justices to hear challenge to third-country deportations",
+     "url": "https://scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Ajuste fiscal",
+    "Impostos"
+   ],
+   "historia": "ajuste-fiscal-lula-2027",
+   "titulo": "Câmara aprova, por 361 a 122, a taxação de bancos e big techs do ajuste fiscal, mas tira o imposto do agro rico",
+   "oque": "Na noite de quarta (9), os deputados aprovaram o texto-base do projeto de lei do segundo pacote fiscal do governo Lula. Ele sobe a CSLL dos bancos de 20% para 25%, cria uma Cide-Digital de 5% sobre grandes empresas de tecnologia e passa a cobrar 5% de IR de pessoas físicas em LCI, LCA, CRI e CRA emitidas a partir de 2027.",
+   "contexto": "É a segunda etapa do ajuste prometido para o quarto mandato: a primeira, aprovada em novembro, limitou o crescimento real dos gastos a 2% ao ano. O governo mira um impacto de cerca de R$ 100 bilhões em 2027, somando este projeto e uma PEC que ainda está no Senado. O relator Cláudio Cajado (PP-BA) retirou o imposto sobre altas rendas rurais, após pressão da bancada do agro, e chegou a incluir a liberação do cigarro eletrônico para compensar, mas os deputados derrubaram esse ponto. A arrecadação prevista caiu para R$ 17,5 bilhões em 2027 (R$ 74,1 bilhões até 2030). Os relatos divergem sobre o alcance final do trecho do vape; o SP Diário informa que ele foi retirado.",
+   "lados": "Governistas dizem que a conta recai sobre o grande capital e preserva programas sociais. A oposição afirma que o plano quase não corta gastos e vai encarecer crédito e serviços. O mercado reagiu mal, por ver pouco corte de despesa com dívida perto de 85% do PIB.",
+   "proximo": "A Câmara ainda vota os destaques; depois o texto vai ao Senado. Hugo Motta se reúne hoje com a equipe econômica. Também hoje, o Congresso faz sessão para tentar derrubar vetos de Lula a reajustes de servidores em 2027 e 2028.",
+   "fontes": [
+    {
+     "titulo": "Terra/Estadão Conteúdo: Câmara aprova texto-base de projeto que tributa bancos e big techs e cobra IR de LCI e LCA",
+     "url": "https://www.terra.com.br/economia/camara-aprova-texto-base-de-projeto-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca,d333fb4a0302c84eede93ef7af06fccd7j0m4fdb.html"
+    },
+    {
+     "titulo": "SP Diário: Câmara aprova taxação de big techs e alta de imposto de bancos, mas livra agro rico e barra cigarro eletrônico",
+     "url": "https://spdiario.com.br/noticias/politica/camara-aprova-taxacao-de-big-techs-e-alta-de-imposto-de-bancos-mas-livra-agro-rico-e-barra-cigarro-eletronico.html"
+    },
+    {
+     "titulo": "Jornal Económico: Segundo pacote fiscal de Lula avança no Congresso brasileiro",
+     "url": "https://jornaleconomico.sapo.pt/noticias/segundo-pacote-fiscal-de-lula-avanca-no-congresso-brasileiro/"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Rússia",
+    "Ucrânia",
+    "Guerra"
+   ],
+   "historia": "ucrania-negociacoes",
+   "titulo": "Putin diz que Rússia vai tomar toda Zaporíjia, no dia de conversas de paz sem os russos",
+   "texto": "Em reunião televisionada, Putin disse que tomará toda a região de Zaporíjia e que o resto de Donetsk segue prioridade; o chefe do Estado-Maior, Gerasimov, disse que as tropas avançam cerca de 1.000 km² por mês. No mesmo dia, EUA, Ucrânia e europeus se reuniram sem a Rússia, e um ataque ucraniano em Taganrog deixou mortos, segundo o governador de Rostov.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera/Reuters: Putin pledges to take Zaporizhia; Ukraine attack kills 8 in western Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso",
+    "Irã"
+   ],
+   "historia": "paralisacao-dezembro-2026",
+   "titulo": "Câmara aprova orçamento-tampão até 19 de março; Senado barra pacote de Thune, e paralisação começa no sábado se nada mudar",
+   "texto": "A Câmara aprovou por 344 a 74 a extensão do orçamento, sem verba extra para a guerra contra o Irã. No Senado, os democratas derrubaram o projeto de Thune porque não há acordo para vetar dinheiro a operações ofensivas no Irã; Trump disse que não aceita a exigência, e o caminho mais provável é o Senado aprovar o texto da Câmara antes da 0h01 de sábado.",
+   "fontes": [
+    {
+     "titulo": "Spectrum News: House passes stopgap bill to avert government shutdown",
+     "url": "https://spectrumlocalnews.com/nc/triad/politics/2026/12/09/house-cr-vote"
+    },
+    {
+     "titulo": "Yahoo News: Stalemate over Iran war funding imperils sweeping year-end deal",
+     "url": "https://www.yahoo.com/news/politics/articles/stalemate-over-iran-war-funding-004806492.html"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Economia",
+   "temas": [
+    "Juros",
+    "EUA",
+    "Inflação"
+   ],
+   "historia": "fed-dezembro-2026",
+   "titulo": "Fed sobe os juros para 4%-4,25%, prevê mais duas altas em 2027, e Trump reage",
+   "texto": "Foi a segunda alta do ano, por 12 a 0, com inflação do PCE em 3,8% em outubro, acima da meta há quase seis anos. Kevin Warsh disse que 'mais ação era necessária' e que não recebeu o e-mail em que Trump pediu juros menores a dirigentes do Fed; Trump escreveu que o Fed tenta 'matar' a economia, e o S&P 500 caiu quase 1%. A inflação de novembro (CPI) sai hoje às 8h30 de Nova York.",
+   "fontes": [
+    {
+     "titulo": "J.P. Morgan/Chase: Fed Raises Rates 25 Basis Points at December Meeting",
+     "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+    },
+    {
+     "titulo": "Yahoo Finance: Fed raises rates by 25 basis points, Warsh says he did not receive Trump's email",
+     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Economia",
+   "temas": [
+    "Juros",
+    "Brasil",
+    "Inflação"
+   ],
+   "historia": "copom-dezembro-2026",
+   "titulo": "Copom mantém a Selic em 13,75%, por unanimidade, e não sinaliza cortes",
+   "texto": "Foi a segunda manutenção seguida. O comunicado cita a desaceleração da atividade e o petróleo pressionado pelos conflitos no Oriente Médio; a projeção de IPCA para 2026 caiu para 5,5% (acima do teto de 4,5%), e a do horizonte relevante subiu para 3,6%.",
+   "fontes": [
+    {
+     "titulo": "Money Times: O que mudou no comunicado do Copom que manteve a Selic em 13,75%",
+     "url": "https://www.moneytimes.com.br/copom-comunicado-comparado-dezembro-26-lils/"
+    },
+    {
+     "titulo": "Gazeta do Povo: Copom mantém Selic em 13,75% na última reunião do ano",
+     "url": "https://www.gazetadopovo.com.br/economia/copom-mantem-selic-em-1375-na-ultima-reuniao-do-ano/"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Segurança pública",
+    "Congresso"
+   ],
+   "historia": "maioridade-penal-pec",
+   "titulo": "Votação da maioridade penal aos 16 anos fica para a semana que vem",
+   "texto": "O plenário da Câmara não votou a PEC na quarta; os líderes discutem a pauta na terça (15). Para passar, ela precisa de 308 votos em dois turnos na Câmara e de 49 no Senado, também em dois turnos.",
+   "fontes": [
+    {
+     "titulo": "GC Mais: PEC que reduz maioridade penal para 16 anos avança na Câmara; entenda o que falta",
+     "url": "https://gcmais.com.br/noticias/2026/12/09/pec-que-reduz-maioridade-penal-para-16-anos-avanca-na-camara-entenda-o-que-falta"
+    },
+    {
+     "titulo": "Agência Brasil: Entenda o que muda com a PEC que reduz a maioridade penal",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Brasil",
+   "temas": [
+    "Congresso",
+    "Contas públicas",
+    "Servidores"
+   ],
+   "historia": "vetos-reajuste-servidores",
+   "titulo": "Congresso tenta hoje derrubar vetos de Lula a reajustes de servidores em 2027 e 2028",
+   "texto": "Alcolumbre convocou sessão conjunta para analisar os vetos aos aumentos escalonados de 8% para servidores do Judiciário, do TCU e do Senado e a benefícios extras, como folga a cada três dias trabalhados. Não está claro se há votos, e o impacto fiscal ano a ano não foi detalhado.",
+   "fontes": [
+    {
+     "titulo": "TV Sim Brasil: Por que o Congresso tenta aumentar servidores após votar ajuste fiscal",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/10/congresso-tenta-aumentar-servidores-apos-ajuste-fiscal"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Vistos",
+    "Justiça"
+   ],
+   "historia": "vistos-75-paises",
+   "titulo": "Juíza manda o Departamento de Estado resolver até 19 de março 38 mil vistos travados pela pausa para 75 países",
+   "texto": "A juíza Jeanette Vargas, que já tinha derrubado em agosto a suspensão de vistos de imigrante por nacionalidade, disse que o governo fez 'o mínimo' para cumprir a decisão. A ordem não obriga a aprovar ninguém e exige relatórios periódicos; o governo recorre no Segundo Circuito.",
+   "fontes": [
+    {
+     "titulo": "Newsweek/Yahoo: Judge orders review of visas for 75 countries after Trump ban struck down",
+     "url": "https://www.yahoo.com/news/politics/articles/judge-orders-review-visas-75-210425730.html"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Agentes de IA",
+    "Big techs"
+   ],
+   "historia": "agentes-ia-empresas",
+   "titulo": "Agente de IA do Google para empresas passa a usar modelos da OpenAI e da Anthropic",
+   "texto": "O agente Gemini para empresas foi lançado globalmente e pode escolher, a cada tarefa, entre modelos do Google e de rivais: o Claude, da Anthropic, já está disponível, e os da OpenAI entram em teste na semana que vem. O Google também lançou os 'Minis', agentes para tarefas recorrentes que podem ter até e-mail corporativo próprio.",
+   "fontes": [
+    {
+     "titulo": "Axios: Google's business AI agent can tap OpenAI, Anthropic models",
+     "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol internacional",
+    "Champions League"
+   ],
+   "historia": "champions-2026-27",
+   "titulo": "Real Madrid vence o Arsenal por 4 a 2 em Londres e garante vaga nas oitavas da Champions",
+   "texto": "Mbappé marcou duas vezes no primeiro tempo, e o Real chegou a 18 pontos, três à frente do Barcelona. Na mesma noite, o Liverpool perdeu em casa para o Porto por 2 a 1; restam duas rodadas na fase de liga.",
+   "fontes": [
+    {
+     "titulo": "Yahoo Sports: Real Madrid clinches Round of 16 berth with win over Arsenal; Liverpool stunned by Porto",
+     "url": "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html"
+    },
+    {
+     "titulo": "ESPN: Arsenal 2-4 Real Madrid",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401915367"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Cultura",
+   "temas": [
+    "Livros",
+    "Prêmios"
+   ],
+   "historia": "nobel-2026",
+   "titulo": "Poeta canadense Anne Carson recebe hoje em Estocolmo o Nobel de Literatura",
+   "texto": "Os prêmios são entregues hoje, aniversário da morte de Alfred Nobel: em Estocolmo, pelo rei Carl XVI Gustaf, e em Oslo, o da Paz. Carson, poeta, ensaísta e tradutora de grego antigo, é conhecida por misturar gêneros, como em 'Autobiografia do Vermelho'.",
+   "fontes": [
+    {
+     "titulo": "ETV Bharat: Nobel Prize Ceremony Today as Laureates Gather In Oslo And Stockholm",
+     "url": "https://www.etvbharat.com/en/international/nobel-prizes-2026-oslo-stockholm-award-ceremony-navi-pillay-tamil-nadu-cm-vijay-enn26121003451"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "Meio ambiente"
+   ],
+   "historia": "recordes-calor-2026",
+   "titulo": "Novembro de 2026 foi o mais quente já registrado, por larga margem, com um super El Niño",
+   "texto": "Segundo a NOAA, o mês superou em 0,23 °C o recorde anterior, de 2023; para o Copernicus, foi o primeiro mês acima de 2 °C sobre o nível pré-industrial. A NOAA vê 2026 entre os dois anos mais quentes e cerca de 60% de chance de o El Niño atual ser o mais forte desde 1950.",
+   "fontes": [
+    {
+     "titulo": "The Weather Channel: Earth smashed its record warmest November, aided by super El Niño",
+     "url": "https://weather.com/2026/12/09/news/climate/earth-record-warmest-november-2026-el-nino"
+    },
+    {
+     "titulo": "NOAA NCEI: Monitoring Global Temperature and Precipitation in November 2026",
+     "url": "https://www.ncei.noaa.gov/news/global-climate-202611"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "ONU",
+   "temas": [
+    "Direitos humanos",
+    "Direito internacional",
+    "Nobel"
+   ],
+   "historia": "nobel-2026",
+   "titulo": "Navi Pillay, ex-alta comissária da ONU para Direitos Humanos, recebe hoje em Oslo o Nobel da Paz",
+   "texto": "A jurista sul-africana foi premiada pelo trabalho em direito internacional e direitos humanos; ela também foi juíza do Tribunal Penal Internacional para Ruanda e do Tribunal Penal Internacional. A cerimônia é às 13h de Oslo (7h em Nova York), no Dia dos Direitos Humanos.",
+   "fontes": [
+    {
+     "titulo": "ETV Bharat: Navi Pillay in focus as laureates gather in Oslo and Stockholm",
+     "url": "https://www.etvbharat.com/en/international/nobel-prizes-2026-oslo-stockholm-award-ceremony-navi-pillay-tamil-nadu-cm-vijay-enn26121003451"
+    },
+    {
+     "titulo": "NobelPrize.org: Nobel Peace Prize award ceremony 2026",
+     "url": "https://www.nobelprize.org/ceremonies/nobel-peace-prize-award-ceremony-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Moradores de rua",
+    "Mamdani"
+   ],
+   "historia": "mamdani-moradores-de-rua",
+   "titulo": "Mamdani lança plano de US$ 162 milhões para tirar moradores de rua das calçadas",
+   "texto": "O plano 'A Place Inside' unifica 33 programas de abordagem, cria 1.600 vagas em quartos individuais ou duplos até 2029 e dobra para 1.200 por ano as colocações em moradia assistida; cerca de 5 mil pessoas dormem nas ruas da cidade toda noite. Remoções de acampamentos passam a ter aviso de sete dias e três semanas de abordagem antes.",
+   "fontes": [
+    {
+     "titulo": "NYC Mayor's Office: Mayor Mamdani Unveils Comprehensive Plan To Bring Homeless New Yorkers Inside",
+     "url": "https://www.nyc.gov/mayors-office/news/2026/12/transcript--mayor-mamdani-unveils-comprehensive-plan-to-bring-ho"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Segurança pública",
+    "Metrô"
+   ],
+   "historia": "metro-seguranca-nyc",
+   "titulo": "Mamdani diz ter dito a Trump que o metrô de NY não precisa da Guarda Nacional",
+   "texto": "Depois da morte do chef chinês Jie Cai 'Jacky' Liang, espancado no metrô, a prefeitura reforçou o policiamento nas estações e o prefeito se reuniu com lideranças asiático-americanas. Ele disse que o reforço é só o começo da resposta.",
+   "fontes": [
+    {
+     "titulo": "PoliticsNY: Mamdani says he told Trump NYC doesn’t need federal troops in subways",
+     "url": "https://politicsny.com/2026/12/09/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Por que 10 de dezembro é o Dia dos Direitos Humanos",
+  "texto": "Em 10 de dezembro de 1948, a Assembleia Geral da ONU, em Paris, proclamou a Declaração Universal dos Direitos Humanos, o primeiro texto a listar direitos que valeriam para todas as pessoas, em qualquer país. Em 1950, a resolução 423 (V) convidou os países a marcar a data todo ano. A Declaração não é um tratado e, sozinha, não obriga juridicamente, mas inspirou os pactos de 1966 sobre direitos civis e políticos e sobre direitos econômicos e sociais, que obrigam quem os ratifica. A coincidência com o Nobel é de calendário (a data marca a morte de Alfred Nobel, em 1896), mas neste ano se encontra no prêmio a Navi Pillay, que chefiou o órgão da ONU encarregado desses direitos.",
+  "fontes": [
+   {
+    "titulo": "Britannica: Human Rights Day",
+    "url": "https://www.britannica.com/topic/Human-Rights-Day"
+   },
+   {
+    "titulo": "Council of Europe: Human Rights Day",
+    "url": "https://www.coe.int/en/web/commissioner/human-rights-day"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm notícia hoje. Atualização em 'seguindo': o pedido de trégua da OMS no Conselho de Segurança para conter o ebola; a eleição brasileira terminou em 25/10, sem novidade própria. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje a Anthropic aparece na nota sobre o agente do Google. Pelas avaliações, os destaques ficaram com geopolítica, imigração na Justiça e Brasil. Israel virou destaque apesar dos votos negativos em notas sobre o país, porque a troca de governo é o fato político mais importante do dia. Avisos: a votação em Israel acontece depois do fechamento, e a contagem de cadeiras varia entre veículos; o destino do trecho sobre cigarro eletrônico no pacote fiscal é relatado de forma diferente pelas fontes, e a Câmara ainda vota destaques; a inflação de novembro nos EUA sai às 8h30, depois do fechamento; o número de mortos em Taganrog não foi divulgado. NBC, Washington Post e Climate Central bloquearam ou falharam no acesso.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-10T12:02:07+00:00"
+}
