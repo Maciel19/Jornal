@@ -1,0 +1,450 @@
+{
+ "data": "2026-12-11",
+ "manchete": "Putin diz que a guerra só acaba com o Donbas nas mãos da Rússia; governo Trump pede ao Supremo para tirar a proteção de 600 mil venezuelanos, e a Time elege Dario Amodei a Personalidade do Ano",
+ "abertura": "Israel amanhece com Gadi Eisenkot no cargo de primeiro-ministro, e o Senado dos EUA vota hoje o orçamento-tampão que deve evitar a paralisação à meia-noite. No Brasil, a Câmara vota em segundo turno a PEC do ajuste fiscal, no mesmo dia em que sai a inflação de novembro.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia",
+    "EUA",
+    "Europa"
+   ],
+   "historia": "ucrania-negociacoes",
+   "titulo": "Putin diz que a guerra termina quando a Rússia tomar o Donbas e que a vitória é 'inevitável'",
+   "oque": "Na entrevista coletiva de fim de ano, na quinta (10), Vladimir Putin disse que a guerra só acaba quando a Rússia controlar todo o Donbas, no leste da Ucrânia. Segundo ele, isso é 'inevitável' e pode acontecer 'em poucos meses' se o Ocidente deixar de apoiar Kiev. Putin falou em cerca de 8.100 km² conquistados em dois anos e prometeu reforçar a presença militar em Kaliningrado.",
+   "contexto": "A guerra completa cinco anos em fevereiro, e as conversas mediadas pelos EUA estão paradas: o Kremlin já disse que não há nova rodada a três antes do Ano-Novo. Putin não mencionou essas negociações na coletiva. O orçamento russo de 2027 reserva 17,1 trilhões de rublos para a área militar, o maior valor desde a invasão. Pela lente de RI, é a lógica de conquistar no campo o que não se obtém na mesa: o diretor da CIA, John Ratcliffe, disse que Putin aposta num inverno duro e dificilmente fecha acordo antes da primavera.",
+   "lados": "Moscou trata o Donbas como condição prévia para qualquer acordo. Ucrânia, EUA e europeus dizem ter 'alinhado posições' para a próxima fase e discutem garantias de segurança e um plano de reconstrução, mas o enviado americano Jared Kushner admite 'desafios significativos'. Kiev e analistas independentes contestam que a Rússia tenha obtido ganhos territoriais relevantes.",
+   "proximo": "A coalizão de apoio à Ucrânia se reúne em Paris em 16 de dezembro para discutir pressão sobre a Rússia e garantias de segurança. O encontro entre Macron e Zelensky, previsto para quinta, foi adiado sem nova data. Moscou fala em retomar as conversas no início de 2027.",
+   "fontes": [
+    {
+     "titulo": "The Moscow Times: Putin Doubles Down on Ukraine War Demands in Annual Press Conference",
+     "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500"
+    },
+    {
+     "titulo": "ABC News: Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
+     "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+    },
+    {
+     "titulo": "Al Jazeera: Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "titulo": "Latin Times: Kremlin says no Ukraine talks before New Year",
+     "url": "https://www.latintimes.com/kremlin-no-ukraine-talks-before-new-year-602412"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Suprema Corte",
+    "Venezuela",
+    "TPS"
+   ],
+   "historia": "tps-venezuela",
+   "titulo": "Governo Trump pede ao Supremo que barre a volta da proteção temporária de cerca de 600 mil venezuelanos",
+   "oque": "Na quinta (10), o procurador-geral D. John Sauer pediu à Suprema Corte que suspenda a decisão do Tribunal de Apelações do 9º Circuito que restaura o TPS (status de proteção temporária) dos venezuelanos. O tribunal concluiu na terça (8) que a então secretária de Segurança Interna, Kristi Noem, agiu ilegalmente ao anular a extensão do programa. A decisão passa a valer em 15 de dezembro.",
+   "contexto": "O TPS, criado por lei em 1990, protege da deportação e permite trabalhar a quem vem de países em guerra ou colapso; a Venezuela entrou no programa em 2021. Em fevereiro de 2025, Noem anulou a extensão dada no fim do governo Biden, e o programa está suspenso há cerca de 19 meses. O caso já subiu ao Supremo mais de uma vez. Em junho, a Corte deu razão ao governo nos fins do TPS do Haiti e da Síria e mandou o 9º Circuito reexaminar o caso, mas o tribunal manteve sua posição: a lei permite designar, estender ou encerrar o TPS, mas não anular uma extensão já concedida.",
+   "lados": "O governo diz que o TPS é temporário e que o Supremo já o 'vindicou'. Afirma também que a decisão obrigaria a soltar cerca de 2.000 venezuelanos detidos e travaria mais de 300 ordens finais de deportação. Os autores da ação, representados pela ACLU do Norte da Califórnia, dizem que o Congresso nunca deu esse poder ao secretário e que o Supremo não deve 'blindar' o governo de novo.",
+   "proximo": "A Corte deve decidir o pedido de emergência antes de terça (15), quando a decisão do 9º Circuito passa a valer. Se o pedido for negado, centenas de milhares de venezuelanos recuperam a proteção e a autorização de trabalho enquanto o processo continua.",
+   "fontes": [
+    {
+     "titulo": "Yahoo News: Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-administration-asks-supreme-court-004606824.html"
+    },
+    {
+     "titulo": "The Daily Record: Trump administration unlawfully ended Venezuelans' deportation protections, court rules",
+     "url": "https://thedailyrecord.com/2026/12/09/us-appeals-court-trump-administration-venezuelans-deportation-protections/"
+    },
+    {
+     "titulo": "Al Jazeera: Trump makes third Supreme Court bid to end Venezuelan migrant protections",
+     "url": "https://www.aljazeera.com/news/2026/11/19/trump-makes-third-supreme-court-bid-to-end-venezuelan-migrant-protections"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Anthropic",
+    "Regulação"
+   ],
+   "historia": "ia-regulacao-eua",
+   "titulo": "Time elege Dario Amodei, da Anthropic, a Personalidade do Ano de 2026",
+   "oque": "A revista Time anunciou na quinta (10) que Dario Amodei, cofundador e CEO da Anthropic, é a Personalidade do Ano de 2026. O editor-chefe Sam Jacobs o chamou de 'autor deste momento vertiginoso' e de 'árbitro autodeclarado' da corrida da IA. A escolha surpreendeu: nos mercados de apostas, o prefeito de Nova York, Zohran Mamdani, era o favorito minutos antes do anúncio.",
+   "contexto": "Em 2025, a Time já tinha premiado os 'Arquitetos da IA' em grupo, com Amodei entre eles. Neste ano, a Anthropic abriu capital na Nasdaq, em novembro (as fontes divergem sobre o preço e o dia da estreia). Amodei também ocupou o centro do debate sobre regulação. Em outubro, a empresa levou ao Congresso um rascunho de lei que daria à Justiça poder de suspender modelos de alto risco. Na segunda (8), Amodei disse que só apoiaria uma pausa na IA se ela fosse global, verificável e incluísse a China. Na quarta (9), a empresa publicou um estudo segundo o qual comportamentos problemáticos podem surgir já no pré-treinamento e filtrar dados só resolve parte do problema.",
+   "lados": "Para a Time, Amodei se destacou por falar abertamente dos benefícios e dos perigos da IA enquanto lidera uma das empresas da corrida. A própria revista aponta a tensão do papel de 'árbitro autodeclarado', que críticos do setor costumam ver como contradição: alertar para os riscos e ao mesmo tempo acelerar o desenvolvimento. O estudo de quarta é da própria Anthropic, e boa parte dos resultados envolve modelos internos que não puderam ser verificados por pesquisadores de fora.",
+   "proximo": "O debate segue no Congresso: além da proposta da Anthropic, a Microsoft pediu leis amplas de segurança de IA até julho de 2027. Vale observar se a visibilidade de Amodei acelera alguma votação no próximo ano.",
+   "fontes": [
+    {
+     "titulo": "ABC News: Anthropic's Dario Amodei named TIME's 2026 Person of the Year",
+     "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+    },
+    {
+     "titulo": "TIME: Why Dario Amodei Is TIME's 2026 Person of the Year",
+     "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+    },
+    {
+     "titulo": "Benzinga: Dario Amodei upsets Trump, Mamdani to win TIME Person of the Year",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64046966/dario-amodei-person-of-the-year"
+    },
+    {
+     "titulo": "Anthropic Alignment Science Blog: Pretraining and misalignment",
+     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Israel"
+   ],
+   "historia": "israel-governo-eisenkot",
+   "titulo": "Knesset aprova o governo de Eisenkot por 58 a 50, e Netanyahu deixa o poder",
+   "texto": "Gadi Eisenkot tomou posse na quinta (10) à frente de um governo de minoria, com apoio externo de deputados árabes e de ultraortodoxos. Ele promete uma comissão de inquérito sobre o 7 de Outubro em semanas, cooperar com o plano de cessar-fogo de Trump para Gaza e conter a violência de colonos. Netanyahu, agora na oposição, promete 'uma luta diária' para voltar.",
+   "fontes": [
+    {
+     "titulo": "PBS NewsHour: Eisenkot sworn in as Israel's next prime minister",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+    },
+    {
+     "titulo": "Haaretz: Eisenkot becomes Israel's 15th prime minister",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Orçamento",
+    "Irã"
+   ],
+   "historia": "paralisacao-dezembro-2026",
+   "titulo": "Senado vota hoje o tampão da Câmara, e a paralisação deve ser evitada sem limites à guerra com o Irã",
+   "texto": "John Thune desistiu do pacote maior e põe em votação nesta sexta o texto da Câmara, que financia o governo até 19 de março; o prazo vence à meia-noite. Os democratas, que exigiam proibir o uso de verbas em ações ofensivas no Irã, devem aprovar a versão enxuta. A lei de defesa (NDAA) e a lei agrícola ficam para depois.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Thune says Senate will vote on House-passed bill to fund government",
+     "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+    },
+    {
+     "titulo": "Al Jazeera: Will the US government shut down? Here's what to know",
+     "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Ajuste fiscal",
+    "Congresso"
+   ],
+   "historia": "ajuste-fiscal-lula-2027",
+   "titulo": "Câmara vota hoje em segundo turno a PEC do ajuste fiscal, aprovada por 356 a 116 no primeiro",
+   "texto": "O texto limita o crescimento real da dívida a 1,8% ao ano, corta 30% do custeio administrativo e reduz em 10% as emendas parlamentares; a economia estimada caiu de R$ 78 bilhões para cerca de R$ 70 bilhões em 2027. Os deputados tiraram a trava nos repasses a estados e municípios. São necessários 308 votos.",
+   "fontes": [
+    {
+     "titulo": "O Tempo: Câmara aprova PEC do ajuste fiscal em primeiro turno",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/10/camara-dos-deputados-aprova-pec-do-ajuste-fiscal-em-primeiro-turno"
+    },
+    {
+     "titulo": "InfoMoney: IPCA, IBC-Br e votação do ajuste fiscal em segundo turno são destaques desta sexta",
+     "url": "https://www.infomoney.com.br/mercados/ipca-ibc-br-ajuste-fiscal-segundo-turno-111220026/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Congresso",
+    "Servidores"
+   ],
+   "historia": "vetos-reajuste-servidores",
+   "titulo": "Alcolumbre cancela a sessão que analisaria vetos de Lula a reajustes de servidores; votação fica para terça",
+   "texto": "A sessão conjunta de quinta (10) foi adiada para 15 de dezembro, quando entram em pauta também a LDO de 2027 e outros vetos. Para derrubar o veto ao reajuste de servidores do Judiciário, são necessários 257 deputados e 41 senadores.",
+   "fontes": [
+    {
+     "titulo": "Anajustra Federal: Congresso cancela sessão desta quinta",
+     "url": "https://anajustrafederal.org.br/noticias/parlamentar/2026/12/congresso-cancela-sessao-desta-quinta"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "STF",
+    "Contas públicas"
+   ],
+   "historia": "stf-pautas-bomba",
+   "titulo": "STF começa a julgar súmula contra 'pautas-bomba', leis que criam gastos sem fonte de recursos",
+   "texto": "O julgamento, proposto por Gilmar Mendes, ocorre no plenário virtual de hoje até 18 de dezembro e exige oito votos. Se aprovada, a súmula vincula União, estados e municípios e pode barrar despesas aprovadas sem indicação de receita, tema que ganha peso com a disputa sobre reajustes no Congresso.",
+   "fontes": [
+    {
+     "titulo": "A Crítica: Câmara retoma PEC do ajuste, e STF julga súmula contra pautas-bomba",
+     "url": "https://acritica.net/politica/agenda-brasilia-sexta-11-dezembro-camara-cmn-luz-para-todos/"
+    },
+    {
+     "titulo": "Times Brasil: Gilmar Mendes propõe súmula vinculante para barrar pautas-bomba",
+     "url": "https://timesbrasil.com.br/brasil/gilmar-mendes-propoe-sumula-vinculante-ao-stf-para-barrar-pautas-bomba-no-congresso/"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "EUA",
+    "Inflação"
+   ],
+   "historia": "fed-dezembro-2026",
+   "titulo": "Inflação dos EUA fica em 3,7% em novembro, e o núcleo sobe para 2,9%",
+   "texto": "Os preços caíram 0,1% no mês, puxados por uma queda de quase 9% da gasolina, mas os alimentos subiram 0,5%. O núcleo, que exclui energia e alimentos, avançou para 2,9% em 12 meses, ante 2,6% em setembro: é o dado que sustenta a decisão do Fed de subir os juros nesta semana.",
+   "fontes": [
+    {
+     "titulo": "CBS News: U.S. inflation eased in November as energy costs drop",
+     "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+    },
+    {
+     "titulo": "BLS: Consumer Price Index Summary – November 2026",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Brasil",
+    "Inflação"
+   ],
+   "historia": "inflacao-brasil-2026",
+   "titulo": "IPCA de novembro sai hoje, com projeção de alta de 0,34% a 0,37%; CMN tem reunião extraordinária",
+   "texto": "Se a projeção do Itaú se confirmar, a inflação em 12 meses sobe de 4,6% para 4,8%, acima do teto da meta. Saem também o IBC-Br de outubro, prévia do PIB. O Conselho Monetário Nacional se reúne às 15h (13h em Nova York). O Ibovespa caiu na quinta, pressionado pelo cenário fiscal e pela alta de juros nos EUA.",
+   "fontes": [
+    {
+     "titulo": "InfoMoney: IPCA, IBC-Br e votação do ajuste fiscal em segundo turno são destaques desta sexta",
+     "url": "https://www.infomoney.com.br/mercados/ipca-ibc-br-ajuste-fiscal-segundo-turno-111220026/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Dados",
+    "Famílias"
+   ],
+   "historia": "criancas-pais-detidos-ice",
+   "titulo": "Cerca de 191 mil crianças americanas tiveram pai ou mãe detido pelo ICE, estima a Brookings",
+   "texto": "A estimativa, atualizada na quarta (9), cobre de janeiro de 2025 a julho de 2026: cerca de 480 mil detidos e 362 mil deportados. Cerca de 145 mil crianças cidadãs tiveram um dos pais deportado, e mais de 20 mil ficaram sem nenhum dos pais em casa. São projeções estatísticas, e não contagens, porque os dados oficiais são incompletos.",
+   "fontes": [
+    {
+     "titulo": "Brookings: The administration has detained 480,000 immigrants. What do we know about their children?",
+     "url": "https://www.brookings.edu/articles/the-administration-has-detained-480000-immigrants-what-do-we-know-about-their-children/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "China",
+    "Chips"
+   ],
+   "historia": "nvidia-china-chips",
+   "titulo": "Jensen Huang diz à Comissão de Inteligência da Câmara que a Nvidia vai mudar a forma de vender chips no exterior",
+   "texto": "Na sessão fechada de quinta (10), Huang disse que a Nvidia deixará de vender chips a provedores regionais de nuvem e passará a fornecer sistemas completos que continuam de sua propriedade, para saber onde estão e quem os usa. Três projetos que restringem a venda de chips de IA à China estavam na lei de defesa, que saiu do pacote do Senado e ficou sem data.",
+   "fontes": [
+    {
+     "titulo": "OPB/NPR: Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+     "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
+    },
+    {
+     "titulo": "CBS News: Thune says Senate will vote on House-passed bill",
+     "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol",
+    "Palmeiras",
+    "Intercontinental"
+   ],
+   "historia": "intercontinental-2026",
+   "titulo": "Palmeiras bate o Toluca e enfrenta o Mamelodi Sundowns no sábado, a dois jogos do título mundial",
+   "texto": "Em Doha, o time de Abel Ferreira venceu por 2 a 1, com gols de Flaco López e Ramón Sosa. A semifinal contra os sul-africanos é no sábado (12), às 14h de Brasília. Se vencer, o Palmeiras pega o PSG na final de 16 de dezembro, em Al Rayyan.",
+   "fontes": [
+    {
+     "titulo": "Gazeta Esportiva: Palmeiras vence o Toluca com gol de Sosa e vai à semi do Intercontinental",
+     "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-toluca-copa-intercontinental-09-12-2026/"
+    },
+    {
+     "titulo": "beIN Sports: How the 2026 FIFA Intercontinental Cup works",
+     "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/everything-you-need-to-know-about-the-2026-fifa-intercontinental-cup-2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Cultura",
+   "temas": [
+    "Games",
+    "Prêmios"
+   ],
+   "historia": "game-awards-2026",
+   "titulo": "'GTA 6' é eleito o Jogo do Ano no Game Awards e domina a premiação",
+   "texto": "O jogo da Rockstar levou o prêmio principal e também direção, narrativa, trilha, áudio, atuação e ação/aventura (as contagens variam entre sete e oito prêmios). O indie 'Big Walk' ganhou como melhor jogo independente, e 'The Witcher 4' foi eleito o mais aguardado.",
+   "fontes": [
+    {
+     "titulo": "VGC: The Game Awards 2026 complete list of winners",
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+    },
+    {
+     "titulo": "NPR: The Game Awards: All 2026 winners and nominees",
+     "url": "https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde pública",
+    "Malária",
+    "OMS"
+   ],
+   "historia": "malaria-2026",
+   "titulo": "Mortes por malária sobem para 634 mil em 2025, e a OMS culpa a falta de verba",
+   "texto": "Segundo o relatório mundial da OMS, foram 287 milhões de casos, 9 milhões a mais que em 2024, e quase três quartos das mortes são de crianças menores de 5 anos. O financiamento, de US$ 3,55 bilhões, está no nível de 2015 e cobre só 38% do necessário. Há resistência parcial à artemisinina em dez países africanos.",
+   "fontes": [
+    {
+     "titulo": "Reuters via TimesLIVE: Malaria deaths climbed in 2025 amid funding gaps, WHO warns",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-09-malaria-deaths-climbed-in-2025-amid-funding-gaps-who-warns/"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Espaço",
+    "Ciência"
+   ],
+   "historia": "bepicolombo-mercurio",
+   "titulo": "Sonda europeia e japonesa se divide em duas em volta de Mercúrio",
+   "texto": "As naves MPO, da ESA, e Mio, da JAXA, se separaram com sucesso entre 9 e 10 de dezembro, e agora há dois orbitadores em torno do planeta. A fase científica, que deve estudar o campo magnético e a superfície de Mercúrio, começa em abril de 2027.",
+   "fontes": [
+    {
+     "titulo": "ESA: Latest updates – BepiColombo's arrival at Mercury",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "ONU",
+   "temas": [
+    "Afeganistão",
+    "Direitos das mulheres",
+    "Conselho de Segurança"
+   ],
+   "historia": "afeganistao-onu",
+   "titulo": "Nova chefe da missão da ONU no Afeganistão diz ao Conselho de Segurança que o Talibã nega direitos às mulheres de forma sistemática",
+   "texto": "Em seu primeiro relato ao Conselho, na quinta (10), Rabab Fatima lembrou que as meninas estão fora do ensino médio há cinco anos e que as funcionárias afegãs da ONU estão barradas dos escritórios há mais de um ano. Segundo ela, as restrições enfraquecem a ajuda humanitária e a capacidade do país de se sustentar.",
+   "fontes": [
+    {
+     "titulo": "Khaama Press: UN envoy says Afghan women's rights are systematically denied",
+     "url": "https://www.khaama.com/unama-chief-says-afghan-womens-rights-continue-to-face-systematic-violations/"
+    },
+    {
+     "titulo": "Security Council Report: Afghanistan quarterly meeting",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/afghanistan-quarterly-meeting-7.php"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova Jersey",
+    "Cibersegurança",
+    "Seguro-desemprego"
+   ],
+   "historia": "ciberataque-seguro-desemprego",
+   "titulo": "Ciberataques derrubam portais de seguro-desemprego em seis estados, incluindo Nova Jersey",
+   "texto": "Nova Jersey tirou o sistema do ar em 2 de dezembro e diz que dados de 112 pessoas foram expostos. O pagamento de benefícios voltou na quarta (9), mas novos pedidos ainda não podiam ser feitos pela internet na quinta. O Departamento do Trabalho federal abriu investigação criminal, e o estado diz que mais de uma dúzia de secretarias de trabalho foram alvo.",
+   "fontes": [
+    {
+     "titulo": "USA TODAY via Yahoo: Cyberattacks disrupt unemployment portals in 6 states",
+     "url": "https://www.yahoo.com/news/us/articles/going-hurt-cyberattacks-disrupt-unemployment-011913761.html"
+    },
+    {
+     "titulo": "NewsroomAmerica: Sherrill says Labor Department cyber incident under investigation",
+     "url": "https://newsroomamerica.com/a/MdRi7qZ4XaiTiql8IMhFqG3t7aL/sherrill_said_she_directed_state_agencies_to_contain_the_threat_and_protect_residents_personal_information_while_keeping_benefits_access_uninterrupted.html"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Trabalho",
+    "Amazon"
+   ],
+   "historia": "amazon-delivery-protection-act",
+   "titulo": "Câmara Municipal de NY deve aprovar em 17 de dezembro lei que obriga a Amazon a mudar seu sistema de entregas",
+   "texto": "A Lei de Proteção às Entregas, apoiada por Mamdani, exige que grandes armazéns tenham licença municipal. Também obriga a Amazon a contratar entregadores diretamente, usar transportadoras como USPS e UPS ou trabalhar com autônomos realmente independentes. A Amazon diz que a lei põe em risco mais de 40 pequenas empresas e 5 mil empregos; a presidente da Câmara, Julie Menin, diz que a empresa controla os entregadores sem responder por eles.",
+   "fontes": [
+    {
+     "titulo": "Yahoo Finance: Amazon is losing the fight against Mamdani-backed delivery worker bill",
+     "url": "https://finance.yahoo.com/markets/article/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill-183825979.html"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Como um governo sem maioria assume em Israel",
+  "texto": "O Knesset tem 120 cadeiras, mas para empossar um governo basta ter mais votos a favor do que contra. Por isso Eisenkot venceu com 58 a 50, abaixo dos 61 de uma maioria absoluta. O apoio de fora da coalizão, de deputados árabes e ultraortodoxos que votam a favor sem ganhar ministérios, é o que sustenta governos de minoria. A fragilidade é grande: cada projeto importante depende de renegociar esse apoio. O teste clássico é o orçamento, porque, pela lei israelense, se ele não for aprovado no prazo, o Knesset se dissolve e há nova eleição. O acordo de Eisenkot com os ultraortodoxos adiou justamente o tema mais explosivo, o fim da isenção militar para estudantes religiosos.",
+  "fontes": [
+   {
+    "titulo": "PBS NewsHour: Eisenkot sworn in as Israel's next prime minister",
+    "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Israeli legislative election",
+    "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm notícia hoje. Sem atualizações em 'seguindo': o ebola não teve novidade desde o pedido de trégua da OMS, já publicado ontem, e a eleição brasileira terminou em 25/10. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje a Anthropic volta no destaque sobre Amodei. Transparência: este jornal é produzido pelo Claude, modelo da própria Anthropic, por isso o destaque foi escrito com fontes externas e inclui as críticas. Pelas avaliações, os destaques ficaram com geopolítica, imigração e IA; Israel ficou como nota porque a votação já foi destaque ontem. Avisos: o IPCA, o IBC-Br, o segundo turno da PEC e a votação do Senado nos EUA saem depois do fechamento; as fontes divergem sobre o preço e a data da abertura de capital da Anthropic e sobre o número exato de prêmios de 'GTA 6'; as estimativas da Brookings são projeções estatísticas. NPR, CNBC, The Hill, Washington Times, Gothamist e Nature bloquearam ou falharam no acesso; quando citados, os dados foram confirmados em outras fontes.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-11T12:00:32+00:00"
+}
