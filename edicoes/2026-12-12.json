@@ -1,0 +1,393 @@
+{
+ "data": "2026-12-12",
+ "manchete": "Trump anuncia tréguas de fim de ano entre Rússia e Ucrânia e uma troca de 3.404 prisioneiros, no dia em que um carro-bomba mata um general em Kiev; no Brasil, o Congresso promulga a PEC do ajuste fiscal",
+ "abertura": "A diplomacia americana tenta arrancar pausas na guerra da Ucrânia enquanto a violência no terreno não diminui, e a cúpula do G20 em Miami, com Xi Jinping, começa na segunda. No Brasil, o ajuste fiscal vira norma constitucional no mesmo dia em que a inflação de novembro acelera puxada pelos alimentos.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "Surto passa de 13 mil casos confirmados, e a OMS diz que a insegurança virou o principal obstáculo",
+   "texto": "Na sexta (11), a ONU informou 13.037 casos confirmados e 6.495 mortes desde maio, letalidade perto de 50%; em 24 horas foram mais de 80 casos novos, contra 68 no dia anterior. Ituri e Kivu do Norte concentram 98% das novas infecções; combates perto do campo de deslocados de Plaine de Savo e em Fataki fecharam ou deslocaram ao menos dez centros de saúde. Tedros disse que a insegurança, mais do que a falta de verba ou de vacinas, é hoje o maior entrave.",
+   "fontes": [
+    {
+     "titulo": "UN News: DR Congo: Ebola cases top 13,000 as fighting hampers response",
+     "url": "https://news.un.org/en/story/2026/12/1168991"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia",
+    "EUA"
+   ],
+   "historia": "guerra-ucrania-tregua-fim-de-ano",
+   "titulo": "Trump diz que Putin aceitou tréguas no Ano-Novo e no Natal ortodoxo e uma troca de 3.404 prisioneiros",
+   "oque": "Na sexta (11), Trump anunciou que Rússia e Ucrânia vão parar os combates de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro, e trocar 1.702 prisioneiros de cada lado, acertados em conversas em Abu Dhabi. Ele disse que os EUA também pediram uma pausa de 24 a 26 de dezembro, que 'os dois lados' estariam considerando. Horas antes, um carro-bomba no centro de Kiev matou quatro pessoas, entre elas o general de brigada Serhii Sirchenko, e um míssil russo atingiu ônibus em Zaporíjia.",
+   "contexto": "A guerra caminha para o quinto aniversário da invasão em grande escala, e pausas curtas já fracassaram antes: a trégua da Páscoa ortodoxa, em abril, durou cerca de 32 horas, e Kiev registrou centenas de violações. Na quinta, Putin disse que a guerra só termina quando a Rússia tomar todo o Donbas, o que mostra que as tréguas são gestos de calendário, não um acordo sobre território. Washington vem pressionando Kiev a aceitar um acordo; nesta semana, Rubio chamou Zelensky de 'ingrato'.",
+   "lados": "O Kremlin, pelo assessor Yuri Ushakov, diz que a proposta de trégua partiu de Putin. Zelensky disse que as pausas são uma oportunidade para negociar uma paz duradoura, mas Kiev não confirmou os detalhes anunciados por Trump. O serviço de segurança ucraniano (SBU) atribuiu o atentado em Kiev a uma tentativa russa de desestabilizar o país; Zelensky chamou o ataque aos ônibus de 'absolutamente insano'. As fontes divergem sobre o número de mortos em Zaporíjia: 20, segundo a PBS com base no governo regional, ou 25, segundo outros relatos.",
+   "proximo": "Observe se Moscou e Kiev confirmam formalmente as datas e o alcance das tréguas (se valem para toda a linha de frente ou só para ataques a cidades) e quando a troca de prisioneiros acontece. A coalizão de apoio à Ucrânia se reúne em Paris na quarta (16), e a guerra deve aparecer no encontro de Trump com Xi no G20 de Miami.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine",
+     "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+    },
+    {
+     "titulo": "Axios: Trump pushes holiday truce in Ukraine",
+     "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
+    },
+    {
+     "titulo": "PBS NewsHour: Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+     "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
+    },
+    {
+     "titulo": "France 24: Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+     "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Economia",
+    "Contas públicas",
+    "Congresso"
+   ],
+   "historia": "ajuste-fiscal-2026",
+   "titulo": "Congresso promulga a PEC do ajuste fiscal, com gatilhos de corte de gastos se a dívida subir",
+   "oque": "Na sexta (11), a Câmara aprovou em segundo turno, por 362 a 121, a PEC 26/2026, e Davi Alcolumbre a promulgou à tarde. Se o Banco Central constatar alta da dívida bruta em relação ao PIB, o texto aciona cortes de 30% no custeio administrativo (preservando saúde e educação), 10% nas emendas parlamentares, 20% nos gastos tributários e 30% no Fundo Eleitoral, e limita o crescimento real das despesas a 1,8% ao ano e a folha de pessoal à inflação. Também manda criar uma Cide sobre serviços digitais de grandes empresas, com alíquota a definir em lei.",
+   "contexto": "É a segunda etapa do ajuste do governo Lula, negociada com um Congresso que, no início da semana, aprovou a taxação de bancos e big techs mas tirou o imposto sobre o agro rico. O ajuste é uma resposta a juros altos (Selic em 13,75%) e à desconfiança do mercado com a trajetória da dívida. Para aprovar, o governo aceitou reduzir o corte nas emendas de 30% para 10%; o relator, Mauro Benevides Filho, fala em economia de R$ 1 trilhão em dez anos, cálculo que não foi detalhado.",
+   "lados": "O governo e o relator dizem que as travas dão previsibilidade às contas. Na votação final, os deputados derrubaram o teto para doações de empresas a campanhas (212 votos a favor da manutenção, abaixo dos 308 necessários), e o texto agora só diz que doações de pessoas físicas e jurídicas são permitidas 'nos termos da lei', o que reabre o debate sobre financiamento empresarial, proibido pelo STF desde 2015. Também caiu, por 446 a 10, o limite aos repasses para estados, municípios e Fundeb.",
+   "proximo": "Os efeitos valem a partir do Orçamento de 2027, que o Congresso ainda precisa votar. Lula disse que enviará um projeto para regular os 'supersalários' acima do teto, e a lei que define a alíquota da Cide digital ainda precisa ser aprovada. Vale observar se partidos ou entidades levam ao STF o trecho sobre doações empresariais.",
+   "fontes": [
+    {
+     "titulo": "O Povo: Câmara aprova PEC do ajuste fiscal em segundo turno; proposta será promulgada hoje",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje.html"
+    },
+    {
+     "titulo": "Congresso em Foco: Congresso promulga PEC do ajuste fiscal; entenda o que prevê o texto",
+     "url": "https://www.congressoemfoco.com.br/noticia/132407/congresso-promulga-pec-do-ajuste-fiscal-entenda-o-que-preve-o-texto"
+    },
+    {
+     "titulo": "Times Brasil: Congresso promulga PEC do ajuste fiscal após acordo que reduziu cortes",
+     "url": "https://timesbrasil.com.br/brasil/congresso-promulga-pec-do-ajuste-fiscal-apos-acordo-que-reduziu-cortes/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Detenção",
+    "Federalismo"
+   ],
+   "historia": "ice-detencao-compra-presidios",
+   "titulo": "ICE compra de empresas privadas ao menos sete centros de detenção por mais de US$ 3,6 bilhões, inclusive em Nova Jersey",
+   "oque": "O ICE comprou da CoreCivic e do GEO Group ao menos sete centros de detenção na Califórnia, Kansas, Minnesota, estado de Washington e Nova Jersey, segundo a NPR. As empresas devem continuar operando os locais, que passam a ser propriedade federal. Cinco dos seis centros já em funcionamento tiveram greves de fome no último ano.",
+   "contexto": "O ICE recebeu US$ 45 bilhões no ano passado para ampliar a detenção; hoje são cerca de 65 mil detidos, cerca de 70% sem condenação criminal, e mais de 50 imigrantes morreram sob custódia desde a volta de Trump. Estados governados por democratas, como Nova Jersey e Califórnia, tentaram fiscalizar ou limitar esses centros. A lente federativa é central: um imóvel federal fica, em grande parte, fora do alcance de leis e inspeções estaduais.",
+   "lados": "O presidente do GEO Group, George Zoley, disse a investidores que, diante de estados que discutem mais fiscalização, 'a solução lógica é uma melhor titularidade das instalações'. Defensores de imigrantes dizem que a supervisão vai cair ainda mais e relatam ratos, insetos e comida imprópria em centros do Texas; o DHS quase extinguiu seus escritórios de fiscalização interna e barrou visitas de parlamentares democratas. O GEO nega condições desumanas, e o DHS disse à NPR que não há greve de fome.",
+   "proximo": "Observe ações judiciais de estados contra a transferência e se o Congresso, que passa a ter maioria democrata em 3 de janeiro, tenta impor regras de inspeção. Também há casos de detenção e deportação na Suprema Corte, como o dos venezuelanos com TPS (resposta devida até 18/12).",
+   "fontes": [
+    {
+     "titulo": "NPR/WHRO: ICE buys immigration detention facilities from private prisons for billions of dollars",
+     "url": "https://www.whro.org/2026-12-11/ice-buys-immigration-detention-facilities-from-private-prisons-for-billions-of-dollars"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "China",
+    "EUA",
+    "Comércio"
+   ],
+   "historia": "g20-miami-2026",
+   "titulo": "China confirma Xi Jinping no G20 de Miami, mas não confirma a prorrogação da trégua comercial anunciada por Trump",
+   "texto": "Pequim disse que Xi fará 'um discurso importante' na cúpula de 14 e 15 de dezembro, no resort de Trump em Doral. Trump afirmou que vai estender a trégua tarifária, que vence em 10 de janeiro, e que a China 'vai comprar muito mais soja'; a chancelaria chinesa não confirmou.",
+   "fontes": [
+    {
+     "titulo": "AFP/Free Malaysia Today: China says Xi to attend G20, mum on trade truce extension",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/china-says-xi-to-attend-g20-mum-on-trade-truce-extension"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Orçamento",
+    "Congresso"
+   ],
+   "historia": "orcamento-eua-2026",
+   "titulo": "Senado aprova orçamento-tampão por 82 a 14, e a paralisação do governo é evitada",
+   "texto": "O texto, já aprovado pela Câmara, financia o governo até 19 de março nos níveis atuais, com verba extra para construção naval e programas militares de ciber e IA, e vai à sanção de Trump. A próxima disputa orçamentária será com o Congresso de maioria democrata que toma posse em 3 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: US Senate passes bill to avert government shutdown, sending it to Trump",
+     "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+    },
+    {
+     "titulo": "NPR/WUNC: Senate passes stopgap bill to extend government funding, averting a shutdown",
+     "url": "https://www.wunc.org/news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Serviço público"
+   ],
+   "historia": "supersalarios-2026",
+   "titulo": "Na diplomação para o quarto mandato, Lula promete projeto contra 'supersalários' e critica os fundos eleitoral e partidário",
+   "texto": "Diplomado pelo TSE na quinta (10), Lula disse que enviará ao Congresso um projeto para regular pagamentos acima do teto constitucional, hoje de R$ 46.366,19, e defendeu uma reforma política. A regulamentação já estava prevista na primeira fase do ajuste fiscal.",
+   "fontes": [
+    {
+     "titulo": "SBT News: Lula diz que enviará PL dos supersalários ao Congresso nesta semana",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-enviara-pl-dos-supersalarios-ao-congresso-nesta-semana"
+    },
+    {
+     "titulo": "O Liberal: Lula diz que vai apresentar projeto para redução de altos salários ao ser diplomado no TSE",
+     "url": "https://www.oliberal.com/politica/lula-diz-que-vai-apresentar-projeto-para-reducao-de-altos-salarios-ao-ser-diplomado-no-tse-1.1203293"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Inflação",
+    "Brasil"
+   ],
+   "historia": "inflacao-brasil-2026",
+   "titulo": "IPCA acelera para 0,36% em novembro, puxado pelos alimentos, e acumula 4,82% em 12 meses",
+   "texto": "Alimentação e bebidas subiram 1,70% e responderam sozinhas por 0,36 ponto da taxa; transportes (-0,37%) e artigos de residência (-0,61%) caíram. O acumulado em 12 meses subiu de 4,63% para 4,82%, acima do teto da meta de 4,5%.",
+   "fontes": [
+    {
+     "titulo": "IBGE: IPCA fica em 0,36% em novembro",
+     "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Mercados",
+    "Tecnologia e IA"
+   ],
+   "historia": "mercados-ia-financiamento",
+   "titulo": "Dow cai 3,1% com alta de juros, inflação e dúvidas sobre o financiamento da IA",
+   "texto": "Na quinta (10), um dia depois de o Fed subir os juros para 4%-4,25%, o Dow teve a pior queda em mais de um mês, e S&P 500 e Nasdaq recuaram cerca de 3%. Pesou a notícia de que a Nscale, apoiada pela Nvidia, parou a obra de um data center na Virgínia Ocidental destinado à Anthropic enquanto busca financiamento.",
+   "fontes": [
+    {
+     "titulo": "Yahoo Finance: S&P 500 and Dow suffer worst selloff in weeks as inflation fears return",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-suffer-worst-110656793.html"
+    },
+    {
+     "titulo": "TechCrunch: Nscale's Anthropic data center on hold",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Suprema Corte",
+    "Venezuela"
+   ],
+   "historia": "tps-venezuela-suprema-corte",
+   "titulo": "Kagan suspende temporariamente a volta da proteção (TPS) para venezuelanos",
+   "texto": "Na sexta (11), a juíza Elena Kagan deu uma suspensão administrativa, que não julga o mérito, à decisão do 9º Circuito que restabeleceria o TPS a partir de terça (15). Os autores da ação têm até 18 de dezembro para responder; é a quarta vez que o caso chega à pauta de emergência da Corte.",
+   "fontes": [
+    {
+     "titulo": "ABC News: Supreme Court temporarily stays ruling that would reinstate TPS for Venezuelan immigrants",
+     "url": "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597"
+    },
+    {
+     "titulo": "Courthouse News: Supreme Court keeps protected status for Venezuelan migrants on ice",
+     "url": "https://www.courthousenews.com/supreme-court-keeps-protected-status-for-venezuelan-migrants-on-ice/"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "TPS",
+    "Líbano"
+   ],
+   "historia": "tps-libano",
+   "titulo": "Governo encerra a proteção temporária de mais de 11 mil libaneses",
+   "texto": "O secretário de Segurança Interna, Markwayne Mullin, disse que manter o TPS do Líbano é 'contrário ao interesse nacional', citando a redução do conflito. Quem não tiver outro status legal terá 60 dias para sair depois da publicação no Federal Register.",
+   "fontes": [
+    {
+     "titulo": "PBS NewsHour: Trump administration ends temporary status for Lebanon",
+     "url": "https://pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "OpenAI"
+   ],
+   "historia": "modelos-ia-lancamentos",
+   "titulo": "OpenAI lança o GPT-6.3 Astra um mês depois das críticas ao modelo anterior",
+   "texto": "O novo modelo principal do ChatGPT promete código mais forte e compreensão nativa de áudio e vídeo, e triplica os limites de uso nos planos pagos. A OpenAI diz que ele supera o Opus 5.5, da Anthropic, e o Gemini 4 Neon, do Google, em vários testes; são números da própria empresa, ainda não verificados de forma independente.",
+   "fontes": [
+    {
+     "titulo": "Yahoo Finance: OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
+     "url": "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
+    },
+    {
+     "titulo": "MacRumors: OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+     "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Infraestrutura",
+    "Anthropic"
+   ],
+   "historia": "datacenters-ia-financiamento",
+   "titulo": "Nscale suspende a construção do data center de até US$ 45 bilhões para a Anthropic",
+   "texto": "A empresa, apoiada pela Nvidia, pausou a obra do campus Monarch, na Virgínia Ocidental, e diz esperar financiamento no primeiro trimestre de 2027; também desistiu de comprar a Anyscale. O caso virou símbolo da dificuldade de bancar a expansão da IA com dívida.",
+   "fontes": [
+    {
+     "titulo": "TechCrunch: Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+     "titulo": "The Next Web: Nscale pauses work on Anthropic's data centre and drops its Anyscale deal",
+     "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol",
+    "Palmeiras",
+    "Mundial"
+   ],
+   "historia": "palmeiras-intercontinental-2026",
+   "titulo": "Palmeiras enfrenta o Mamelodi Sundowns hoje por vaga na final do Intercontinental contra o PSG",
+   "texto": "O jogo é às 14h de Brasília (12h em Nova York), no estádio Jassim Bin Hamad, em Doha. O time sul-africano chega invicto; quem vencer decide o título mundial com o Paris Saint-Germain.",
+   "fontes": [
+    {
+     "titulo": "CNN Brasil: Palmeiras x Mamelodi Sundowns: horário e onde assistir ao Intercontinental",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-x-mamelodi-sundowns-horario-e-onde-assistir-ao-intercontinental/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "El Niño"
+   ],
+   "historia": "clima-recordes-2026",
+   "titulo": "Met Office prevê que 2027 será o ano mais quente já registrado, por larga margem",
+   "texto": "A previsão central é de 1,70°C acima da média de 1850-1900 (faixa de 1,58°C a 1,82°C), impulsionada pelo El Niño mais forte já observado, que se soma ao aquecimento causado pelos gases de efeito estufa. O serviço britânico diz que 2026 deve fechar perto de 1,5°C.",
+   "fontes": [
+    {
+     "titulo": "Met Office: 2027: Heading for a global temperature record",
+     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde pública",
+    "OMS"
+   ],
+   "historia": "cobertura-universal-saude",
+   "titulo": "No Dia da Cobertura Universal de Saúde, OMS diz que mais da metade do mundo não tem acesso a serviços essenciais",
+   "texto": "Segundo a OMS, 2,1 bilhões de pessoas enfrentam dificuldades financeiras por pagar do próprio bolso por atendimento. A data, 12 de dezembro, lembra a resolução da ONU de 2012 que pôs a cobertura universal na agenda global.",
+   "fontes": [
+    {
+     "titulo": "UN Geneva: Press briefing, 11 December 2026",
+     "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Refugiados",
+    "Crise humanitária"
+   ],
+   "historia": "acnur-inverno-2026",
+   "titulo": "ACNUR alerta que milhões vão enfrentar o inverno em casas destruídas ou abrigos improvisados",
+   "texto": "Os casos mais graves estão na Ucrânia, onde mais de 3 milhões de casas foram destruídas, no Afeganistão (3,8 milhões precisam de ajuda urgente), na Síria (2,3 milhões) e no Líbano.",
+   "fontes": [
+    {
+     "titulo": "UN Geneva: Press briefing, 11 December 2026",
+     "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Transporte"
+   ],
+   "historia": "metro-nyc-servico",
+   "titulo": "Hochul anuncia mais trens em cinco linhas do metrô de NY em 2027",
+   "texto": "As linhas C, G e J terão aumento significativo, e A e M ganham mais trens no fim da noite: são 143 viagens de ida e volta a mais por semana a partir de março e maio. O governo diz que não haverá custo extra, porque mais trens serão operados por uma só pessoa, o que economiza US$ 3 milhões por ano.",
+   "fontes": [
+    {
+     "titulo": "Governo de NY: Governor Hochul Announces Significant Service Increases Coming to Five Subway Lines in 2027",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-announces-significant-service-increases-coming-five-subway-lines-2027"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "O que é o G20 e por que a cúpula de Miami importa",
+  "texto": "O G20 reúne 19 países, a União Europeia e a União Africana, cerca de 85% do PIB mundial. Nasceu em 1999 como fórum de ministros de Finanças depois da crise asiática e virou cúpula de chefes de Estado em 2008, na crise financeira global; a última vez que os EUA sediaram uma reunião de líderes foi em Pittsburgh, em 2009. As decisões não obrigam ninguém, e o peso do encontro está nas reuniões paralelas: em 14 e 15 de dezembro, em Miami, a mais esperada é a de Trump com Xi Jinping, a quarta presencial neste ano, com a trégua tarifária que vence em 10 de janeiro, os controles sobre chips e a Ucrânia na mesa.",
+  "fontes": [
+   {
+    "titulo": "AFP/Free Malaysia Today: China says Xi to attend G20, mum on trade truce extension",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/china-says-xi-to-attend-g20-mum-on-trade-truce-extension"
+   }
+  ]
+ },
+ "nota": "Cultura ficou sem nota: não achei notícia nova e relevante das últimas 24 horas (Globo de Ouro, Game Awards e Nobel já saíram em edições anteriores). Atualização em 'seguindo': novo balanço do ebola, que passou de 13 mil casos; a eleição brasileira terminou em 25/10, sem novidade própria. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido; hoje a Anthropic aparece nas notas sobre o GPT-6.3 e o data center da Nscale. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic; as notas citam fontes externas. Pelas avaliações, os destaques ficaram com geopolítica (Ucrânia), Brasil e imigração; Israel ficou de fora (Eisenkot tomou posse e Netanyahu convocou protestos contra o novo governo). Avisos: Kiev e Moscou não confirmaram formalmente as datas das tréguas anunciadas por Trump; o número de mortos em Zaporíjia diverge entre 20 e 25; a China não confirmou a prorrogação da trégua comercial; os testes citados pela OpenAI são da própria empresa; o resultado do Palmeiras sai depois do fechamento. CBS e Axios foram lidas; CNN, France 24, NPR e Hong Kong Free Press bloquearam o acesso, e os fatos vieram de outras fontes (o France 24 é citado só pelo título).",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-12T11:57:43+00:00"
+}
