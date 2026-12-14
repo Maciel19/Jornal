@@ -1,0 +1,372 @@
+{
+ "semana": "2026-12-14",
+ "geradoEm": "2026-12-14T11:41:04+00:00",
+ "topicos": [
+  {
+   "id": "p1",
+   "titulo": "Netanyahu fora do poder: quem é Gadi Eisenkot e como ele montou o novo governo de Israel",
+   "secao": "Mundo",
+   "gancho": "Foi a virada política da semana: na quinta (10), o Knesset aprovou o governo de Gadi Eisenkot e tirou Benjamin Netanyahu do cargo. O carrossel explica quem é o novo premiê, quem o apoia e por que a coalizão é frágil.",
+   "slides": [
+    {
+     "titulo": "Israel tem novo primeiro-ministro",
+     "texto": "Gadi Eisenkot, ex-chefe do Exército, tomou posse na quinta (10) depois de vencer no Knesset por 58 a 50. Benjamin Netanyahu, o premiê que ficou mais tempo no cargo na história do país, vai para a oposição."
+    },
+    {
+     "titulo": "Como se chegou aqui",
+     "texto": "Israel votou em 27 de outubro. Eisenkot recebeu do presidente Isaac Herzog a missão de formar governo e anunciou o acordo a menos de três horas do fim do prazo."
+    },
+    {
+     "titulo": "Quem é Eisenkot",
+     "texto": "Tem 66 anos e comandou as Forças Armadas israelenses. Lidera o partido Yashar, com 21 cadeiras. Perdeu o filho Gal, morto em combate em Gaza, e citou o filho no discurso de posse."
+    },
+    {
+     "titulo": "Um governo de minoria",
+     "texto": "A coalizão reúne direita, centro, esquerda e o partido ultraortodoxo UTJ. Não tem maioria própria: depende do apoio externo do Ra'am, partido árabe, e da abstenção da Lista Conjunta. Lapid vai para as Relações Exteriores e Liberman, para a Defesa."
+    },
+    {
+     "titulo": "As primeiras promessas",
+     "texto": "Comissão de inquérito independente sobre o 7 de outubro, lei para o alistamento de ultraortodoxos, limite de mandato para primeiro-ministro e combate à violência de colonos extremistas na Cisjordânia. Ele segue contra um Estado palestino independente."
+    },
+    {
+     "titulo": "O que dizem os dois lados",
+     "texto": "Netanyahu prometeu oposição 'incansável' e defendeu as operações contra Irã, Líbano, Síria e Gaza. Aliados de Eisenkot falam em 'liderança que une'. Trump disse acreditar que o novo premiê 'fará um ótimo trabalho'."
+    },
+    {
+     "titulo": "O que observar",
+     "texto": "Se a coalizão sobrevive às divergências internas, inclusive sobre depender de um partido árabe; a postura diante do Irã; e o julgamento de Netanyahu por corrupção, que continua."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: Times of Israel, Al Jazeera, Reuters via Al-Monitor, AP via OPB. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Depois de quase duas décadas de Benjamin Netanyahu no comando de Israel, somadas as passagens pelo cargo, o país tem um novo primeiro-ministro. Gadi Eisenkot, ex-chefe das Forças Armadas, foi aprovado pelo Knesset por 58 votos a 50 e lidera um governo de minoria que vai da direita à esquerda, com apoio externo de um partido árabe. Entre as primeiras promessas estão uma comissão independente sobre os ataques de 7 de outubro e regras para o alistamento de ultraortodoxos. Netanyahu, que segue respondendo a um processo por corrupção, prometeu fazer oposição dura. No carrossel, explicamos quem é Eisenkot, como ele montou a coalizão e o que pode derrubá-la. Na sua opinião, um governo com apoios tão diferentes consegue durar?",
+   "hashtags": [
+    "#Israel",
+    "#Netanyahu",
+    "#Eisenkot",
+    "#OrienteMédio",
+    "#Geopolítica",
+    "#PolíticaInternacional",
+    "#AtlasDiário"
+   ],
+   "visual": "Capa com foto oficial da posse de Eisenkot no Knesset (Gabinete de Imprensa do Governo de Israel, GPO, ou foto de agência com crédito). Slide de placar com '58 x 50' em destaque. Gráfico de barras simples com as cadeiras dos partidos da coalizão citadas (Yashar 21, Democratas 8, Yisrael Beytenu 7, UTJ 7, Yesh Atid 5) e, à parte, o apoio externo do Ra'am (8). Mapa pequeno de Israel, Gaza e Cisjordânia no slide das promessas. Marca d'água 'Atlas Diário' em todos.",
+   "fontes": [
+    {
+     "titulo": "Times of Israel: Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Netanyahu era",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+     "titulo": "Al Jazeera: Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+     "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+     "titulo": "Al-Monitor (Reuters): Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+     "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-ousts-netanyahu-takes-power-fragile-new-government"
+    },
+    {
+     "titulo": "OPB (AP): Gadi Eisenkot wins vote to become Israel's prime minister, unseating Benjamin Netanyahu",
+     "url": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "titulo": "Entenda o fim da escala 6x1: o que muda na quarta (16) e o que o STF decide até amanhã",
+   "secao": "Brasil",
+   "gancho": "A jornada máxima cai de 44 para 42 horas na quarta (16), com duas folgas por semana, e o STF termina nesta terça (15) o julgamento das regras de transição. É a mudança trabalhista que mais afeta o dia a dia do público nesta semana.",
+   "slides": [
+    {
+     "titulo": "Fim da 6x1 começa na quarta",
+     "texto": "A partir de 16 de dezembro, a jornada máxima no Brasil cai para 42 horas semanais, com dois dias de descanso remunerado. O STF julga até terça (15) as regras de transição."
+    },
+    {
+     "titulo": "De onde veio a mudança",
+     "texto": "A Emenda Constitucional 141, que nasceu da PEC 221/2019, foi promulgada pelo Congresso em 16 de outubro. Por ser emenda à Constituição, não passou por sanção presidencial."
+    },
+    {
+     "titulo": "O cronograma",
+     "texto": "Hoje: até 44 horas por semana. 16/12/2026: até 42 horas e duas folgas. 16/12/2027: até 40 horas. As folgas podem ser seguidas ou separadas, e uma delas deve cair, de preferência, no domingo."
+    },
+    {
+     "titulo": "Quem é atingido",
+     "texto": "O Ministério do Trabalho estima 14,8 milhões de trabalhadores na escala 6x1. O salário dos contratos atuais não pode ser reduzido. Servidores estatutários e regimes como o 12x36 seguem regras próprias."
+    },
+    {
+     "titulo": "A liminar de Flávio Dino",
+     "texto": "Sem acordo coletivo até 15/12, Dino permitiu distribuir as 42 horas em cinco dias de até 8h24, sem hora extra pelos 24 minutos a mais, até dezembro de 2027. Moraes, Gilmar e Cármen acompanharam."
+    },
+    {
+     "titulo": "O que dizem os lados",
+     "texto": "A PGR pediu que o STF adie a primeira etapa: diz que as empresas não têm tempo de reorganizar escalas e contratar. A Câmara defende o texto aprovado, fruto de 'amplo debate e consenso democrático'."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "O plenário virtual vai até as 23h59 de terça (15). Se nada mudar, a nova jornada vale na quarta. Empresas e sindicatos têm 90 dias para renegociar acordos coletivos."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: IstoÉ Dinheiro, Gazeta do Povo, O Liberal, Congresso em Foco, Brasil de Fato. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Nesta quarta (16), começa a primeira etapa do fim da escala 6x1. A jornada máxima cai de 44 para 42 horas semanais, com duas folgas, e chega a 40 horas em dezembro de 2027. A mudança veio da Emenda Constitucional 141, promulgada em outubro, e o governo estima que atinja 14,8 milhões de trabalhadores. Antes de valer, porém, o STF julga até terça (15) a liminar de Flávio Dino que flexibilizou a transição, e a PGR pediu que a primeira etapa seja adiada. No carrossel, explicamos o cronograma, quem é afetado e o que cada lado argumenta. A sua escala vai mudar nesta semana? Conta nos comentários como a empresa onde você trabalha está se preparando.",
+   "hashtags": [
+    "#Escala6x1",
+    "#Jornada5x2",
+    "#STF",
+    "#DireitosTrabalhistas",
+    "#Brasil",
+    "#Trabalho",
+    "#AtlasDiário"
+   ],
+   "visual": "Linha do tempo horizontal com três marcos: 44h (hoje), 42h (16/12/2026), 40h (16/12/2027). Calendário semanal ilustrado comparando 6x1 e 5x2. Foto do plenário do STF (Flickr oficial do STF, com crédito) no slide da liminar. Número '14,8 milhões' em destaque no slide de quem é atingido. Marca d'água 'Atlas Diário'.",
+   "fontes": [
+    {
+     "titulo": "IstoÉ Dinheiro: Fim da escala 6x1: quando começa a jornada 5x2",
+     "url": "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2"
+    },
+    {
+     "titulo": "Gazeta do Povo: PGR recomenda adiar primeira etapa do fim da escala 6x1",
+     "url": "https://www.gazetadopovo.com.br/economia/pgr-recomenda-adiar-primeira-etapa-do-fim-da-escala-6x1/"
+    },
+    {
+     "titulo": "Gazeta do Povo: STF tem 4 votos para manter o fim da escala 6x1 em dezembro",
+     "url": "https://www.gazetadopovo.com.br/economia/stf-tem-4-votos-para-manter-o-fim-da-escala-6x1-em-dezembro/"
+    },
+    {
+     "titulo": "O Liberal: STF vai retomar julgamento sobre escala 5x2 na segunda-feira, dia 14",
+     "url": "https://www.oliberal.com/economia/stf-vai-retomar-julgamento-sobre-escala-5x2-na-segunda-feira-dia-14-1.1203462"
+    },
+    {
+     "titulo": "Congresso em Foco: STF tem quatro votos para manter decisão de Dino sobre fim da 6x1",
+     "url": "https://www.congressoemfoco.com.br/noticia/131597/stf-tem-quatro-votos-para-manter-decisao-de-dino-sobre-fim-da-6x1"
+    },
+    {
+     "titulo": "Brasil de Fato: Promulgada, escala 5x2 passa a valer na semana anterior ao Natal",
+     "url": "https://www.brasildefato.com.br/2026/10/16/promulgada-escala-5x2-passa-a-valer-na-semana-anterior-ao-natal/"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "titulo": "G20 no clube de Trump: o que está em jogo em Miami, de Xi Jinping a Lula",
+   "secao": "Mundo",
+   "gancho": "A cúpula acontece hoje e amanhã (14 e 15) em Doral, na Flórida, com Lula presente, Putin por vídeo, a África do Sul fora e um jantar Trump-Xi na terça. É a agenda internacional que vai dominar o começo da semana.",
+   "slides": [
+    {
+     "titulo": "O G20 chega a Miami",
+     "texto": "Líderes das maiores economias se reúnem nesta segunda e terça (14 e 15) no clube de golfe de Donald Trump em Doral, na Flórida. É a terceira vez que os EUA recebem a cúpula."
+    },
+    {
+     "titulo": "Quem vem e quem falta",
+     "texto": "Xi Jinping, Claudia Sheinbaum e Mark Carney estão presentes. Putin participa por vídeo e manda Lavrov. A África do Sul não foi convidada, e Zelensky também ficou de fora."
+    },
+    {
+     "titulo": "Por que a África do Sul ficou fora",
+     "texto": "Washington acusa o governo sul-africano de discriminar fazendeiros brancos, acusação que Pretória rejeita. A briga começou após a cúpula de 2025, em Joanesburgo, que os EUA chamaram de 'antiamericana'."
+    },
+    {
+     "titulo": "A agenda americana",
+     "texto": "Os EUA propuseram três prioridades: cortar regulações, garantir cadeias de energia e liderar em IA. Em vez de uma declaração por consenso, a expectativa é de um texto assinado só pela presidência do grupo."
+    },
+    {
+     "titulo": "O jantar Trump-Xi",
+     "texto": "Na terça, os dois têm o quarto encontro do ano. A trégua comercial entre EUA e China vence em 10 de janeiro. Os EUA querem mais compras agrícolas e garantia no fornecimento de minerais críticos."
+    },
+    {
+     "titulo": "E o Brasil?",
+     "texto": "Lula chegou no domingo (13). Tem reunião prevista com Xi e outra com México e Canadá, mas não com Trump. O Itamaraty diz que não assina texto contrário às posições brasileiras sobre clima e comércio."
+    },
+    {
+     "titulo": "O que observar",
+     "texto": "Se sai uma declaração final e quem a assina, se a trégua EUA-China é prorrogada e se Lula e Trump se cruzam, depois de Trump ter questionado sem provas a eleição brasileira."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: CBS News, Chicago Council on Global Affairs, MercoPress, Estado de Minas, SBT News, Rio Times. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "O G20 se reúne nesta segunda e terça (14 e 15) em Doral, no clube de golfe de Donald Trump, perto de Miami. A cúpula tem ausências importantes: Putin participa só por vídeo, a África do Sul não foi convidada e Zelensky ficou de fora. O encontro mais esperado é o jantar de terça entre Trump e Xi Jinping, a menos de um mês do fim da trégua comercial entre EUA e China. Lula está em Miami, com reunião marcada com Xi, mas sem encontro previsto com Trump, e o governo brasileiro diz que não vai assinar um texto que contrarie suas posições sobre clima e comércio. No carrossel, explicamos quem está na mesa e o que pode sair dela. O G20 ainda serve como espaço para resolver problemas globais?",
+   "hashtags": [
+    "#G20",
+    "#Miami",
+    "#Trump",
+    "#XiJinping",
+    "#Lula",
+    "#Geopolítica",
+    "#RelaçõesInternacionais",
+    "#AtlasDiário"
+   ],
+   "visual": "Mapa-múndi com os países do G20 destacados, a África do Sul marcada em cinza como ausente e os convidados desta edição em outra cor. Grade de bandeiras dos membros. Foto oficial da chegada de Lula (Ricardo Stuckert/PR, Flickr do Palácio do Planalto) e foto da Casa Branca (domínio público) de Trump. Contagem regressiva '10 de janeiro' no slide da trégua EUA-China. Marca d'água 'Atlas Diário'.",
+   "fontes": [
+    {
+     "titulo": "CBS News: What to know as Trump prepares to host G20 summit at Doral resort",
+     "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+    },
+    {
+     "titulo": "Chicago Council on Global Affairs: G20 Leaders Are Headed to Miami. What to Expect from the 2026 Summit",
+     "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+    },
+    {
+     "titulo": "MercoPress: Trump hosts G20 at his Doral club with Xi meeting in focus",
+     "url": "https://en.mercopress.com/2026/12/14/trump-hosts-g20-at-his-doral-club-with-xi-meeting-in-focus"
+    },
+    {
+     "titulo": "Estado de Minas: Lula chega aos EUA para G20 com encontro previsto com Xi, mas não com Trump",
+     "url": "https://www.em.com.br/politica/2026/12/7553801-lula-chega-aos-eua-para-g20-com-encontro-previsto-com-xi-mas-nao-com-trump.html"
+    },
+    {
+     "titulo": "SBT News: Lula irá ao G20 nos EUA mesmo após Trump questionar eleição",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-ira-ao-g20-nos-eua-mesmo-apos-trump-questionar-eleicao"
+    },
+    {
+     "titulo": "Rio Times: Lula ready to reject US G20 summit text",
+     "url": "https://www.riotimesonline.com/lula-ready-reject-us-g20-summit-text/"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "titulo": "Procuradores sem aval do Senado: a Suprema Corte vai decidir até onde vai o poder de Trump",
+   "secao": "EUA",
+   "gancho": "Na sexta (11), a Suprema Corte aceitou julgar se o governo pode manter procuradores federais escolhidos por Trump sem confirmação do Senado. É um bom tema para explicar freios e contrapesos nos EUA, e a decisão pode afetar processos em 14 distritos.",
+   "slides": [
+    {
+     "titulo": "Trump x Senado na Suprema Corte",
+     "texto": "A Suprema Corte vai decidir se o governo pode manter procuradores federais escolhidos por Trump no cargo sem a aprovação do Senado, como exige o processo normal. A decisão deve sair até junho."
+    },
+    {
+     "titulo": "O que faz um procurador federal",
+     "texto": "Os EUA têm 93 procuradores federais, um por distrito judicial. Eles chefiam as acusações criminais do governo na região. O presidente indica, e o Senado precisa confirmar."
+    },
+    {
+     "titulo": "A regra dos 120 dias",
+     "texto": "Sem confirmação, um interino pode ficar até 120 dias. Depois, a escolha passa aos juízes do distrito. O governo driblou esse limite nomeando seus escolhidos como adjuntos e promovendo-os a interinos de novo."
+    },
+    {
+     "titulo": "Os casos em julgamento",
+     "texto": "São dois: Sigal Chattah, em Nevada, e John Sarcone, no norte de Nova York. Tribunais de primeira instância e de apelação disseram que os dois ocupam o cargo de forma irregular."
+    },
+    {
+     "titulo": "Efeitos concretos",
+     "texto": "Em Nevada, Chattah foi afastada de três processos. Em Nova York, foram anuladas intimações de Sarcone sobre ações movidas pela procuradora-geral Letitia James contra Trump. Em Nova Jersey, Alina Habba renunciou após derrota na Justiça."
+    },
+    {
+     "titulo": "O que diz cada lado",
+     "texto": "O governo diz que as nomeações são legais e que barrá-las traria 'caos' a futuras transições de governo, com processos em 14 distritos sob dúvida. Críticos dizem que o Executivo está contornando a confirmação do Senado."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Os argumentos orais devem acontecer na primavera americana, entre março e junho. A decisão deve sair até o fim de junho de 2027 e vai valer para futuros presidentes, de qualquer partido."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: AP, CBS News, Reuters, Philadelphia Inquirer, SCOTUSblog. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Nos EUA, os procuradores federais que chefiam as acusações criminais em cada distrito precisam ser confirmados pelo Senado. O governo Trump encontrou um caminho para manter seus escolhidos no cargo além do limite de 120 dias previsto para interinos, e tribunais em vários estados disseram que isso é ilegal. Agora a Suprema Corte aceitou julgar dois desses casos, de Nevada e de Nova York. O governo fala em risco de 'caos' em futuras transições, e os críticos dizem que o Executivo está escapando do controle do Senado. A decisão deve sair até junho e vai valer para os próximos presidentes. No carrossel, explicamos a regra e o que está em jogo. Até onde o presidente deve poder escolher quem acusa crimes em nome do governo?",
+   "hashtags": [
+    "#EUA",
+    "#SupremaCorte",
+    "#Trump",
+    "#Senado",
+    "#PolíticaAmericana",
+    "#Justiça",
+    "#AtlasDiário"
+   ],
+   "visual": "Foto do prédio da Suprema Corte (domínio público, Wikimedia Commons). Mapa dos EUA marcando Nevada, norte de Nova York e Nova Jersey. Esquema simples em três passos: indicação pelo presidente → confirmação pelo Senado → posse; ao lado, o atalho usado pelo governo. Número '120 dias' em destaque. Marca d'água 'Atlas Diário'.",
+   "fontes": [
+    {
+     "titulo": "AP via WSB-TV: Supreme Court to weigh Trump bid to keep US attorneys in power without Senate approval",
+     "url": "https://www.wsbtv.com/news/politics/supreme-court-weigh/GYYPK2IBHMZJDL3QLPCLT4BYVA/"
+    },
+    {
+     "titulo": "CBS News: Supreme Court to hear cases over Trump's acting U.S. attorney appointments",
+     "url": "https://cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments"
+    },
+    {
+     "titulo": "Reuters via Internazionale: Supreme Court to weigh Trump bid to keep allies as top federal prosecutors",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/supreme-court-to-weigh-trump-bid-to-keep-allies-as-top-federal-prosecutors"
+    },
+    {
+     "titulo": "Philadelphia Inquirer: Supreme Court and U.S. attorney Sigal Chattah",
+     "url": "https://www.inquirer.com/politics/nation/us-attorney-sigal-chattah-supreme-court-trump-20261211.html"
+    },
+    {
+     "titulo": "SCOTUSblog: Trump administration asks justices to decide on its appointments of acting US attorneys",
+     "url": "https://www.scotusblog.com/2026/09/trump-administration-asks-justices-to-decide-on-its-appointments-of-acting-us-attorneys/"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "titulo": "Dario Amodei é a Personalidade do Ano da Time: quem é o chefe da Anthropic e por que ele divide opiniões",
+   "secao": "Tecnologia",
+   "gancho": "A Time escolheu na quinta (10) o CEO da Anthropic, dona do Claude, como Personalidade do Ano de 2026. Dá para usar a escolha para explicar o ano da IA: a abertura de capital, a briga com o Pentágono e a pausa no treinamento de novos modelos.",
+   "slides": [
+    {
+     "titulo": "A Personalidade do Ano é da IA",
+     "texto": "A revista Time escolheu Dario Amodei, cofundador e CEO da Anthropic, empresa que criou o Claude, como Personalidade do Ano de 2026. O anúncio saiu na quinta-feira (10)."
+    },
+    {
+     "titulo": "Quem é Amodei",
+     "texto": "Tem 43 anos, nasceu em São Francisco e foi vice-presidente de pesquisa da OpenAI antes de fundar a Anthropic, em 2021. A Time estima sua fortuna em cerca de US$ 28 bilhões."
+    },
+    {
+     "titulo": "Por que a Time o escolheu",
+     "texto": "O editor-chefe Sam Jacobs disse que Amodei é 'o autor deste momento vertiginoso': desenvolve IA de ponta e, ao mesmo tempo, se coloca como árbitro da corrida. É o oitavo empresário a receber o título sozinho."
+    },
+    {
+     "titulo": "O ano da Anthropic",
+     "texto": "A empresa estreou na Nasdaq em 19 de novembro, a US$ 111,50 por ação. Recusou retirar dois limites nas negociações com o Pentágono: nada de vigilância em massa de americanos nem armas autônomas."
+    },
+    {
+     "titulo": "Freios na própria IA",
+     "texto": "A Anthropic segurou o lançamento de um modelo capaz de achar falhas em navegadores e sistemas operacionais. Em 30 de novembro, Amodei anunciou uma pausa de pelo menos seis semanas no treinamento do próximo modelo."
+    },
+    {
+     "titulo": "Elogios e críticas",
+     "texto": "Apoiadores veem nele uma voz de cautela numa corrida acelerada. Críticos dizem que ele alerta para riscos enquanto acelera a mesma tecnologia e acumula poder. Trump disse gostar dele, mas criticou empresas que pedem regulação."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "O debate em Washington sobre leis que deem ao governo poder de barrar modelos perigosos continua em 2027. Amodei já disse que só apoiaria uma pausa geral na IA se fosse global, verificável e incluísse a China."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: Time via ABC7, The Next Web, KATV, Il Foglio. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "A revista Time escolheu Dario Amodei, CEO da Anthropic, como a Personalidade do Ano de 2026. O título vai para quem mais influenciou as notícias no ano, para o bem ou para o mal, e a escolha diz muito sobre 2026: a Anthropic abriu capital na Nasdaq, enfrentou o Pentágono sobre limites para o uso militar do Claude, segurou o lançamento de um modelo considerado perigoso e anunciou uma pausa no treinamento do próximo. Para uns, Amodei é a voz da cautela numa corrida sem freio. Para outros, é mais um líder que alerta para os riscos enquanto acelera a mesma tecnologia. No carrossel, explicamos quem ele é e por que foi escolhido. Você concorda com a escolha da Time, ou outro nome marcou mais o ano?",
+   "hashtags": [
+    "#InteligênciaArtificial",
+    "#IA",
+    "#Anthropic",
+    "#DarioAmodei",
+    "#Time",
+    "#Tecnologia",
+    "#AtlasDiário"
+   ],
+   "visual": "Reprodução da capa da Time apenas se houver licença; se não, usar foto de agência de Amodei com crédito ou foto de evento público em licença livre no Wikimedia Commons. Linha do tempo de 2026: 19/11 IPO na Nasdaq, 30/11 pausa no treinamento, 10/12 Time. Lista simples dos empresários que já receberam o título sozinhos (Andy Grove, Jeff Bezos, Mark Zuckerberg, Elon Musk) no slide da escolha. Marca d'água 'Atlas Diário'.",
+   "fontes": [
+    {
+     "titulo": "ABC7: Anthropic's Dario Amodei named TIME's 2026 Person of the Year",
+     "url": "https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/"
+    },
+    {
+     "titulo": "The Next Web: Time names Anthropic's Dario Amodei its 2026 Person of the Year",
+     "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026"
+    },
+    {
+     "titulo": "KATV: Anthropic's Dario Amodei named Time Person of the Year 2026 amid AI uncertainty",
+     "url": "https://katv.com/news/nation-world/anthropic-dario-amodei-named-time-person-of-the-year-2026-amid-ai-uncertaintyartificial-intelligence-claude-pentagon-trump-administration-technology-si-superintelligence"
+    },
+    {
+     "titulo": "Il Foglio: Dario Amodei is Time's Person of the Year 2026",
+     "url": "https://www.ilfoglio.it/current-affairs/2026/12/11/news/dario-amodei-e-il-person-of-the-year-2026-di-time--416373"
+    }
+   ]
+  }
+ ]
+}
