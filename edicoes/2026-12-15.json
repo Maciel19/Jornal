@@ -1,0 +1,446 @@
+{
+ "data": "2026-12-15",
+ "manchete": "G20 pode terminar hoje sem declaração conjunta de líderes pela primeira vez, com Brasil e China contra o texto dos EUA; no Brasil, STF fica a um voto de confirmar a jornada de 42 horas a partir de amanhã",
+ "abertura": "O último dia da cúpula de Miami testa se Trump consegue um texto comum sobre comércio e energia, horas antes do jantar dele com Xi Jinping. Em Washington, dois senadores querem dar ao governo o poder de pausar modelos de IA, e na Califórnia uma juíza mandou reabrir a loteria do green card.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Brasil e eleição",
+    "G20",
+    "Comércio"
+   ],
+   "historia": "g20-miami-2026",
+   "titulo": "G20 chega ao último dia sem acordo sobre o texto final; Lula critica tarifas, e EUA e Índia assinam acordo comercial",
+   "oque": "A cúpula de Miami termina hoje (15) e pode ser a primeira de líderes, desde 2008, sem declaração conjunta. Brasil, China, Rússia, Indonésia e União Africana rejeitam a linguagem americana sobre comércio, e o Brasil também se opôs formalmente ao trecho de energia. No primeiro dia, Lula disse que aceitar tarifas discriminatórias 'equivale a usar o comércio como arma', e EUA e Índia assinaram um acordo comercial provisório.",
+   "contexto": "O ponto central é a cláusula de nação mais favorecida, base da OMC: uma vantagem dada a um país deve valer para todos. Washington quer mais flexibilidade nessa regra, o que combina com a estratégia de negociar tarifas país a país. O acordo com a Índia é um exemplo: Nova Délhi prevê comprar cerca de US$ 500 bilhões em produtos americanos em cinco anos, mas a tarifa final sobre os produtos indianos não foi fechada (a proposta em discussão é de 17%) e economistas duvidam do valor. Para o Brasil, também alvo de propostas de tarifas, defender a OMC é defender o sistema em que países médios têm mais proteção do que numa negociação a dois.",
+   "lados": "Os EUA defendem uma agenda de crescimento e desregulamentação e acordos bilaterais; Trump disse não se arrepender 'de jeito nenhum' de ter deixado a África do Sul de fora. Um diplomata brasileiro disse que o rascunho 'parece mais uma declaração do G7 do que do G20', por tratar de segurança energética sem citar clima nem energia limpa. Xi disse que restringir o comércio não corrige desequilíbrios. Sobre a Ucrânia, líderes europeus e o Canadá cobraram Putin, que falou por vídeo e defendeu a invasão; Zelensky não foi convidado.",
+   "proximo": "O anúncio é esperado para as 15h de Miami e Nova York (17h de Brasília). Sem consenso, os EUA devem publicar só uma 'declaração da presidência' (ver Vale saber). À noite, Trump janta com Xi: a trégua comercial vence em 10 de janeiro, e a Casa Branca diz não esperar grandes anúncios. O Reino Unido assume o G20 em 2027.",
+   "fontes": [
+    {
+     "titulo": "SCMP: G20 risks first summit without joint declaration",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us"
+    },
+    {
+     "titulo": "ProtoThema: G20 summit in Miami faces historic deadlock over trade",
+     "url": "https://en.protothema.gr/2026/12/14/g20-summit-in-miami-faces-historic-deadlock-over-trade-as-last-minute-talks-continue-on-joint-declaration/"
+    },
+    {
+     "titulo": "Business Day: G20 summit opens with clash over South Africa’s exclusion",
+     "url": "https://www.businessday.co.za/news/2026-12-15-g20-summit-opens-with-clash-over-south-africas-exclusion/"
+    },
+    {
+     "titulo": "The Irish Times/Reuters: Divisions over Ukraine exposed as G20 summit opens in Florida",
+     "url": "https://www.irishtimes.com/world/us/2026/12/14/divisions-over-ukraine-exposed-as-g20-summit-opens-in-florida/"
+    },
+    {
+     "titulo": "Al Jazeera: US and India announce trade deal at G20 summit",
+     "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    },
+    {
+     "titulo": "APN Live: India-US trade deal explained",
+     "url": "https://apnlive.com/world-news/india-us-trade-deal-17-percent-tariff/"
+    },
+    {
+     "titulo": "CartaCapital: Leia na íntegra o 1º discurso de Lula no G20",
+     "url": "https://www.cartacapital.com.br/mundo/leia-na-integra-o-1o-discurso-de-lula-no-g20-em-miami/"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "Política e história dos EUA"
+   ],
+   "historia": "ia-regulacao-eua",
+   "titulo": "Senadores dos dois partidos propõem que o governo possa pausar modelos de IA perigosos por até 30 dias de cada vez",
+   "oque": "Os senadores Jim Banks (republicano, Indiana) e Andy Kim (democrata, Nova Jersey) apresentaram na segunda (14) o Frontier Model Visibility Act. O projeto permite ao Departamento de Comércio ordenar a suspensão temporária de uma atividade de IA que crie risco iminente ou substancial à segurança nacional. As ordens precisam de justificativa escrita, podem ser revistas pela Justiça e duram no máximo 30 dias de cada vez.",
+   "contexto": "A regra atinge só modelos fechados de poucas empresas, com critérios como US$ 500 milhões de receita anual ou US$ 1 bilhão de gasto anual com modelos de fronteira; modelos de pesos abertos ficam de fora. As empresas teriam de mandar relatórios trimestrais ao governo e avisar em 72 horas sobre eventos graves, como roubo do modelo. A diferença para o rascunho que a Anthropic levou ao Congresso em outubro está em quem aperta o botão: lá, segundo o que foi noticiado na época, o Comércio teria de pedir a suspensão a um juiz; aqui, o próprio Comércio dá a ordem e a Justiça revisa depois.",
+   "lados": "Banks diz que os EUA não podem deixar os modelos mais poderosos virarem 'uma caixa-preta' para o governo; grupos de linhas diferentes, como American Compass e Encode AI, apoiam o texto. A revista libertária Reason vê risco de 'captura regulatória', que protegeria as grandes empresas, e de dar poder demais ao secretário de Comércio, Howard Lutnick. Não encontramos posição pública da Anthropic nem da OpenAI sobre o projeto.",
+   "proximo": "Não há votação marcada, e o Congresso atual está nas últimas semanas; projeto não votado até 3 de janeiro precisa ser reapresentado. A Casa Branca analisa outra ideia, segundo o Politico: uma entidade sem fins lucrativos, paga pelo setor, para definir padrões. Na quinta (17), Lutnick depõe no Senado sobre chips da Nvidia na China.",
+   "fontes": [
+    {
+     "titulo": "Senador Jim Banks: Banks, Kim Introduce Bill to Improve Visibility into Frontier Models",
+     "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"
+    },
+    {
+     "titulo": "PYMNTS: Senate Bill Would Give Washington Power to Pause Frontier AI Models",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/senate-bill-would-give-washington-power-to-pause-frontier-ai-models/"
+    },
+    {
+     "titulo": "Reason: Senators want the Commerce Department to decide which AI models get released",
+     "url": "https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Green card",
+    "Justiça"
+   ],
+   "historia": "loteria-green-card-2027",
+   "titulo": "Juíza manda o governo Trump reabrir a loteria do green card até 31 de dezembro",
+   "oque": "A juíza federal Jinsook Ohta, de San Diego, ordenou na segunda (14) que o Departamento de Estado abra por 30 dias as inscrições da loteria de vistos de diversidade de 2027. O governo deve anunciar o período até 28 de dezembro, abrir as inscrições até o dia 31 e sortear até 13 de fevereiro. A ordem vale para todos os candidatos elegíveis, e ela negou suspendê-la durante o recurso.",
+   "contexto": "O programa oferece até 55 mil green cards por ano a pessoas de países com pouca imigração recente para os EUA. Foi suspenso em dezembro de 2025, depois que o autor do ataque a tiros na Universidade Brown foi identificado como alguém que entrou por ele, e é a primeira vez que o governo não abre as inscrições. O caso testa um limite clássico do poder presidencial: se o Executivo pode deixar de aplicar um programa que o Congresso criou em lei. Ele se soma à decisão, também deste mês, que mandou reavaliar vistos travados pela pausa a 75 países, entre eles o Brasil.",
+   "lados": "O governo diz que os prazos legais já passaram, pediu 150 dias e argumentou que imigrantes não podem processar, porque o beneficiário do programa seria a economia do país. A juíza rejeitou os argumentos e acusou o governo de protelar. Os autores dizem que a Casa Branca espera o prazo acabar para extinguir o programa na prática.",
+   "proximo": "O governo pode recorrer ao 9º Circuito, que já suspendeu uma ordem parecida de outubro, por isso a reabertura não está garantida. Os vistos precisam sair até 30 de setembro de 2027. Atenção: quem nasceu no Brasil não podia participar na lista de países citada pela Axios em 2025, porque o país manda muitos imigrantes por outras vias; a lista de 2027 ainda precisa ser publicada.",
+   "fontes": [
+    {
+     "titulo": "Courthouse News: Judge renews orders for Trump administration to restart 2027 green card lottery",
+     "url": "https://www.courthousenews.com/judge-renews-orders-for-trump-administration-to-restart-2027-green-card-lottery/"
+    },
+    {
+     "titulo": "Immigration Analytics: DV-2027 Lottery Injunction",
+     "url": "https://immigration-analytics.com/2026/12/14/dv-2027-lottery-injunction-why-entrants-won-where-a-law-firm-lost"
+    },
+    {
+     "titulo": "NTD: Judge Orders Trump Admin to Reopen 2027 Diversity Visa Lottery",
+     "url": "https://www.ntd.com/judge-orders-trump-admin-to-reopen-2027-diversity-visa-lottery_1179040.html"
+    },
+    {
+     "titulo": "Axios: What to know about the diversity immigrant visas",
+     "url": "https://www.axios.com/2025/12/19/diversity-visas-brown-shooting-what-to-know"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Trabalho",
+    "STF"
+   ],
+   "historia": "escala-5x2-stf",
+   "titulo": "STF fica a um voto de confirmar a jornada de 42 horas e dois dias de folga a partir de amanhã",
+   "texto": "Cristiano Zanin votou nesta manhã com o relator, Flávio Dino, e o placar chegou a 5 a 0; são necessários seis votos, e o julgamento virtual vai até as 23h59. A jornada cai de 44 para 42 horas sem corte de salário e chegaria a 40 em dezembro de 2027; Gilmar Mendes já tinha defendido tratamento diferenciado para alguns casos.",
+   "fontes": [
+    {
+     "titulo": "Diário do Transporte: Zanin acompanha Dino; placar no STF chega a 5 a 0",
+     "url": "https://diariodotransporte.com.br/2026/12/15/urgente-zanin-acompanha-dino-para-manter-inicio-do-fim-da-escala-6x1-nesta-quarta-feira-16-placar-no-stf-chega-a-5-a-0/"
+    },
+    {
+     "titulo": "Plantão Brasil: STF mantém cronograma e escala 5x2 deve começar nesta quarta",
+     "url": "https://www.plantaobrasil.net/noticias/169139-stf-mantem-cronograma-e-escala-5x2-deve-comecar-nesta-quarta-feira"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Contas públicas",
+    "Congresso"
+   ],
+   "historia": "supersalarios-2026",
+   "titulo": "Projeto dos supersalários deve economizar só até R$ 3 bilhões por ano; LDO é adiada para quinta",
+   "texto": "A estimativa é do governo; pagamentos acima do teto somam R$ 24,3 bilhões, segundo levantamentos citados pela imprensa. As fontes divergem se o texto chegou ao Congresso na segunda ou chega hoje, ele ainda não tem relator e o recesso está próximo. Alcolumbre passou a votação da LDO de 2027 de hoje para quinta (17), mesmo dia do Orçamento.",
+   "fontes": [
+    {
+     "titulo": "TV Sim Brasil: Lula envia ao Congresso projeto contra supersalários",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/14/lula-envia-congresso-projeto-contra-supersalarios"
+    },
+    {
+     "titulo": "Cardinot: Congresso vota LDO e Orçamento antes do recesso",
+     "url": "https://cardinot.com.br/noticias/economia/congresso-vota-ldo-orcamento-2027-semana/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Ucrânia",
+    "Rússia"
+   ],
+   "historia": "guerra-ucrania-tregua-fim-de-ano",
+   "titulo": "Rússia e Ucrânia começam hoje, em Belarus, a maior troca de prisioneiros da guerra",
+   "texto": "Cada lado deve libertar 1.702 pessoas em dois dias, 501 já nesta terça, segundo a TV russa RT. Os dois países também aceitaram tréguas no Natal, no Ano-Novo e no Natal ortodoxo, mas seguem distantes na questão dos territórios, segundo a Reuters.",
+   "fontes": [
+    {
+     "titulo": "Reuters/KELO: Ukraine, Russia to hold largest-ever prisoner swap over next two days",
+     "url": "https://kelo.com/2026/12/15/ukraine-russia-to-hold-largest-ever-prisoner-swap-over-next-two-days/"
+    },
+    {
+     "titulo": "Yahoo: Large Russia-Ukraine prisoner swap set for Tuesday and Wednesday",
+     "url": "https://ca.news.yahoo.com/large-russia-ukraine-prisoner-swap-082647036.html"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "Petróleo"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Navio de gás do Catar é atingido em Ormuz, o segundo em uma semana, mas o petróleo cai",
+   "texto": "O Al Kharsaah foi danificado na segunda por um objeto não identificado; a tripulação está bem. O Irã agora fala em oito petroleiros atingidos por minas, número que os EUA contestam. O Brent caiu para perto de US$ 84, porque o mercado aposta em sobra de petróleo em 2027.",
+   "fontes": [
+    {
+     "titulo": "Anadolu: Morning Briefing, Dec. 15, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+    },
+    {
+     "titulo": "Engine: Brent eases as 2027 surplus concerns outweigh tanker attacks",
+     "url": "https://www.engine.online/news/brent-eases-as-2027-surplus-concerns-outweigh-tanker-attacks-8594"
+    },
+    {
+     "titulo": "FinScans: Second Qatari LNG Tanker Attacked in a Week",
+     "url": "https://finscans.com/news/2026/12/15/second-qatari-lng-tanker-attacked-in-a-week-amid-rising"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Mundo",
+   "temas": [
+    "China",
+    "Desastres"
+   ],
+   "historia": "terremoto-gansu-2026",
+   "titulo": "Terremoto mata ao menos 62 pessoas no noroeste da China",
+   "texto": "O tremor atingiu o condado de Huining, em Gansu, na madrugada de segunda, com mais de 120 feridos e mais de 6.300 casas danificadas ou destruídas. A magnitude foi de 5,8 segundo a China e 5,4 segundo o serviço geológico dos EUA; o resgate ocorreu sob frio intenso.",
+   "fontes": [
+    {
+     "titulo": "BNO News: Death toll from earthquake in China rises to 62",
+     "url": "https://bnonews.com/index.php/2026/12/death-toll-from-earthquake-in-china-rises-to-62/"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Justiça"
+   ],
+   "historia": "comey-processos",
+   "titulo": "Juiz nomeado por Trump derruba a terceira tentativa de processar o ex-diretor do FBI James Comey",
+   "texto": "Trevor McFadden decidiu que o prazo para acusá-lo pelo suposto vazamento de 2016 venceu e que só um júri de acusação poderia tê-lo interrompido. O Departamento de Justiça disse que a decisão não tratou do mérito e indicou que vai seguir em frente; outro processo, sobre um post com conchas formando '86 47', continua aberto.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Judge dismisses DOJ's latest attempt to charge James Comey",
+     "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Câmbio",
+    "Bolsa",
+    "Inflação"
+   ],
+   "historia": "mercado-brasil-dezembro-2026",
+   "titulo": "Dólar vai a R$ 5,77, e Ibovespa cai ao menor nível desde janeiro",
+   "texto": "A bolsa perdeu 0,98% na segunda, para 163.550 pontos, com a queda da Vale e dos bancos e a preocupação com as contas públicas. No boletim Focus, a projeção de inflação para 2026 subiu para 5,20%, e a de crescimento em 2027 caiu pela nona semana seguida, para 0,70%.",
+   "fontes": [
+    {
+     "titulo": "O Repórter: Dólar fecha a R$ 5,7739, e Ibovespa cai 0,98%",
+     "url": "https://oreporter.com/economia/dolar-fecha-57739-ibovespa-cai-098-14-dezembro-2026"
+    },
+    {
+     "titulo": "Itabira Online: Ibovespa renova menor patamar desde janeiro",
+     "url": "https://itabiraonline.com.br/2026/12/14/dolar-sobe-e-fecha-a-r-577-ibovespa-cai-quase-1-e-renova-menor-patamar-desde-janeiro/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Economia",
+   "temas": [
+    "Mercado global",
+    "Tecnologia e IA"
+   ],
+   "historia": "mercados-ia-financiamento",
+   "titulo": "Bolsas de NY caem mais de 1% com dúvidas sobre IA, e consumo na China quase para",
+   "texto": "S&P 500 e Nasdaq perderam 1,2% na segunda; hoje os futuros subiam depois de um balanço da Oracle acima do esperado. Na China, as vendas do varejo cresceram só 0,5% em novembro e o investimento caiu 8,9% no ano. Os EUA divulgam hoje a inflação no atacado.",
+   "fontes": [
+    {
+     "titulo": "ABC/AP: World stocks drop after Wall Street ends lower",
+     "url": "https://abcnews.com/Business/wireStory/world-stocks-drop-after-wall-street-ends-lower-138931235"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Concorrência",
+    "Reino Unido"
+   ],
+   "historia": "whatsapp-ia-concorrencia",
+   "titulo": "Reino Unido obriga a Meta a deixar agentes de IA rivais funcionarem no WhatsApp",
+   "texto": "A autoridade de concorrência (CMA) impôs medidas provisórias que restauram as condições anteriores de acesso dos concorrentes, enquanto o agente da própria Meta, o Muse, tem posição de destaque no aplicativo.",
+   "fontes": [
+    {
+     "titulo": "Anadolu: Morning Briefing, Dec. 15, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Nações Unidas"
+   ],
+   "historia": "sucessao-secretario-geral-onu",
+   "titulo": "Guterres se despede da Assembleia Geral e diz sair 'com o coração pesado'",
+   "texto": "O secretário-geral afirmou ver 'conflitos se multiplicando' e 'impunidade reinando', e chamou a ONU de 'imperfeita, mas indispensável'. Os EUA disseram que é hora de 'virar a página'. Ele sai em 31 de dezembro sem sucessor definido; uma nova sondagem no Conselho de Segurança era prevista para amanhã (16).",
+   "fontes": [
+    {
+     "titulo": "The National: UN chief leaving with 'heavy heart' as 'impunity' reigns in the world",
+     "url": "https://www.thenationalnews.com/news/2026/12/14/un-chief-leaving-with-heavy-heart-as-impunity-reigns-in-the-world/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "ONU",
+   "temas": [
+    "Ucrânia",
+    "Direitos humanos",
+    "Conselho de Segurança"
+   ],
+   "historia": "ucrania-vitimas-civis",
+   "titulo": "ONU registra 2.087 civis mortos na Ucrânia em seis meses e alerta que a guerra se espalha",
+   "texto": "O número, de junho a novembro, vale para áreas sob controle de Kiev; com 12.390 feridos, o total de vítimas é 76% maior que no mesmo período de 2025. Na reunião de segunda do Conselho de Segurança, a ONU também citou efeitos da guerra fora das fronteiras ucranianas.",
+   "fontes": [
+    {
+     "titulo": "The National: Ukraine war is spreading as civilian casualties reach four-year high, UN warns",
+     "url": "https://www.thenationalnews.com/news/2026/12/14/ukraine-war-is-spreading-as-civilian-casualties-reach-four-year-high-un-warns/"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde",
+    "Medicamentos"
+   ],
+   "historia": "milvexian-avc",
+   "titulo": "Remédio experimental contra AVC falha no teste final",
+   "texto": "O milvexian, da Bristol Myers Squibb com a Johnson & Johnson, não reduziu o risco de um segundo AVC em um estudo de fase 3, embora não tenha aumentado sangramentos graves. A aposta era prevenir coágulos com menos sangramento; um estudo em pacientes com fibrilação atrial continua.",
+   "fontes": [
+    {
+     "titulo": "Quartz: Bristol Myers, J&J blood thinner milvexian fails stroke trial",
+     "url": "https://qz.com/bristol-myers-jj-milvexian-stroke-trial-fails-121426"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Prêmios",
+    "Brasil"
+   ],
+   "historia": "oscar-2027",
+   "titulo": "Oscar divulga hoje as pré-listas, e o Brasil torce por 'Feito Pipa'",
+   "texto": "O filme de Allan Deberton, com Lázaro Ramos, disputa uma das 15 vagas de melhor filme internacional entre 104 elegíveis e aparece na previsão da Variety. O horário não foi informado; em anos anteriores, a lista saiu por volta das 16h de Brasília (14h em Nova York). Os indicados saem em 21 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "O Tempo: Oscar 2027: que horas sai a pré-lista de filmes?",
+     "url": "https://www.otempo.com.br/entretenimento/2026/12/15/oscar-2027-que-horas-sai-a-pre-lista-dos-indicados"
+    },
+    {
+     "titulo": "Nacionale: When are the Oscar shortlists announced?",
+     "url": "https://www.nacionale.com/en/articles/when-are-oscar-shortlists-2027-announced-99th-oscars-categories-time"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol internacional",
+    "Premier League"
+   ],
+   "historia": "manchester-city-acusacoes",
+   "titulo": "Manchester City começa a recorrer da condenação por violar 114 regras financeiras",
+   "texto": "Em setembro, uma comissão concluiu que o clube inflou receitas e escondeu custos em mais de 900 milhões de libras entre 2009 e 2018; o City nega. A decisão é esperada para janeiro. Se perder, o clube pode receber de multa a expulsão da Premier League, e títulos do período podem ser retirados.",
+   "fontes": [
+    {
+     "titulo": "Euronews: Manchester City begin appeal against 114 Premier League charges",
+     "url": "https://www.euronews.com/2026/12/14/manchester-city-begin-appeal-against-114-premier-league-charges"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro"
+   ],
+   "historia": "mercado-da-bola-2027",
+   "titulo": "Mercado: Napoli desiste de André, do Corinthians, e Palmeiras prepara oferta por Danilo, do Botafogo",
+   "texto": "O clube italiano retirou a proposta de 15 milhões de euros pelo volante, segundo o Lance!, que também diz que a primeira oferta do Palmeiras por Danilo será de 15 milhões de euros. O Vasco avançou para comprar o lateral Cuiabano por 7 milhões de euros.",
+   "fontes": [
+    {
+     "titulo": "Lance!: Mercado da bola, as principais movimentações desta segunda (14/12)",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-14-12.html"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Aviação"
+   ],
+   "historia": "jfk-colisao-dezembro-2026",
+   "titulo": "Avião da El Al bate na cauda de um jato da Delta Connection em solo no JFK; três feridos leves",
+   "texto": "A batida foi na madrugada desta terça, quando um Boeing 787 rebocado atingiu um CRJ-900 que saía do portão rumo a Buffalo. Havia cerca de 310 pessoas nos dois voos; a Autoridade Portuária diz que o aeroporto opera normalmente.",
+   "fontes": [
+    {
+     "titulo": "Israel Hayom: El Al jet hits Delta Connection plane at JFK, three hurt",
+     "url": "https://www.israelhayom.com/2026/12/15/el-al-delta-planes-collide-jfk"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Por que uma 'declaração da presidência' vale menos que uma declaração do G20",
+  "texto": "O G20 não tem tratado, sede nem votação: funciona por consenso, e suas decisões são compromissos políticos, sem força de lei. Por isso o texto final importa tanto: é a prova de que economias que somam cerca de 85% do PIB mundial concordaram em algo. Quando um membro bloqueia o texto, o país anfitrião pode publicar uma 'declaração da presidência' (chair's statement), que fala só em nome próprio e não compromete os demais. Isso já aconteceu em reuniões de ministros, inclusive na de chanceleres em Atlanta, em outubro, mas nunca numa cúpula de líderes desde a primeira, em 2008. Se ocorrer hoje, não anula acordos bilaterais, mas mostra que o grupo não tem mais uma posição comum sobre as regras do comércio.",
+  "fontes": [
+   {
+    "titulo": "ProtoThema: G20 summit in Miami faces historic deadlock over trade",
+    "url": "https://en.protothema.gr/2026/12/14/g20-summit-in-miami-faces-historic-deadlock-over-trade-as-last-minute-talks-continue-on-joint-declaration/"
+   },
+   {
+    "titulo": "IBTimes/Yahoo: Trump's G20 Risks Ending Without A Joint Declaration For The First Time",
+    "url": "https://www.yahoo.com/news/politics/articles/trumps-g20-risks-ending-without-185525343.html"
+   },
+   {
+    "titulo": "The Irish Times/Reuters: Divisions over Ukraine exposed as G20 summit opens in Florida",
+    "url": "https://www.irishtimes.com/world/us/2026/12/14/divisions-over-ukraine-exposed-as-g20-summit-opens-in-florida/"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm nota ou destaque hoje. Sem atualizações em 'seguindo': não achei balanço do ebola mais novo que o já publicado em 12/12, e a eleição brasileira terminou em 25/10. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido, mas o tema voltou com fato novo no destaque sobre o projeto Banks-Kim. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, empresa que seria afetada por esse projeto. Pelas avaliações, os destaques ficaram com G20 e Brasil, IA e imigração. Avisos: o placar do STF e as negociações do G20 são do início da manhã e podem mudar ao longo do dia; as minas em Ormuz são alegação iraniana contestada pelos EUA; a tarifa de 17% para a Índia é proposta, não definitiva; o número de 501 prisioneiros vem da TV estatal russa; as negociações de jogadores são apuração do Lance! e não foram confirmadas pelos clubes. Gothamist, The Hill, CNBC e Japan Times não abriram, e nenhum deles é citado.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-15T12:02:04Z"
+}
