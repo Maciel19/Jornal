@@ -1,0 +1,512 @@
+{
+ "data": "2026-12-16",
+ "manchete": "Brasil é o único presente a não endossar a declaração do G20, e Trump e Xi jantam sem anunciar a renovação da trégua comercial; jornada de 42 horas começa hoje no Brasil",
+ "abertura": "A cúpula de Miami terminou com um texto que todos os outros participantes apoiaram e que o Brasil não reconhece como declaração do grupo. Nos EUA, um levantamento da AP reúne mais de 40 casos em que juízes apontaram informações falsas do ICE, e a OpenAI pede ao governo uma agência para fiscalizar a própria indústria.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Brasil e eleição",
+    "G20",
+    "China"
+   ],
+   "historia": "g20-miami-2026",
+   "titulo": "Brasil fica sozinho contra a declaração do G20; Trump e Xi jantam por duas horas e meia sem acordo anunciado",
+   "oque": "A Casa Branca publicou na terça (15) a 'Declaração de Doral', apoiada por todos os membros do G20 presentes, menos o Brasil. O Itamaraty disse que não reconhece o documento como declaração de líderes. À noite, Trump recebeu Xi Jinping; segundo o relato chinês, ele se disse disposto a exportar mais chips à China, o que a Casa Branca não havia confirmado até a última informação disponível.",
+   "contexto": "Na véspera, China, Rússia, Indonésia e União Africana também resistiam ao texto, mas acabaram aderindo. O G20 funciona por consenso, e é a primeira cúpula de líderes, desde 2008, a terminar sem o apoio de todos os presentes. Para o Brasil, o custo é aparecer isolado; o ganho é não dar aval a trechos que, na leitura do governo, legitimam tarifas unilaterais. O país já paga uma tarifa americana de 12,5%, aplicada com base na Seção 301, a lei que permite aos EUA punir práticas comerciais que considerem injustas.",
+   "lados": "O Brasil aponta três problemas: o texto ignora a mudança do clima, usa o combate ao trabalho forçado para justificar sanções comerciais e sai de uma cúpula que excluiu a África do Sul. Lula disse que 'apostar todas as fichas no petróleo não é remédio'. Os EUA defendem crescimento, desregulamentação e a liberdade de cada país escolher sua matriz de energia. O texto não cita diretamente a guerra na Ucrânia. Sobre o jantar, Pequim fala em 'consenso importante'; para Scott Kennedy, do centro de estudos CSIS, os encontros entre os dois são muitos, mas os acordos são 'historicamente modestos'.",
+   "proximo": "A trégua comercial entre EUA e China vence em 10 de janeiro. Trump disse na semana passada que ela será prorrogada, e o representante comercial americano, Jamieson Greer, espera renovações mais curtas. Observe o comunicado da Casa Branca sobre o jantar e se Washington reage à recusa brasileira. O Reino Unido assume o G20 em 2027.",
+   "fontes": [
+    {
+     "titulo": "Casa Branca: Doral Declaration",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+    },
+    {
+     "titulo": "NC News: Por que o Brasil se recusou a assinar a declaração final do G20",
+     "url": "https://ncnews.com.br/2026/12/16/g20-brasil-nao-assinou-declaracao-doral-entenda/"
+    },
+    {
+     "titulo": "O Repórter: Brasil não assina declaração do G20 após exclusão da pauta climática",
+     "url": "https://oreporter.com/mundo/brasil-nao-assina-declaracao-g20-pauta-climatica"
+    },
+    {
+     "titulo": "GSM Global: Brazil Refuses to Sign G20 Doral Declaration",
+     "url": "https://gsmglobalnews.com/article/d20261215-g20brazilnonsign1.html"
+    },
+    {
+     "titulo": "ABC (Austrália): Trump reportedly says US willing to export more chips to China",
+     "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+    },
+    {
+     "titulo": "CBNC: Trump-Xi Doral Dinner Ends With No Truce in Writing",
+     "url": "https://cbnc.com/trump-xi-doral-dinner-truce-rare-earths-xinhua-readout/"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Justiça",
+    "Dados"
+   ],
+   "historia": "ice-declaracoes-falsas",
+   "titulo": "Juízes apontaram informações falsas do ICE em mais de 40 casos desde 2025, mostra levantamento da AP",
+   "oque": "A Associated Press analisou centenas de decisões e achou mais de 40 casos em que juízes federais concluíram que agentes do ICE deram informações falsas em depoimentos ou documentos. Entre os citados há novatos, veteranos e ao menos quatro diretores de escritórios regionais. O número só conta casos com conclusão de um juiz, então o total real pode ser maior.",
+   "contexto": "No ano passado, o governo passou a negar fiança à maioria dos imigrantes detidos. Com isso, milhares recorreram à Justiça federal com pedidos de habeas corpus, que obrigam o governo a justificar cada prisão. Os juízes costumam presumir que o governo fala a verdade; quando essa confiança cai, passam a exigir provas até de alegações rotineiras, como o risco de fuga. A agência também cresceu depressa: recebeu US$ 75 bilhões do Congresso e contratou milhares de agentes.",
+   "lados": "O juiz Brian Murphy, de Massachusetts, falou em aparente 'cultura de mentira descarada'. Em Nova York, um documento do ICE dizia haver 8 pessoas em celas provisórias, mas e-mails mostravam ao menos 48, quando o limite judicial era de 22; a agência alegou erro não intencional, e o juiz Lewis Kaplan rejeitou a explicação. O Departamento de Segurança Interna (DHS) não comentou casos individuais, disse discordar de muitas das conclusões, recorrer quando cabe e tratar desvios 'com a máxima seriedade'.",
+   "proximo": "Observe se juízes passam a pedir mais provas ou a punir agentes, e se a nova Câmara, de maioria democrata a partir de 3 de janeiro, abre investigações. Para quem tem um caso em andamento, a AP mostra que registros do ICE podem ser contestados na Justiça; a orientação deve vir de um advogado de imigração.",
+   "fontes": [
+    {
+     "titulo": "AP/Yahoo: False testimony, fabricated records: US judges call out ICE for pattern of deception",
+     "url": "https://ca.news.yahoo.com/false-testimony-fabricated-records-us-050332897.html"
+    },
+    {
+     "titulo": "AP/U.S. News: Takeaways from AP analysis",
+     "url": "https://www.usnews.com/news/us/articles/2026-12-16/takeaways-from-ap-analysis-that-found-us-judges-have-repeatedly-chastised-ice-for-false-claims"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "Política e história dos EUA"
+   ],
+   "historia": "ia-regulacao-eua",
+   "titulo": "OpenAI propõe uma agência federal que poderia barrar o avanço de sistemas de IA considerados inseguros",
+   "oque": "Sam Altman e Greg Brockman, da OpenAI, foram a Washington na terça (15) defender a criação de uma agência só para IA, com um órgão internacional parceiro. Ela fixaria limites para os sistemas mais poderosos, faria inspeções e obrigaria empresas reprovadas a corrigir os riscos antes de seguir adiante. Altman já tinha levado a ideia aos líderes do G20 na véspera.",
+   "contexto": "É a segunda proposta em dois dias. O projeto dos senadores Banks e Kim, de segunda-feira, daria ao Departamento de Comércio o poder de pausar modelos por até 30 dias; a OpenAI quer um órgão novo e especializado. O debate também é internacional: a Declaração de Doral defende que cada país regule a IA com soberania, o que esfria a ideia de um órgão global. E os estados avançam: um projeto na Califórnia, o SB 27, limitaria a fatia de poder computacional que as maiores empresas usam em pesquisa e desenvolvimento.",
+   "lados": "A OpenAI diz querer que as pessoas se beneficiem da IA 'sem perder o controle sobre ela'. O site TechTimes observa que a proposta não diz a partir de que capacidade um modelo seria fiscalizado. Dario Amodei, da Anthropic, pediu um 'disjuntor' e um 'limite de velocidade' para a IA que ajuda a criar IA melhor; disse gostar da ideia por trás dos projetos da Califórnia, sem definir quais pontos apoia. Demis Hassabis, do Google DeepMind, prefere um órgão público-privado, pago em boa parte pelo setor.",
+   "proximo": "Criar uma agência exige lei, e não há projeto apresentado com essa proposta. A disputa deve ficar para o Congresso que toma posse em 3 de janeiro; a Microsoft pediu uma lei de segurança de IA ainda no primeiro semestre de 2027. A OpenAI diz que, enquanto isso, vai trabalhar com a Califórnia e outros estados.",
+   "fontes": [
+    {
+     "titulo": "Axios: OpenAI pitches new federal, global AI agencies",
+     "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    },
+    {
+     "titulo": "AP/ClickOrlando: OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+     "url": "https://www.clickorlando.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+    },
+    {
+     "titulo": "TechTimes: OpenAI Pitches Federal AI Agency With No Stated Capability Threshold",
+     "url": "https://www.techtimes.com/articles/332645/20261216/openai-pitches-federal-ai-agency-inspect-frontier-labs-no-stated-capability-threshold.htm"
+    },
+    {
+     "titulo": "Casa Branca: Doral Declaration",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "EUA"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Irã diz que autorizou ataques a navios dos EUA para romper o bloqueio naval",
+   "texto": "Mohsen Rezaei, chefe do conselho de segurança iraniano, anunciou na segunda a ordem contra navios americanos que cheguem perto demais dos iranianos, sem dizer a que distância. Um general falou em ataques preventivos 'no futuro próximo'. A existência da ordem não foi verificada de forma independente; o bloqueio levou as exportações visíveis de petróleo do Irã a quase zero.",
+   "fontes": [
+    {
+     "titulo": "Al Arabiya: Iranian general warns of possible preemptive strikes on US vessels",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade"
+    },
+    {
+     "titulo": "The New Arab: Iran issues orders aimed at breaking the US naval blockade",
+     "url": "https://www.newarab.com/news/iran-issues-orders-aimed-breaking-us-naval-blockade"
+    },
+    {
+     "titulo": "The Boston Report: Morning Briefing, Dec. 16",
+     "url": "https://thebostonreport.com/2026/12/16/morning-briefing-december-16-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Ucrânia",
+    "Rússia"
+   ],
+   "historia": "guerra-ucrania-tregua-fim-de-ano",
+   "titulo": "Rússia ataca cidades ucranianas e mata ao menos 11 no meio da maior troca de prisioneiros da guerra",
+   "texto": "Sete das mortes foram em Kiev, atingida por mísseis na madrugada desta quarta; Moscou diz que mirou uma subestação e uma refinaria. Na terça, cada lado libertou 500 presos em Belarus, e a segunda etapa é hoje. Zelensky diz que haverá outras nos próximos dias.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+     "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+     "titulo": "Tribune Online/Al Jazeera: Russia kills seven in Kyiv attack",
+     "url": "https://tribuneonlineng.com/russia-attacks-ukraine-major-prisoner-swap-3404/"
+    },
+    {
+     "titulo": "Kyiv Independent: 500 Ukrainian POWs returned",
+     "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Brasil",
+   "temas": [
+    "Trabalho",
+    "STF"
+   ],
+   "historia": "escala-5x2-stf",
+   "titulo": "Jornada de 42 horas começa hoje: STF rejeita o adiamento por 7 a 3",
+   "texto": "Fachin, Fux e Mendonça ficaram vencidos no julgamento, encerrado na noite de terça. Pelo voto do relator, Flávio Dino, as 42 horas se dividem em cinco dias, com dois de folga, e a jornada cai para 40 horas em dezembro de 2027. Categorias com regime próprio podem ter regras diferentes; os detalhes dependem da publicação do acórdão.",
+   "fontes": [
+    {
+     "titulo": "Terra: Por 7 a 3, STF decide que escala 5x2 começa nesta quarta",
+     "url": "https://www.terra.com.br/economia/termina-julgamento-por-7-a-3-stf-decide-que-escala-5x2-comeca-nesta-quarta,3e361d1c106f9b4404eaf049af01ae21d63o7tci.html"
+    },
+    {
+     "titulo": "TVT News: STF rejeita adiamento da 5x2 por 7 a 3",
+     "url": "https://tvtnews.com.br/stf-plenario-maioria-manter-transicao-escala-5x2/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Brasil",
+   "temas": [
+    "STF"
+   ],
+   "historia": "fachin-saude",
+   "titulo": "Presidente do STF, Edson Fachin, é internado com dor abdominal",
+   "texto": "Ele passou mal depois de uma sessão do CNJ na terça e dormiu no hospital, em Brasília. Está estável e em exames; até o início da manhã não havia diagnóstico nem previsão de alta. O recesso do Judiciário começa no dia 20.",
+   "fontes": [
+    {
+     "titulo": "Folha de Curitiba: Fachin passa a noite internado no DF Star, estável",
+     "url": "https://folhadecuritiba.com.br/fachin-hospital-brasilia-df-star-estavel"
+    },
+    {
+     "titulo": "ND Mais: Fachin passa mal, o que se sabe",
+     "url": "https://ndmais.com.br/politica/fachin-passa-mal-recesso-natal-exames-hospital/"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Congresso",
+    "Dívidas"
+   ],
+   "historia": "desenrola-3",
+   "titulo": "Câmara aprova o Desenrola 3, programa de renegociação de dívidas, por 365 a 105",
+   "texto": "A medida provisória passou na terça, no mesmo dia em que saiu da comissão mista, e agora vai ao Senado, na última semana de trabalhos do Congresso. A LDO e o Orçamento de 2027 estão previstos para amanhã (17).",
+   "fontes": [
+    {
+     "titulo": "Diário do Grande ABC: Câmara aprova MP do Desenrola 3; texto vai ao Senado",
+     "url": "https://www.dgabc.com.br/Noticia/4374598/por-365-a-105-camara-aprova-mp-do-desenrola-3-texto-vai-ao-senado"
+    },
+    {
+     "titulo": "O Tempo: Comissão aprova MP que cria o Desenrola 3.0",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/15/comissao-do-congresso-aprova-mp-que-cria-o-desenrola-brasil-3-0"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso",
+    "Defesa"
+   ],
+   "historia": "ndaa-2027",
+   "titulo": "Câmara dos EUA trava pela segunda semana a lei de Defesa, que é aprovada todo ano há 65 anos",
+   "texto": "A regra que permitiria votar o texto, de cerca de US$ 1,15 trilhão, caiu por 212 a 216, com votos contrários de republicanos. A versão levada ao plenário não trazia limites à guerra com o Irã. A liderança deve tentar um rito rápido, que dispensa a regra.",
+   "fontes": [
+    {
+     "titulo": "Roll Call: NDAA stumbles again in House, jeopardizing 65-year streak",
+     "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+    },
+    {
+     "titulo": "The Hill: House to bring NDAA, FISA for fast-track votes",
+     "url": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills"
+    },
+    {
+     "titulo": "The Intelligent: House rejects defense authorization rule",
+     "url": "https://theintelligent.us/politics/2026/house-rejects-defense-authorization-rule-after-rules-panel-clears-measure-without"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Irã",
+    "Deportações"
+   ],
+   "historia": "deportacoes-ira",
+   "titulo": "EUA deportam iranianos em plena guerra; dois deles tinham ordem judicial para serem soltos",
+   "texto": "O voo saiu da Louisiana na terça rumo a Omã, de onde os passageiros seguiriam para o Irã, segundo a AP. É a primeira remoção conhecida de iranianos desde o início da guerra, em fevereiro. Os dois homens foram embarcados antes do prazo dado pelo juiz para a soltura; o ICE não comentou detalhes do voo.",
+   "fontes": [
+    {
+     "titulo": "AP/Watertown Daily Times: US presses forward with deportations to Iran amid war",
+     "url": "http://www.wdtimes.com/news/national/us-government-presses-forward-with-deportations-to-iran-amid-ongoing-war/article_3f06ad0c-1f59-53c0-aaef-4e24b18bca54.html"
+    },
+    {
+     "titulo": "Immigration Analytics: Iran Deportation Flight Departs Before Court-Ordered Releases",
+     "url": "https://immigration-analytics.com/2026/12/15/iran-deportation-flight-louisiana/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "China",
+    "Chips"
+   ],
+   "historia": "nvidia-china-chips",
+   "titulo": "Nvidia suspende a venda à China de chips de IA que os EUA permitem exportar",
+   "texto": "A Reuters, com base em duas fontes, diz que a pausa atinge quatro produtos, entre eles o L20; o motivo e a duração não foram informados. China e Hong Kong renderam US$ 11 bilhões à empresa no último trimestre. O secretário de Comércio, Howard Lutnick, depõe amanhã no Senado sobre o tema.",
+   "fontes": [
+    {
+     "titulo": "Reuters/Yahoo: Nvidia halts China shipments of AI chips that comply with US export rules",
+     "url": "https://ca.finance.yahoo.com/news/exclusive-nvidia-halts-china-shipments-050918231.html"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Economia",
+   "temas": [
+    "EUA",
+    "Inflação",
+    "Bolsa"
+   ],
+   "historia": "mercados-inflacao-eua",
+   "titulo": "Inflação teimosa no atacado derruba Wall Street, e o Dow zera o ganho de 2026",
+   "texto": "Os preços ao produtor caíram 0,1% em novembro, mas o núcleo, que exclui os itens mais voláteis, subiu 0,4%, o dobro do esperado. Isso reforçou o temor de novas altas de juros: o Dow perdeu 1,6%, e o S&P 500, 1,3%, no menor fechamento desde abril.",
+   "fontes": [
+    {
+     "titulo": "Orient Ink: Hot core PPI sinks Wall Street as Dow erases 2026 gains",
+     "url": "https://orientink.substack.com/p/hot-core-ppi-sinks-wall-street-as"
+    },
+    {
+     "titulo": "Motley Fool: Stocks Slide as Inflation Remains Sticky",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Economia",
+   "temas": [
+    "Juros",
+    "Câmbio",
+    "Bolsa"
+   ],
+   "historia": "mercado-brasil-dezembro-2026",
+   "titulo": "Copom não dá data para cortar a Selic de 13,75%, e a bolsa cai pelo quarto dia",
+   "texto": "A ata divulgada na terça reconhece que a economia esfriou mais que o previsto, mas diz que as expectativas de inflação acima da meta pedem juros altos por mais tempo. O Ibovespa caiu 0,66%, para 162.465 pontos, e o dólar fechou estável, a R$ 5,77.",
+   "fontes": [
+    {
+     "titulo": "O Repórter: Dólar fecha a R$ 5,771, e Ibovespa cai 0,66%",
+     "url": "https://oreporter.com/economia/dolar-fecha-r-5771-ibovespa-cai-066-15-dezembro-2026"
+    },
+    {
+     "titulo": "InfoMoney: Ibovespa cai pela quarta vez seguida, com ata do Copom",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "ONU",
+   "temas": [
+    "Nações Unidas",
+    "Haiti",
+    "Direitos humanos"
+   ],
+   "historia": "haiti-carrefour",
+   "titulo": "ONU critica operação contra gangues que deixou ao menos 297 mortos no Haiti",
+   "texto": "As mortes ocorreram em Carrefour, perto da capital, de 2 a 10 de dezembro. O alto comissário Volker Türk também condenou os abusos das gangues e cobrou respeito ao direito internacional. Três soldados de El Salvador, que enviou 2.500 militares ao país, morreram na ofensiva.",
+   "fontes": [
+    {
+     "titulo": "ACNUDH: Türk decries high death toll in operation against gangs",
+     "url": "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs"
+    },
+    {
+     "titulo": "Al Jazeera: Three Salvadoran soldiers killed in Haiti",
+     "url": "https://aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
+    },
+    {
+     "titulo": "The Boston Report: Morning Briefing, Dec. 16",
+     "url": "https://thebostonreport.com/2026/12/16/morning-briefing-december-16-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "ONU",
+   "temas": [
+    "Nações Unidas",
+    "Política internacional e geopolítica"
+   ],
+   "historia": "sucessao-secretario-geral-onu",
+   "titulo": "Conselho de Segurança faz hoje a 11ª sondagem para escolher o sucessor de Guterres",
+   "texto": "A votação secreta é às 13h30 de Nova York, com sete candidatos. A costa-riquenha Rebeca Grynspan liderou a última, com 11 apoios e 4 rejeições, mas ninguém reuniu até agora nove votos sem veto das cinco potências. O mandato de Guterres acaba em 15 dias.",
+   "fontes": [
+    {
+     "titulo": "Security Council Report: Eleventh Straw Poll on UN Secretary-General Candidates",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "Saúde pública",
+    "América Latina"
+   ],
+   "historia": "el-nino-2026",
+   "titulo": "El Niño leva Peru e Equador a decretar 90 dias de emergência; dengue já matou 252 peruanos no ano",
+   "texto": "No Peru, as temperaturas estão de 5 a 6 graus acima da média, o que acelera a reprodução do mosquito; são quase 160 mil casos confirmados e suspeitos. Novas doses de vacina só chegam a partir de março. No Equador, a medida pode liberar até US$ 980 milhões em crédito.",
+   "fontes": [
+    {
+     "titulo": "Reuters/KFGO: Ecuador, Peru declare 90-day emergencies over El Niño",
+     "url": "https://kfgo.com/2026/12/14/ecuador-peru-declare-90-day-emergencies-over-el-nino/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Prêmios",
+    "Brasil"
+   ],
+   "historia": "oscar-2027",
+   "titulo": "'Feito Pipa' fica fora do Oscar, e nenhum filme sul-americano avança em melhor filme internacional",
+   "texto": "'A Odisseia', de Christopher Nolan, lidera as pré-listas com sete menções. O Brasil segue representado por Adolpho Veloso, diretor de fotografia de 'Queen at Sea', e pelo curta de animação '18 Months', de Paulo Garcia e Natália Gouvêa, inscrito como produção americana. Os indicados saem em 21 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "O Liberal: 'Feito Pipa' fica de fora da disputa ao Oscar",
+     "url": "https://www.oliberal.com/cultura/feito-pipa-fica-de-fora-da-disputa-ao-oscar-de-filme-internacional-veja-selecionados-1.1204788"
+    },
+    {
+     "titulo": "Infopebas: talentos do Brasil seguem na disputa do Oscar 2027",
+     "url": "https://www.infopebas.com/cultura/oscar-2027-feito-pipa-fora-pre-lista-brasil-representantes/"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol internacional"
+   ],
+   "historia": "intercontinental-2026",
+   "titulo": "PSG e Mamelodi Sundowns decidem hoje o Intercontinental",
+   "texto": "A final é às 13h de Brasília (11h em Nova York). O time sul-africano chegou lá ao eliminar o Palmeiras nos pênaltis e tenta impedir o título do clube francês.",
+   "fontes": [
+    {
+     "titulo": "CNN Brasil: PSG x Mamelodi Sundowns, horário e onde assistir",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/psg-x-mamelodi-sundowns-horario-e-onde-assistir-final-do-intercontinental/"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro"
+   ],
+   "historia": "mercado-da-bola-2027",
+   "titulo": "Internacional contrata Jair Ventura para a Série B; Renato fica perto de renovar com o Grêmio",
+   "texto": "Ventura, campeão da Copa do Nordeste de 2026 pelo Vitória, assinou até o fim da próxima temporada. No rival, o salário de Renato está acertado e faltam ajustes sobre o elenco, segundo o Lance!. A janela brasileira abre em 4 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "ClicRDC: Café com notícias, 16 de dezembro",
+     "url": "https://clicrdc.com.br/fique-bem-informado/cafe-com-noticias-de-quarta-feira-16-de-dezembro-de-2026/"
+    },
+    {
+     "titulo": "Lance!: Mercado da bola, terça (15/12)",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-terca-15-12.html"
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Justiça"
+   ],
+   "historia": "eric-ulrich-suborno",
+   "titulo": "Ex-chefe do Departamento de Edificações de Nova York é condenado por suborno",
+   "texto": "Um juiz considerou Eric Ulrich culpado de parte das acusações de corrupção e o absolveu de outras. Ele comandou o órgão, que fiscaliza obras e licenças, na gestão do ex-prefeito Eric Adams.",
+   "fontes": [
+    {
+     "titulo": "Queens Daily Eagle: Eric Ulrich found guilty of bribery",
+     "url": "https://queenseagle.com/all/2026/12/15/eric-ulrich-found-guilty-of-bribery"
+    },
+    {
+     "titulo": "City & State: Eric Ulrich convicted in bribery case",
+     "url": "https://www.cityandstateny.com/politics/2026/12/eric-ulrich-convicted-bribery-case/417799/?oref=csny-homepage-river"
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Transporte"
+   ],
+   "historia": "metro-ny-seguranca",
+   "titulo": "Hochul promete catracas modernas em mais 50 estações do metrô até 2029",
+   "texto": "O anúncio vem em meio à pressão por segurança depois da morte do chef Jacky Liang, espancado numa estação do Brooklyn. Na véspera, conselheiros da MTA tinham cobrado a polícia sobre a distribuição de agentes no metrô.",
+   "fontes": [
+    {
+     "titulo": "amNY: manchetes de 14 e 15 de dezembro",
+     "url": "https://www.amny.com/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Bloqueio naval: por que é tratado como ato de guerra",
+  "texto": "Bloquear os portos de um país é impedir, pela força, que navios entrem ou saiam. No direito internacional, isso é tradicionalmente um ato de guerra: a definição de agressão aprovada pela Assembleia Geral da ONU em 1974 inclui o bloqueio de portos e costas. Há duas exceções principais: a autorização do Conselho de Segurança e a legítima defesa. Mesmo numa guerra, as regras aceitas pedem que o bloqueio seja anunciado, aplicado de fato e igual para navios de todos os países, sem matar civis de fome. Em 1962, John Kennedy chamou de 'quarentena' o cerco naval a Cuba justamente para evitar a palavra. O bloqueio americano ao Irã começou em 13 de abril, foi suspenso em junho com um acordo provisório e voltou em julho, quando a negociação travou. É por isso que Teerã apresenta suas ameaças como resposta, enquanto os EUA tratam o cerco como parte de uma guerra em curso.",
+  "fontes": [
+   {
+    "titulo": "Wikipedia: 2026 United States naval blockade of Iran",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_naval_blockade_of_Iran"
+   },
+   {
+    "titulo": "The New Arab: Iran issues orders aimed at breaking the US naval blockade",
+    "url": "https://www.newarab.com/news/iran-issues-orders-aimed-breaking-us-naval-blockade"
+   },
+   {
+    "titulo": "Al Arabiya: Iranian general warns of possible preemptive strikes on US vessels",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm nota ou destaque hoje. Sem atualizações em 'seguindo': não achei balanço do ebola claramente mais novo que o publicado em 12/12, e a eleição brasileira terminou em 25/10. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido, mas o tema voltou com fato novo. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, concorrente da OpenAI e parte interessada nessa regulação. Pelas avaliações, os destaques ficaram com G20 e Brasil, dados sobre o ICE e IA. Avisos: o relato do jantar Trump-Xi é da China; a ordem de ataque do Irã é declaração iraniana não verificada; a pausa da Nvidia vem de fontes anônimas. As notas sobre a lei de Defesa, o Desenrola, Eric Ulrich e o metrô se baseiam em títulos e resumos de busca, porque não li as matérias completas. A parte jurídica do Vale saber é conhecimento geral, sem consulta a fonte hoje. O resultado da sondagem na ONU, da final do Intercontinental e da segunda etapa da troca de prisioneiros sai ao longo do dia. NPR, The Hill, Washington Times, U.S. News e Gothamist não abriram; The Hill e U.S. News aparecem só como link de apoio.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-16T12:01:33Z"
+}
