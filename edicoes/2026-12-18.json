@@ -1,0 +1,520 @@
+{
+ "data": "2026-12-18",
+ "manchete": "Congresso dos EUA derruba um veto de Trump pela primeira vez neste mandato e transforma em lei a abertura dos arquivos Epstein; juiz suspende o prazo de 10 dias para recursos de imigração",
+ "abertura": "Foi um dia de freios ao Executivo em Washington: o Congresso derrubou um veto, um juiz barrou o centro da reforma dos recursos de imigração e senadores dos dois partidos cobraram o secretário de Comércio pelos chips que chegaram à China. Correção importante: a edição de ontem disse que o prazo de 10 dias entrava em vigor, mas ele havia sido suspenso na noite de quarta, e seguem valendo 30 dias.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "País chega a 13.392 casos confirmados e 6.710 mortes",
+   "texto": "O balanço do CDC vai até 15 de dezembro. São 114 casos e 75 mortes a mais que no balanço do dia anterior, embora parte disso possa ser registro atrasado. Somando os outros países, são 13.423 casos e 6.714 mortes; casos suspeitos e prováveis no Congo ficam fora da conta.",
+   "fontes": [
+    {
+     "titulo": "CDC: Ebola Outbreak, Current Situation",
+     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso",
+    "Justiça"
+   ],
+   "historia": "epstein-veto",
+   "titulo": "Congresso derruba o veto de Trump, e a segunda lei dos arquivos Epstein entra em vigor",
+   "oque": "Na quinta (17), a Câmara votou por 415 a 5 e o Senado por 98 a 1 para derrubar o veto, menos de um dia depois de Trump assiná-lo. A lei permite que vítimas, procuradores estaduais e parlamentares processem o Departamento de Justiça por documentos retidos ou censurados. Ela também limita os motivos para manter papéis em sigilo.",
+   "contexto": "É a primeira derrubada de um veto presidencial desde janeiro de 2021, também contra Trump. Uma primeira lei, de novembro de 2025, já mandava abrir os arquivos, mas o governo disse que liberaria cerca de 3 milhões de 6 milhões de páginas, e os dois partidos criticaram as tarjas. O placar mostra republicanos se afastando do presidente neste tema, a semanas de os democratas assumirem o controle do Congresso.",
+   "lados": "Trump diz que tudo o que podia ser divulgado já foi, que a lei ameaça a privacidade das vítimas e que o assunto é 'notícia velha'. O procurador-geral, Todd Blanche, afirma que partes do texto violam a separação de Poderes. O republicano Thomas Massie, autor do projeto, acusa o governo de reter documentos. O nome de Trump aparece nos papéis já divulgados, mas ele não é acusado de crime no caso.",
+   "proximo": "Blanche promete contestar trechos na Justiça e cumprir os que considerar constitucionais. Uma sobrevivente processou o governo horas depois da votação. O democrata Robert Garcia pediu todos os documentos que citam Trump até 24 de dezembro, mas não está claro se o prazo é obrigatório: a lei não fixa data para novas divulgações. Observe se um juiz suspende trechos antes disso.",
+   "fontes": [
+    {
+     "titulo": "ABC News: Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    },
+    {
+     "titulo": "PBS: House votes overwhelmingly to override Trump's veto",
+     "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+    },
+    {
+     "titulo": "Axios: Congress overrides Trump's Epstein veto",
+     "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+    },
+    {
+     "titulo": "Benzinga: What happens next after the override",
+     "url": "https://www.benzinga.com/news/politics/26/12/64282713/what-happens-next-after-congress-overrides-trumps-epstein-files-veto-doj-court-challenge-survivor-lawsuits-and-more-disclosures"
+    },
+    {
+     "titulo": "Unbiased Headlines: Survivor sues DOJ, Garcia demands records",
+     "url": "https://unbiasedheadlines.com/article/epstein-files-law-draws-first-challenges-survivor-sues-doj-garcia-demands-trump"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Justiça"
+   ],
+   "historia": "bia-recursos-10-dias",
+   "titulo": "Juiz suspende o corte de prazo, e recursos de imigração continuam com 30 dias",
+   "oque": "Na noite de quarta (16), horas antes de a regra valer, o juiz federal Randolph Moss, de Washington, suspendeu as partes centrais dela. Ficam barrados o prazo de 10 dias para recorrer ao BIA, a segunda instância da imigração, e a rejeição sumária da maioria dos recursos. Também cai a regra que descartava argumentos não apresentados logo no início.",
+   "contexto": "O governo já tinha tentado a mudança em fevereiro, e o mesmo juiz a derrubou em março por falta de consulta pública. Em novembro, o Departamento de Justiça refez o processo e publicou quase o mesmo conteúdo. Desta vez, o problema é de fundo: para o juiz, a regra 'está em guerra consigo mesma', porque não explica se analisar recursos é dever ou escolha. Nos EUA, os juízes de imigração pertencem ao Executivo, e não ao Judiciário, o que torna esse recurso interno uma etapa decisiva antes dos tribunais federais.",
+   "lados": "O governo diz que precisa agilizar a fila, que passou de 35.837 recursos em 2017 para 325.774 em 2026, e que os danos apontados são especulativos. As entidades autoras dizem que um erro pode custar a deportação e que 10 dias não bastam, sobretudo para quem está detido e sem advogado.",
+   "proximo": "A suspensão é provisória. O governo pode recorrer à corte de apelação de Washington, e o juiz se disse disposto a julgar o mérito rapidamente. Outras partes da regra já valem, como o prazo de 20 dias, igual para os dois lados, para entregar argumentos por escrito. Quem tem caso aberto deve confirmar as datas com um advogado.",
+   "fontes": [
+    {
+     "titulo": "Bloomberg Law: Overhaul of Immigration Appeals Blocked by Judge",
+     "url": "https://news.bloomberglaw.com/daily-labor-report/trump-dojs-overhaul-of-immigration-appeals-blocked-by-judge"
+    },
+    {
+     "titulo": "Immigration Analytics: BIA Appeal Deadline Stays at 30 Days",
+     "url": "https://immigration-analytics.com/2026/12/16/bia-appeal-deadline-rule-postponed/"
+    },
+    {
+     "titulo": "Law & Crime: rule 'at war with itself'",
+     "url": "https://lawandcrime.com/high-profile/at-war-with-itself-trump-admin-cannot-enact-rules-making-it-harder-for-people-to-appeal-immigration-orders-judge-says/"
+    },
+    {
+     "titulo": "American Immigration Council: Federal Court Blocks Trump Rule",
+     "url": "https://www.americanimmigrationcouncil.org/press-release/federal-court-blocks-trump-rule-that-would-fast-track-deportations/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Política internacional e geopolítica",
+    "China"
+   ],
+   "historia": "nvidia-china-chips",
+   "titulo": "Senadores dos dois partidos cobram Lutnick pelos chips da Nvidia na China, e ele culpa colegas de governo",
+   "oque": "O secretário de Comércio, Howard Lutnick, depôs por mais de três horas na Comissão Bancária do Senado na quinta. Ele disse que a equipe comercial, de Scott Bessent (Tesouro) e Jamieson Greer, recusou pôr várias empresas chinesas na lista de restrições. Também disse esperar que Alice Huang, ex-executiva da Megaspeed, e o marido sejam denunciados 'muito, muito em breve'.",
+   "contexto": "Os chips avançados são a principal alavanca dos EUA na disputa de IA com a China, e a lista de restrições é a ferramenta para controlá-los. A Megaspeed, de Singapura, é investigada por desviar chips para o mercado chinês. A Nvidia cortou as vendas a ela em 2025, mas o governo só a puniu em novembro deste ano, depois de vir a público o caso do CEO da Nvidia, Jensen Huang, com Alice Huang. Um telegrama do Departamento de Estado citaria ao menos US$ 1,2 bilhão em equipamentos contrabandeados via Taiwan em 18 meses.",
+   "lados": "Lutnick nega ter sido brando e culpa também o governo Biden. Bessent afirma que a decisão é do Comércio, o que Lutnick chamou de 'completamente errado'. O democrata Andy Kim pediu a renúncia dele; Trump disse que ele 'se defendeu muito bem'. Jensen Huang já negou, sob juramento, ter passado informações e disse não crer que Alice Huang seja agente chinesa. As suspeitas contra ela não foram provadas.",
+   "proximo": "O presidente da comissão, o republicano Tim Scott, pediu os documentos e mensagens de Lutnick sobre a Nvidia e vai chamar Bessent e Greer. Blanche disse que não autorizou secretários a falar de casos criminais, então a denúncia anunciada ainda precisa se confirmar. Observe também a trégua comercial com a China, que vence em 10 de janeiro e que Trump espera prorrogar.",
+   "fontes": [
+    {
+     "titulo": "PBS: 4 key takeaways from Howard Lutnick's testimony",
+     "url": "https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china"
+    },
+    {
+     "titulo": "CBS News: Lutnick deflects blame at Senate hearing",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    },
+    {
+     "titulo": "Newsquawk: European Opening News, 18/12",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Cuba",
+    "EUA"
+   ],
+   "historia": "cuba-operacao-militar",
+   "titulo": "Pentágono planeja possível operação em Cuba, segundo a CNN",
+   "texto": "A emissora cita fontes anônimas e diz que o plano se apoia em forças especiais, sem objetivo ou data definidos. O Pentágono não comentou 'situações hipotéticas'. O Parlamento cubano prometeu responder 'com todas as forças'; dias antes, Havana havia anunciado o indulto de 709 presos.",
+   "fontes": [
+    {
+     "titulo": "Fox News/Yahoo: Washington ramps up high-level planning",
+     "url": "https://www.yahoo.com/news/politics/articles/washington-ramps-high-level-planning-023454926.html"
+    },
+    {
+     "titulo": "VOZ: Pentagon holding high-level meetings",
+     "url": "https://voz.us/en/politics/261218/1001445/the-pentagon-is-holding-high-level-meetings-to-plan-a-potential-special-operations-mission.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Irã",
+    "Petróleo",
+    "Comércio marítimo"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Ao menos oito petroleiros são atingidos em 24 horas no Golfo, recorde desde o início da guerra",
+   "texto": "Fontes de segurança marítima atribuem os ataques ao Irã, mas o Iraque chamou de 'não identificados' os drones vistos perto de Basra. Três marinheiros estão desaparecidos. O petróleo Brent subiu 4%, para US$ 89,66.",
+   "fontes": [
+    {
+     "titulo": "The Thursday Times: Iran hit record eight tankers in a day",
+     "url": "https://thursdaytimes.com/2026/12/18/news/international/iran-record-eight-oil-tankers-hit-one-day/"
+    },
+    {
+     "titulo": "10 Things Global News, 18/12",
+     "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "União Europeia",
+    "Ucrânia",
+    "Sanções"
+   ],
+   "historia": "orcamento-ue-ucrania",
+   "titulo": "União Europeia estende as sanções à Rússia até 2029 e destrava a negociação com a Ucrânia",
+   "texto": "O 22º pacote troca a renovação anual por três anos e eleva a 735 os navios da 'frota fantasma' na lista proibida. Os líderes apoiaram abrir até o fim do ano os dois blocos de negociação que faltam para Ucrânia e Moldávia, antes travados por Hungria e Eslováquia.",
+   "fontes": [
+    {
+     "titulo": "10 Things Global News, 18/12",
+     "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2"
+    },
+    {
+     "titulo": "Kyiv Independent: Leaders agree to open final accession clusters",
+     "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Mundo",
+   "temas": [
+    "Venezuela",
+    "Direito internacional",
+    "Direitos humanos"
+   ],
+   "historia": "venezuela-transicao-2026",
+   "titulo": "Tribunal de Haia revela as primeiras ordens de prisão do caso Venezuela",
+   "texto": "Os alvos são Iván Hernández Dala, ex-chefe da inteligência militar, e Alexander Granko Arteaga, do mesmo órgão, por suspeita de tortura, estupro e perseguição entre 2017 e 2020. As ordens eram sigilosas desde outubro de 2025. Cabe a Caracas entregá-los, um teste para o governo de Delcy Rodríguez.",
+   "fontes": [
+    {
+     "titulo": "Euronews: ICC unseals arrest warrants for Venezuelan officials",
+     "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Congresso",
+    "Contas públicas"
+   ],
+   "historia": "orcamento-2027",
+   "titulo": "Congresso aprova o Orçamento de 2027, com R$ 57,4 bilhões em emendas parlamentares",
+   "texto": "A despesa total é de R$ 7,5 trilhões, dos quais R$ 2,2 trilhões são para rolar a dívida. A lei de diretrizes fixa meta de superávit de R$ 73,2 bilhões. O salário mínimo deve ficar perto de R$ 1.741, valor que ainda depende de decreto; os textos vão à sanção de Lula.",
+   "fontes": [
+    {
+     "titulo": "ND Mais: Congresso aprova LDO e Orçamento de 2027",
+     "url": "https://ndmais.com.br/politica/congresso-aprova-ldo-e-orcamento-de-2027-com-despesas-de-r-75-trilhoes/"
+    },
+    {
+     "titulo": "Agência Senado: LDO é aprovada",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Brasil",
+   "temas": [
+    "Congresso",
+    "Governo Lula",
+    "Servidores"
+   ],
+   "historia": "vetos-reajuste-servidores",
+   "titulo": "Congresso derruba 17 vetos de Lula e devolve reajustes a servidores do Judiciário",
+   "texto": "A votação em bloco teve acordo com o governo e deve custar cerca de R$ 2,25 bilhões em 2027. Cidades de até 65 mil habitantes, mais de 90% do total, ficam dispensadas de provar contas em dia para receber certos repasses federais.",
+   "fontes": [
+    {
+     "titulo": "O Tempo: Com aval do governo, Congresso derruba vetos",
+     "url": "https://otempo.com.br/politica/congresso/2026/12/17/com-aval-do-governo-congresso-derruba-vetos-de-lula-e-libera-reajustes-a-servidores-ate-2029"
+    },
+    {
+     "titulo": "TV Sim: Congresso derruba 49% dos vetos",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/18/congresso-derruba-49-porcento-vetos-lula-recorde"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Brasil",
+   "temas": [
+    "Governo Lula",
+    "Ministérios"
+   ],
+   "historia": "ministerio-lula-2027",
+   "titulo": "Lula confirma Padilha na Saúde e leva Márcio Elias Rosa para a Defesa",
+   "texto": "Rosa, hoje no Desenvolvimento, substitui José Múcio. Eles se somam a Luiz Carlos Trabuco (Fazenda) e Geraldo Alckmin (Segurança Pública). As fontes divergem sobre outros nomes, como Gilberto Kassab em Cidades: uma os dá como certos, outras como cotados. A posse é em 5 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "Brasil em Folhas: Lula confirma quatro ministros",
+     "url": "https://brasilemfolhas.com.br/2026/12/lula-confirma-quatro-ministros-para-novo-mandato/"
+    },
+    {
+     "titulo": "TV Sim: Lula confirma Padilha na Saúde",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/17/lula-confirma-padilha-saude-4-ministro-semana"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Estudantes",
+    "Trabalho"
+   ],
+   "historia": "opt-taxas-estudantes",
+   "titulo": "Projeto no Senado quer pôr em lei o OPT, que deixa estudantes estrangeiros trabalharem após o curso",
+   "texto": "Hoje o programa depende só de normas do governo. O texto, dos democratas Andy Kim e John Hickenlooper, também permite manter o status de estudante enquanto corre um pedido de green card. Ainda falta votar nas duas Casas, e não há data.",
+   "fontes": [
+    {
+     "titulo": "Education Post: US senators introduce bill to protect OPT",
+     "url": "https://educationpost.in/news/global-education/us-senators-introduce-bill-to-protect-opt-ease-green-card-pathway-for-students"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Tecnologia",
+   "temas": [
+    "Redes sociais",
+    "União Europeia",
+    "Regulação"
+   ],
+   "historia": "tiktok-ue-dsa",
+   "titulo": "Europa multa o TikTok em € 1,91 bilhão por design viciante",
+   "texto": "É a maior punição já aplicada pela lei europeia de serviços digitais. A Comissão quer o fim da rolagem infinita e do vídeo automático, e um plano de mudanças até o fim de maio. O TikTok 'discorda fortemente' e vai à Justiça.",
+   "fontes": [
+    {
+     "titulo": "Euronews: EU fines TikTok €1.91 billion",
+     "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Ciência"
+   ],
+   "historia": "anthropic-conjecturas-biologia",
+   "titulo": "Anthropic publica 270 hipóteses de biologia geradas por IA e oferece dinheiro para testá-las",
+   "texto": "O catálogo é aberto, e o valor anunciado para os testes é de US$ 100 milhões, segundo a Nature. São propostas, não descobertas comprovadas: ainda precisam passar por experimentos e revisão de outros cientistas.",
+   "fontes": [
+    {
+     "titulo": "The Neuron: Everything That Happened in AI, 18/12",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+    },
+    {
+     "titulo": "Nature: lista de notícias",
+     "url": "https://www.nature.com/news"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Economia",
+   "temas": [
+    "Juros",
+    "Europa",
+    "Japão"
+   ],
+   "historia": "bancos-centrais-dezembro-2026",
+   "titulo": "Europa e Japão sobem os juros, e o Reino Unido surpreende ao não mexer",
+   "texto": "O Banco Central Europeu foi a 2,75%, e o do Japão, a 1,50%. O Banco da Inglaterra ficou em 4%, por 5 votos a 4, e deixou aberta uma alta em fevereiro. O movimento segue o Fed, que subiu a taxa americana para 4% a 4,25% na semana passada.",
+   "fontes": [
+    {
+     "titulo": "Daily VOA: Bank of England holds at 4% as ECB raises to 2.75%",
+     "url": "https://www.dailyvoa.com/business/bank-of-england-holds-at-4-as-ecb-raises-to-275"
+    },
+    {
+     "titulo": "Newsquawk: European Opening News, 18/12",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Economia",
+   "temas": [
+    "Bolsa",
+    "Câmbio",
+    "Brasil"
+   ],
+   "historia": "mercado-brasil-dezembro-2026",
+   "titulo": "S&P 500 salta 3,2% com a Nvidia, e o dólar cai para R$ 5,67",
+   "texto": "O índice americano fechou em 7.199 pontos, e a ação da Nvidia subiu cerca de 12%. O Ibovespa avançou 0,87%, para 165.026 pontos, com ajuda da Petrobras, que ganhou 3%. O dólar recuou 1,6% no Brasil.",
+   "fontes": [
+    {
+     "titulo": "SpaceMoney: Ibovespa sobe 0,87%",
+     "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-17-12-2026"
+    },
+    {
+     "titulo": "Newsquawk: European Opening News, 18/12",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "ONU",
+   "temas": [
+    "Nações Unidas",
+    "Síria",
+    "Israel"
+   ],
+   "historia": "undof-capacetes-azuis",
+   "titulo": "Conselho de Segurança renova por seis meses a missão no Golã, um dia após a morte de quatro capacetes azuis",
+   "texto": "A votação foi unânime, com texto dos EUA e da Rússia. Israel disse lamentar 'profundamente' o disparo que matou os nepaleses e falou em acidente; a Síria vê uma política, e não um erro. A escolha do novo secretário-geral segue travada.",
+   "fontes": [
+    {
+     "titulo": "The National: UN Security Council votes to renew Golan force",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"
+    },
+    {
+     "titulo": "Irish Times: UN may appoint first caretaker in 65 years",
+     "url": "https://www.irishtimes.com/world/us/2026/12/17/un-may-appoint-first-caretaker-secretary-general-in-65-years-as-security-council-remains-deadlocked/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Edição genética",
+    "Ética em pesquisa"
+   ],
+   "historia": "edicao-genetica-xangai",
+   "titulo": "Nature anula estudo chinês de edição genética ligado à morte de uma criança",
+   "texto": "O trabalho era com animais. Segundo a imprensa especializada, o artigo não mencionou um teste relacionado em que uma menina de 6 anos morreu. O caso veio a público em julho e levantou dúvidas sobre o controle de terapias experimentais na China.",
+   "fontes": [
+    {
+     "titulo": "Nature: lista de notícias, 17/12",
+     "url": "https://www.nature.com/news"
+    },
+    {
+     "titulo": "Retraction Watch: investigação original (julho)",
+     "url": "https://retractionwatch.com/2026/07/23/exclusive-death-gene-editing-trial-china-nature-science-investigation/"
+    },
+    {
+     "titulo": "Live Science: 6-year-old in China dies after experimental treatment",
+     "url": "https://livescience.com/health/genetics/6-year-old-in-china-dies-after-experimental-treatment-investigation-finds-raising-questions-about-the-countrys-gene-therapy-regulations"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Bilheteria"
+   ],
+   "historia": "bilheteria-2026",
+   "titulo": "'Vingadores: Doutor Destino' e 'Duna: Parte Três' estreiam hoje nos EUA e podem bater recorde",
+   "texto": "As previsões para o fim de semana vão de US$ 310 milhões a US$ 427 milhões para o primeiro e de US$ 85 milhões a US$ 110 milhões para o segundo. A bilheteria de EUA e Canadá somava US$ 9,44 bilhões até o dia 13, o melhor ano desde a pandemia.",
+   "fontes": [
+    {
+     "titulo": "Box Office Watch: Week 51 Preview",
+     "url": "https://boxofficewatch.com/analysis/week-51"
+    },
+    {
+     "titulo": "Reuters/Yahoo: Hollywood roared back in 2026",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/2026-box-office-roared-back-111515622.html"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Libertadores"
+   ],
+   "historia": "libertadores-2027",
+   "titulo": "Santos pega o Everton do Chile na Libertadores; Athletico-PR espera Real Potosí ou Melgar",
+   "texto": "Os jogos da segunda fase são de 16 a 18 e de 23 a 25 de fevereiro. Quem passar ainda disputa mais um mata-mata, em março, por vaga na fase de grupos. O Athletico pode cruzar com o Atlético Nacional, da Colômbia.",
+   "fontes": [
+    {
+     "titulo": "Goal: Sorteio define caminhos de Santos e Athletico",
+     "url": "https://www.goal.com/br/listas/sorteio-define-caminhos-santos-athletico-libertadores-veja-adversarios-fase-grupos/blt3be69e063271b967"
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Trabalho",
+    "Amazon"
+   ],
+   "historia": "lei-entregas-nyc",
+   "titulo": "Câmara de Nova York aprova por 41 a 8 a lei que muda as entregas da Amazon",
+   "texto": "A empresa terá de contratar os entregadores ou dar autonomia real às terceirizadas, e os centros de entrega precisarão de licença. A Amazon fala em taxa extra de US$ 5 por entrega. O prefeito Mamdani apoia o texto e tem 30 dias para assinar.",
+   "fontes": [
+    {
+     "titulo": "ABC7: NYC Council passes Amazon delivery driver bill, 41-8",
+     "url": "https://abc7ny.com/post/nyc-delivery-protection-act-passes-city-council-amazon-warns-5-surcharge/20171273/"
+    },
+    {
+     "titulo": "Quartz: NYC Council passes bill",
+     "url": "https://qz.com/nyc-council-passes-delivery-protection-act-amazon-121726"
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "secao": "NY/NJ",
+   "temas": [
+    "Transporte",
+    "Nova Jersey",
+    "Custo de vida"
+   ],
+   "historia": "port-authority-2027",
+   "titulo": "Passagem do PATH sobe para US$ 3,50 em 11 de janeiro",
+   "texto": "O aumento de 25 centavos está no orçamento de 2027 que a Autoridade Portuária aprovou na quinta. Pedágios de pontes e túneis e o AirTrain também sobem. O plano inclui um novo AirTrain em Newark e obras nos trilhos do PATH.",
+   "fontes": [
+    {
+     "titulo": "On New Jersey: Port Authority Budget of $10.3B Adopted",
+     "url": "https://www.onnj.com/port-authority-budget-adopted/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Derrubar um veto: raro nos EUA, comum no Brasil",
+  "texto": "Ontem, por coincidência, os dois Congressos derrubaram vetos presidenciais. Nos EUA, isso exige dois terços dos votantes em cada Casa. Desde 1789, foram 113 derrubadas para 1.534 vetos comuns, cerca de 7%, já contando a de ontem. No Brasil basta a maioria absoluta: 257 deputados e 41 senadores. Um levantamento citado pela TV Sim diz que o Congresso derrubou 43 dos 87 vetos que analisou nos três primeiros anos deste mandato de Lula, ou 49%. Há outra diferença: o presidente brasileiro pode vetar trechos de uma lei, e o americano só pode aceitar ou recusar o texto inteiro. Por isso, no Brasil o veto costuma ser uma etapa de negociação, e nos EUA uma derrubada é sinal de ruptura. Ontem o padrão se repetiu: em Brasília houve acordo com o governo; em Washington, uma derrota do presidente.",
+  "fontes": [
+   {
+    "titulo": "Senado dos EUA: Vetoes, Summary",
+    "url": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm"
+   },
+   {
+    "titulo": "Congresso Nacional: Entenda a tramitação do veto",
+    "url": "https://www.congressonacional.leg.br/materias/vetos/entenda-a-tramitacao-do-veto"
+   },
+   {
+    "titulo": "TV Sim: Congresso derruba 49% dos vetos de Lula",
+    "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/18/congresso-derruba-49-porcento-vetos-lula-recorde"
+   },
+   {
+    "titulo": "O Tempo: Com aval do governo, Congresso derruba vetos",
+    "url": "https://otempo.com.br/politica/congresso/2026/12/17/com-aval-do-governo-congresso-derruba-vetos-de-lula-e-libera-reajustes-a-servidores-ate-2029"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm nota ou destaque hoje. CORREÇÃO: a edição de ontem disse que o prazo de 10 dias para recursos de imigração entrava em vigor; o juiz já o tinha suspendido na noite de quarta. Pelas avaliações, os destaques ficaram com política dos EUA, imigração e IA. Seu pedido sobre a Anthropic e a lei de IA já tinha sido atendido, e a eleição brasileira, que você segue, terminou em 25/10. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, empresa citada em uma nota de Tecnologia. Avisos: o plano militar para Cuba vem de fontes anônimas da CNN, lidas por outros veículos; a autoria dos ataques a petroleiros não foi confirmada em todos os casos; a nota sobre o estudo da Nature se baseia em títulos e resumos de busca, porque não abri as matérias completas; as sanções europeias vêm de um resumo de agências. As fontes divergem no número de vetos derrubados no Brasil (17 ou 18). No Vale saber, a explicação sobre veto parcial e dois terços é conhecimento geral, e a leitura política é análise do jornal. Vi títulos sobre o STF manter cancelados os passaportes de Flávio Bolsonaro, mas não confirmei a data e deixei fora. CNBC, NBC, NPR, Washington Post e Gothamist não abriram.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-18T11:57:48Z"
+}
