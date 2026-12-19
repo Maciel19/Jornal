@@ -1,0 +1,486 @@
+{
+ "data": "2026-12-19",
+ "manchete": "Trump ameaça retirar as tropas dos EUA da Coreia do Sul se não houver acordo comercial; juíza proíbe deter imigrantes em Guantánamo, e o STF mantém a reforma tributária para 1º de janeiro",
+ "abertura": "Trump voltou a usar a presença militar americana como moeda de troca comercial, desta vez ao lado do presidente sul-coreano. No mesmo dia, a Justiça dos EUA derrubou uma das políticas de imigração mais simbólicas do governo, e o Supremo brasileiro confirmou que os novos impostos começam a ser cobrados em 13 dias.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "Kivu do Norte confirma 33 casos em um dia, e a vacinação se amplia em Beni sob desconfiança",
+   "texto": "A província soma 4.225 casos e 2.539 mortes até 17 de dezembro, uma letalidade de cerca de 60%, acima da média nacional de 50%. Só 68% dos contatos de doentes foram acompanhados naquele dia, o que dificulta cortar a transmissão. A imprensa francesa relata que a campanha de vacinação chega agora à população de Beni, onde parte dos moradores hesita. O total nacional mais recente que encontrei segue o de ontem: 13.392 casos e 6.710 mortes.",
+   "fontes": [
+    {
+     "titulo": "Afreeque: 33 new cases confirmed in North Kivu in 24 hours",
+     "url": "https://afreeque.com/en/news/ebola-33-new-confirmed-cases-recorded-in-north-kivu-in-24-hours"
+    },
+    {
+     "titulo": "Ouest-France: À Beni, le vaccin contre Ebola se heurte à la méfiance",
+     "url": "https://www.ouest-france.fr/sante/virus-ebola/rdc-a-beni-le-vaccin-contre-ebola-se-heurte-encore-a-la-mefiance-73e989c4-f8a9-11f1-bc35-f5b0b2963f67"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "EUA",
+    "Coreia do Sul",
+    "Comércio"
+   ],
+   "historia": "coreia-tropas-eua",
+   "titulo": "Trump condiciona a permanência das tropas na Coreia do Sul a um acordo sobre comércio e custos militares",
+   "oque": "Ao receber o presidente Lee Jae-myung em Mar-a-Lago, na sexta (18), Trump disse que espera 'resolver alguma coisa', mas que, sem acordo, 'teremos de sair'. Ele citou um déficit comercial de US$ 90 bilhões. A reunião terminou sem novo acordo, e nenhuma retirada foi ordenada.",
+   "contexto": "As tropas estão no país desde a guerra de 1950 a 1953 e servem para dissuadir a Coreia do Norte. São cerca de 28,5 mil militares, e não 45 mil, como disse Trump. O déficit americano em bens subiu de US$ 56,5 bilhões em todo o ano de 2025 para US$ 81,7 bilhões em dez meses de 2026, em boa parte pela venda de chips coreanos. Em Relações Internacionais, isso é barganha dentro de uma aliança: quem protege usa o medo do abandono para obter concessões em outra área. O risco é levar os aliados a buscar mais autonomia militar.",
+   "lados": "Para Trump, Seul recebeu por anos uma defesa 'essencialmente gratuita'. A Coreia do Sul paga 1,52 trilhão de wons (cerca de US$ 1,1 bilhão) em 2026 por um acordo que vai até 2030 e promete elevar o gasto militar a 3,5% do PIB. O governo Lee minimizou a fala: para um alto funcionário, o alvo é o déficit, e não a política de segurança. Seul também pediu pressa nas conversas sobre submarinos de propulsão nuclear.",
+   "proximo": "As negociações continuam, sem data. O Congresso americano já limitou cortes abaixo de 28,5 mil militares na lei anual de Defesa, e a versão aprovada pela Câmara em julho estendia essa trava. Mas a lei de 2027 foi derrubada na Câmara na quarta, e não está claro quando volta. Observe também o encontro que Trump diz planejar com Kim Jong-un para 2027.",
+   "fontes": [
+    {
+     "titulo": "Euronews: Trump threatens to withdraw US troops from South Korea",
+     "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
+    },
+    {
+     "titulo": "Al Jazeera: Trump threatens to pull US troops over trade deficit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+    },
+    {
+     "titulo": "The Korea Times: Trump threatens to pull US troops if no trade deal is reached",
+     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached"
+    },
+    {
+     "titulo": "The Korea Times: House passes defense bill with stronger language on troops (julho)",
+     "url": "https://koreatimes.co.kr/southkorea/defense/20260723/house-passes-defense-bill-with-stronger-language-on-maintaining-us-troops-in-korea"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Justiça",
+    "Guantánamo"
+   ],
+   "historia": "guantanamo-imigrantes",
+   "titulo": "Juíza declara ilegal a detenção de imigrantes em Guantánamo",
+   "oque": "A juíza federal Sparkle Sooknanan, de Washington, anulou na sexta a política que permitia ao ICE manter na base naval pessoas em processo de deportação. Para ela, a autoridade dada pelo Congresso para deter imigrantes 'para na fronteira dos EUA'. A ação foi movida por dois nicaraguenses e vale para todo o grupo de imigrantes detidos nos EUA e levados, ou que venham a ser levados, para a base.",
+   "contexto": "Em janeiro de 2025, Trump anunciou que Guantánamo receberia até 30 mil detidos. O uso ficou muito abaixo disso: a decisão conta 227 pessoas entre junho de 2025 e fevereiro de 2026, e o New York Times fala em menos de mil em quase dois anos. O governo dizia mirar criminosos de alta prioridade, mas também enviou gente que só tinha infrações migratórias civis. A base já estava sem imigrantes nesta semana, segundo a CNN, então o efeito maior é jurídico: limita a detenção migratória fora do território americano.",
+   "lados": "O governo sustenta que a lei lhe dá ampla autoridade para deter fora do país quem já tem ordem de saída. O advogado-geral do DHS, James Percival, disse que a juíza acusou os EUA de tortura 'sem nenhuma prova' e sugeriu ativismo. A ACLU, que representa os imigrantes, diz que a política era ilegal e mal concebida. A juíza também apontou falta de explicação para usar a base, já que o ICE tem uma grande rede de centros nos EUA.",
+   "proximo": "O governo ainda não disse se vai recorrer nem se pedirá a suspensão da decisão. Ela não atinge os suspeitos de terrorismo, presos em outra área da base: eram 15 em janeiro de 2025. É a segunda derrota do governo em imigração na mesma semana, depois da suspensão do prazo de 10 dias para recursos. Observe se a tese é usada contra outras detenções fora do país.",
+   "fontes": [
+    {
+     "titulo": "CBS News/Yahoo: Judge rules holding ICE detainees at Guantanamo is illegal",
+     "url": "https://www.yahoo.com/news/us/articles/judge-rules-holding-ice-detainees-183536699.html"
+    },
+    {
+     "titulo": "Nacionale: Can ICE still hold immigrants at Guantánamo?",
+     "url": "https://www.nacionale.com/en/articles/can-ice-still-hold-immigrants-at-guantanamo-judge-rules-policy-illegal-sooknanan"
+    },
+    {
+     "titulo": "Newscord: comparação da cobertura de 12 veículos",
+     "url": "https://newscord.org/article/judge-rules-trump-administration-cannot-hold-ice-detainees-at-guantanamo--Story_20261218_JudgestrikesdownTrum661d92fc"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Brasil",
+   "temas": [
+    "STF",
+    "Impostos",
+    "Economia brasileira"
+   ],
+   "historia": "reforma-tributaria-2027",
+   "titulo": "STF rejeita adiar a reforma tributária, e os novos impostos começam em 1º de janeiro",
+   "oque": "Por 7 votos a 3, o Supremo negou na sexta o pedido de confederações empresariais para adiar a cobrança. Em janeiro entra em vigor a CBS, federal, no lugar de PIS e Cofins, com alíquota de referência de 10,5%. Também estreia o IBS, de estados e municípios, com alíquota inicial de 0,1%.",
+   "contexto": "A reforma foi aprovada em 2023 para simplificar um sistema em que União, estados e cidades cobravam tributos sobrepostos sobre o consumo. O IBS substituirá aos poucos o ICMS e o ISS, até 2033. O impasse nasceu do calendário: a alíquota da CBS só foi publicada em 10 de dezembro, 21 dias antes da cobrança. A Constituição prevê, para contribuições como essa, um intervalo de 90 dias, a chamada noventena, mas a emenda da reforma dispensou o prazo nesta transição.",
+   "lados": "As confederações da agropecuária, do comércio, dos transportes e dos serviços dizem que faltam regras e sistemas prontos e que a pressa tira previsibilidade. O relator, Dias Toffoli, reconheceu pendências, mas disse que a maior parte está resolvida ou em andamento e que não há dano provado. Luiz Fux, com André Mendonça e Nunes Marques, queria a CBS só em março, por ver na noventena uma garantia fundamental.",
+   "proximo": "A decisão é provisória: o Supremo ainda julgará o mérito das ações, sem data. O primeiro teste será a emissão de notas e o uso de créditos pelas empresas em janeiro. Observe se os preços mudam: os novos tributos substituem outros, então não são um aumento automático, mas o efeito pode variar por setor.",
+   "fontes": [
+    {
+     "titulo": "Agência Brasil: STF mantém início da reforma tributária em janeiro de 2027",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+    },
+    {
+     "titulo": "Conjur: STF conclui julgamento e mantém cronograma",
+     "url": "https://conjur.com.br/2026-dez-18/stf-conclui-julgamento-e-mantem-cronograma-da-reforma-tributaria/"
+    },
+    {
+     "titulo": "ND Mais: STF rejeita adiamento",
+     "url": "https://ndmais.com.br/economia/reforma-tributaria-em-2027-stf-rejeita-adiamento/"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Ucrânia",
+    "Rússia",
+    "Otan"
+   ],
+   "historia": "mar-negro-navios",
+   "titulo": "Drones atingem três navios mercantes perto da Romênia, país da Otan, às vésperas da trégua de Natal",
+   "texto": "A Romênia culpa a Rússia, que nega. Um petroleiro vazio pegou fogo, e o capitão estaria desaparecido, segundo a imprensa. A trégua começa no dia 24; o Kremlin diz que ela só valerá no Mar Negro se a Ucrânia não atacar ali.",
+   "fontes": [
+    {
+     "titulo": "The Early Bulletin: Drones hit three merchant ships off Romania",
+     "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/0ed81e66-5152-44e6-918f-b060b7bd342f"
+    },
+    {
+     "titulo": "Kyiv Independent: Black Sea and the holiday ceasefire",
+     "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Cuba",
+    "EUA",
+    "Sanções"
+   ],
+   "historia": "cuba-operacao-militar",
+   "titulo": "EUA punem banco e estatais ligados a Cuba e aumentam a pressão sobre Havana",
+   "texto": "As sanções atingem cinco pessoas e 11 entidades, entre elas um banco no Reino Unido controlado pelo banco central cubano. Trump prometeu algo 'muito dramático e positivo' na ilha em até dois anos. Autoridades disseram à NBC que nenhuma operação militar foi ordenada.",
+   "fontes": [
+    {
+     "titulo": "The Early Bulletin: US sanctions Cuban individuals and entities",
+     "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/a3a1040c-6e83-4bf5-ba2e-0af6b773ce85"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "Ásia",
+    "Filipinas"
+   ],
+   "historia": "filipinas-sara-duterte",
+   "titulo": "Senado das Filipinas cassa a vice-presidente Sara Duterte e a proíbe de voltar a cargos públicos",
+   "texto": "Foram 15 votos a 4, um a mais que o necessário, por enriquecimento sem explicação e traição da confiança pública. Ela nega as acusações, mas disse aceitar o resultado. A decisão tira de cena a ex-aliada que virou rival do presidente Ferdinand Marcos Jr., que indicará um substituto.",
+   "fontes": [
+    {
+     "titulo": "The Early Bulletin: Philippine Senate removes Vice President",
+     "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/e3773adf-99e7-4f96-a800-8fb4c63b0a31"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "EUA",
+   "temas": [
+    "Congresso",
+    "Programas sociais",
+    "Agricultura"
+   ],
+   "historia": "farm-bill-2026",
+   "titulo": "Congresso aprova a primeira lei agrícola em oito anos e adia por dois anos um corte no auxílio-alimentação",
+   "texto": "O Senado votou por 88 a 9, e Trump diz que vai sancionar. O adiamento evita que os estados passem a pagar parte do SNAP já em 2027. Quase 6 milhões de pessoas perderam o benefício desde a lei fiscal do ano passado, segundo o Departamento de Agricultura.",
+   "fontes": [
+    {
+     "titulo": "KPBS/NPR: Congress passes long-awaited farm bill",
+     "url": "https://www.kpbs.org/news/politics/2026/12/18/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-federal-snap-cuts"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "China",
+    "Semicondutores"
+   ],
+   "historia": "nvidia-china-chips",
+   "titulo": "EUA põem 47 empresas na lista de restrições por suspeita de desvio de chips de IA",
+   "texto": "Uma delas é a Megaspeed Indonésia, ligada ao grupo de Singapura investigado por abastecer a China. As empresas passam a precisar de licença, com tendência de recusa. A medida saiu um dia depois de senadores cobrarem o secretário Howard Lutnick.",
+   "fontes": [
+    {
+     "titulo": "MLQ: Commerce blacklists 47 entities",
+     "url": "https://mlq.ai/news/us-commerce-department-blacklists-47-entities-including-megaspeed-indonesia-over-chip-diversion/"
+    },
+    {
+     "titulo": "Market Intel Labs: BIS Adds 47 Firms",
+     "url": "https://marketintellabs.com/research/ai-chip-export-controls-bis-megaspeed"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "União Europeia"
+   ],
+   "historia": "ia-regulacao-global",
+   "titulo": "Especialistas da União Europeia defendem limitar ou pausar a IA que ajuda a criar sua própria sucessora",
+   "texto": "O painel científico da lei europeia de IA diz que os métodos atuais de controle 'não estão a caminho de ser confiáveis' e pede verificação independente. O parecer não obriga ninguém e passou só por maioria simples. Na mesma semana, Jack Clark, da Anthropic, disse que a empresa é contra a IA se aperfeiçoar sozinha por completo.",
+   "fontes": [
+    {
+     "titulo": "Chip Dispatch: EU expert panel urges global pact",
+     "url": "https://chipdispatch.com/articles/eu-expert-panel-urges-global-pact-to-block-self-improving-ai"
+    },
+    {
+     "titulo": "ExplainX: Jack Clark, Anthropic opposes full RSI",
+     "url": "https://explainx.ai/blog/anthropic-dialogues-london-jack-clark-no-full-recursive-self-improvement-regulation-asks-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Tarifas",
+    "Comércio",
+    "Justiça"
+   ],
+   "historia": "reembolso-tarifas-eua",
+   "titulo": "Governo Trump aceita abrir a pequenos importadores o reembolso de tarifas ilegais",
+   "texto": "Até US$ 30 bilhões podem ser devolvidos por um sistema eletrônico, com acesso em até 60 dias. A Suprema Corte anulou essas tarifas em fevereiro. Até 24 de novembro, a alfândega tinha devolvido US$ 138 bilhões dos US$ 166 bilhões estimados.",
+   "fontes": [
+    {
+     "titulo": "US News America: US agrees to open tariff refunds to smaller importers",
+     "url": "https://usnewsamerica.com/us-agrees-to-open-tariff-refunds-to-smaller-importers-with-up-to-30-billion-at-stake/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Economia",
+   "temas": [
+    "Câmbio",
+    "Bolsa",
+    "Petróleo"
+   ],
+   "historia": "mercado-brasil-dezembro-2026",
+   "titulo": "Dólar cai a R$ 5,66 e fecha a semana com baixa de 1,6%; S&P 500 sobe pelo terceiro dia",
+   "texto": "O Ibovespa ficou parado em 165.061 pontos, sustentado pela Petrobras, com o petróleo Brent a US$ 90. Em Nova York, o S&P 500 ganhou 1,46% e foi a 7.301 pontos. No ano, o dólar ainda sobe 3,1% contra o real.",
+   "fontes": [
+    {
+     "titulo": "Forbes Brasil: Petrobras sustenta Ibovespa, dólar cai",
+     "url": "https://forbes.com.br/forbes-money/2026/12/petrobras-sustenta-ibovespa-nos-165-mil-pontos-e-dolar-cai-a-r-566/"
+    },
+    {
+     "titulo": "US News America: The Morning Briefing, 19/12",
+     "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "ONU",
+   "temas": [
+    "Nações Unidas",
+    "Conselho de Segurança"
+   ],
+   "historia": "sucessao-secretario-geral-onu",
+   "titulo": "Potências propõem a guianense Catherine Pollard como chefe interina da ONU",
+   "texto": "Os cinco membros permanentes querem que ela assuma por cerca de dois meses se não houver sucessor quando António Guterres sair, no dia 31. Seria a primeira mulher no comando da ONU, ainda que de forma temporária. O Conselho deve decidir na segunda (21).",
+   "fontes": [
+    {
+     "titulo": "Devex: UN powers propose interim leader",
+     "url": "https://www.devex.com/news/un-powers-propose-interim-leader-as-race-to-succeed-guterres-stalls-114163"
+    },
+    {
+     "titulo": "Il Sole 24 Ore: UN Security Council will meet on Monday",
+     "url": "https://en.ilsole24ore.com/art/the-un-security-council-will-meet-on-monday-to-appoint-guterres-as-regent-AJLM12qC"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "ONU",
+   "temas": [
+    "Nações Unidas",
+    "Líbano",
+    "Israel"
+   ],
+   "historia": "unifil-retirada-libano",
+   "titulo": "Conselho de Segurança encerra a missão de paz no Líbano depois de 48 anos",
+   "texto": "A Unifil, com cerca de 7.500 integrantes, perde o mandato em 31 de dezembro e sai ao longo de 2027. Foram 13 votos a favor, com abstenção de China e Rússia. O premiê libanês aceitou o texto, mas queria um apelo por cessar-fogo permanente.",
+   "fontes": [
+    {
+     "titulo": "US News America: Security Council votes 13-0 on UNIFIL",
+     "url": "https://usnewsamerica.com/un-security-council-votes-13-0-to-set-unifil-withdrawal-from-lebanon-through-2027/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde",
+    "Medicamentos",
+    "Obesidade"
+   ],
+   "historia": "glemway-fda",
+   "titulo": "EUA aprovam remédio semanal contra obesidade que combina dois mecanismos",
+   "texto": "O Glemway, da Novo Nordisk, junta a semaglutida, do Wegovy, à cagrilintida. No principal estudo, a perda média foi de 20,4% do peso em 68 semanas, ou 22,7% entre quem seguiu o tratamento. Chega às farmácias americanas em janeiro; o efeito da combinação sobre o coração ainda não foi testado em estudo próprio.",
+   "fontes": [
+    {
+     "titulo": "ConscienHealth: CagriSema Approved",
+     "url": "https://conscienhealth.org/2026/12/18/cagrisema-approved-looking-for-the-sizzle"
+    },
+    {
+     "titulo": "Novo Nordisk/SEC: comunicado de 17/12",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000117184326008170/f6k_121726.htm"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "El Niño",
+    "América do Sul"
+   ],
+   "historia": "el-nino-2026",
+   "titulo": "Chuvas ligadas ao El Niño matam 21 no Peru e afetam mais de 263 mil pessoas no Equador",
+   "texto": "O deslizamento em Huancavelica, nos Andes peruanos, também deixou 11 desaparecidos e destruiu cerca de 40 casas. No Equador, há ao menos 11 mortos. O Paraguai decretou 30 dias de emergência, com quase 33 mil famílias atingidas.",
+   "fontes": [
+    {
+     "titulo": "Prime Times: Peru landslide death toll rises to 21",
+     "url": "https://primetimes.com.ng/2026/12/peru-landslide-death-toll-rises-to-21-as-extreme-weather-hits-latin-america/"
+    },
+    {
+     "titulo": "The Early Bulletin: El Niño storms kill dozens",
+     "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/9e9dee70-c0af-46bd-8395-3dceef739f0d"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Bilheteria"
+   ],
+   "historia": "bilheteria-2026",
+   "titulo": "'Vingadores: Doutor Destino' fatura US$ 75 milhões nas pré-estreias, recorde nos EUA",
+   "texto": "As projeções para o fim de semana estão entre US$ 360 milhões e US$ 380 milhões, o que pode superar a marca de US$ 360 milhões do último 'Homem-Aranha', em julho. 'Duna: Parte Três' mira US$ 85 milhões. São estimativas, ainda não números finais.",
+   "fontes": [
+    {
+     "titulo": "News Today World: Doomsday tracks to $380 million",
+     "url": "https://newstodayworld.org/breaking-news/2026/12/19/hottest-entertainment-celebrity-news-december-19-2026/"
+    },
+    {
+     "titulo": "US News America: The Morning Briefing, 19/12",
+     "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol",
+    "MLS"
+   ],
+   "historia": "mls-cup-2026",
+   "titulo": "Vancouver, de Thomas Müller, vence a liga americana pela primeira vez",
+   "texto": "O Whitecaps fez 1 a 0 no New England Revolution na sexta, com gol de Mathías Laborda, diante de 54.620 torcedores. Foi a sexta derrota do Revolution em seis finais. O campeão está à venda, e a torcida teme que o time mude de cidade.",
+   "fontes": [
+    {
+     "titulo": "ESPN: Vancouver wins 1st MLS Cup title",
+     "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "mercado-da-bola-2027",
+   "titulo": "Inter libera Thiago Maia e Bruno Henrique e tenta Pedro Raul, do Corinthians",
+   "texto": "O presidente do clube gaúcho confirmou o interesse no atacante, que pode sair por empréstimo. O São Paulo fez proposta pelo zagueiro Patrick, do Novorizontino, e Cruzeiro e Atlético-MG disputam Douglas Mendes, do Vila Nova.",
+   "fontes": [
+    {
+     "titulo": "Lance!: Mercado da bola, sexta (18/12)",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-sexta-18-12.html"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Justiça"
+   ],
+   "historia": "luigi-mangione",
+   "titulo": "Luigi Mangione é condenado a 35 anos e cinco meses pela morte do CEO da UnitedHealthcare",
+   "texto": "A pena federal foi definida na sexta. Ele se declarou culpado em agosto de dois crimes de perseguição com intenção de matar. Brian Thompson foi morto em dezembro de 2024, na frente de um hotel em Manhattan.",
+   "fontes": [
+    {
+     "titulo": "US News America: Mangione sentenced",
+     "url": "https://usnewsamerica.com/luigi-mangione-sentenced-to-35-years-and-five-months-in-federal-prison-for-killing-unitedhealthcare-ceo-brian-thompson/"
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Segurança",
+    "Transporte"
+   ],
+   "historia": "metro-ny-seguranca",
+   "titulo": "Mamdani apoia levar reincidentes do metrô à Justiça federal e é criticado por grupos de direitos civis",
+   "texto": "As regras federais de prisão são mais duras que as do estado. Os críticos veem 'conluio' com o governo Trump; o prefeito diz que acusações assim já existiam e que recusou agentes federais no metrô. A governadora Hochul apoia a cooperação.",
+   "fontes": [
+    {
+     "titulo": "Daily News/Spokesman-Review: Mamdani backs feds' plan",
+     "url": "https://www.spokesman.com/stories/2026/dec/18/mamdani-backs-feds-plan-to-prosecute-nyc-subway-cr/"
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova Jersey",
+    "Tecnologia e IA",
+    "Regulação"
+   ],
+   "historia": "ia-regulacao-nj",
+   "titulo": "Governadora de Nova Jersey propõe regras de segurança para a IA, com desligamento de emergência",
+   "texto": "O plano de Mikie Sherrill prevê testes independentes, aviso ao estado sobre ameaças iminentes e responsabilidade das empresas pelos danos. Ainda não é lei: o texto será negociado com o Legislativo nos próximos meses.",
+   "fontes": [
+    {
+     "titulo": "SC Media: New Jersey governor proposes AI safety framework",
+     "url": "https://www.scworld.com/brief/new-jersey-governor-proposes-artificial-intelligence-safety-framework"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Por que os EUA têm uma base em Cuba, e por que ela vive na Justiça",
+  "texto": "Guantánamo está no centro da decisão de ontem sobre imigrantes e fica em um país sob pressão crescente de Washington. O arrendamento é de 1903, quando Cuba saía da ocupação americana. O acordo deixou a Cuba a 'soberania final' sobre a área e deu aos EUA 'jurisdição' total enquanto a ocuparem. Um tratado de 1934 o confirmou, e ele só termina se os dois lados concordarem ou se os EUA saírem. Washington manda um cheque de cerca de US$ 4 mil por ano; desde a revolução de 1959, Cuba descontou só um, segundo Fidel Castro por confusão, porque rejeita o arranjo. Essa situação mista, controle americano em solo estrangeiro, alimentou disputas legais por décadas. Nos anos 1990, a base abrigou refugiados haitianos e cubanos. Em 2008, no caso Boumediene, a Suprema Corte decidiu que os presos por terrorismo ali podiam contestar a prisão na Justiça americana. A decisão de ontem trata de outra pergunta: se o Congresso autorizou deter imigrantes fora do país. A juíza disse que não.",
+  "fontes": [
+   {
+    "titulo": "Wikipedia: Guantanamo Bay Naval Base",
+    "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
+   },
+   {
+    "titulo": "CBS News/Yahoo: Judge rules holding ICE detainees at Guantanamo is illegal",
+    "url": "https://www.yahoo.com/news/us/articles/judge-rules-holding-ice-detainees-183536699.html"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm destaque ou nota; Brasil e Imigração aparecem só nos destaques. Pelas suas avaliações, priorizei imigração, Brasil e regulação de IA. Seu pedido sobre a Anthropic já foi atendido em edição anterior, e a eleição brasileira que você segue terminou em 25/10. ATENÇÃO, não confirmado: vi o título de uma notícia dizendo que o USCIS passou a contar viagens com advance parole ou documento do TPS como saídas que podem gerar barreira de 3 ou 10 anos para voltar aos EUA. Não consegui abrir a matéria nem confirmar data e alcance; quem tem processo aberto deve falar com um advogado antes de viajar. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, empresa citada em uma nota de Tecnologia. Avisos: as notas sobre navios no Mar Negro, Cuba e Filipinas vêm do The Early Bulletin, que resume outros veículos, e as de tarifas, Unifil e Mangione, do US News America; não abri as reportagens originais. A autoria dos ataques perto da Romênia é contestada. Não verifiquei se a trava legal sobre as tropas na Coreia continua valendo sem a lei de Defesa de 2027. Uma fonte registrou 6 a 1 no STF, mas Agência Brasil e Conjur trazem o placar final de 7 a 3. A leitura sobre barganha em alianças é análise do jornal, e as regras de término do arrendamento de Guantánamo são conhecimento geral. Deadline, France 24, Washington Times e CDC não abriram.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-19T12:03:31Z"
+}
