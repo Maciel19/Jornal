@@ -1,0 +1,476 @@
+{
+ "data": "2026-12-20",
+ "manchete": "EUA passam a contar viagens com advance parole como saída, o que pode barrar o green card por até 10 anos; Brasil tenta votar amanhã a lei de IA, e Israel tem o maior protesto contra o novo governo",
+ "abertura": "Uma mudança de regra publicada na sexta atinge imigrantes que viajaram com autorização do próprio governo americano, e outra decisão abre caminho para deportar 4.400 refugiados somalis. A semana de Natal começa com três datas para acompanhar: a lei brasileira de IA e a escolha de um chefe interino da ONU, ambas amanhã, e o encontro de Trump com o premiê de Israel, na terça.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "FMI libera US$ 755 milhões para o Congo, e o Kivu do Norte já registra mais casos novos por dia que Ituri",
+   "texto": "O dinheiro vem de dois programas já em curso, e o FMI ampliou o crédito do país também para combater o ebola. Segundo a OMS, o Kivu do Norte passou Ituri em casos diários, e o maior obstáculo é a violência: foram 119 ataques a serviços de saúde desde maio. Um painel independente soma 4.104 casos e 2.341 mortes na província até 18 de dezembro, menos que os 4.225 e 2.539 que publicamos ontem; as fontes divergem, e não houve queda real.",
+   "fontes": [
+    {
+     "titulo": "Business Day: IMF unlocks $755m for DRC as Ebola outbreak spreads",
+     "url": "https://www.businessday.co.za/world/africa/2026-12-19-imf-unlocks-755m-for-drc-as-ebola-outbreak-spreads/"
+    },
+    {
+     "titulo": "ONU Info: Ebola recule dans les provinces épargnées par l'insécurité",
+     "url": "https://news.un.org/fr/story/2026/12/1160034"
+    },
+    {
+     "titulo": "Ebola Tracker: Nord-Kivu",
+     "url": "https://ebola-tracker.org/donnees/nord-kivu/"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Green card",
+    "DACA e TPS"
+   ],
+   "historia": "advance-parole-uscis-2026",
+   "titulo": "Viajar com advance parole agora conta como 'sair' dos EUA e pode barrar a volta por 3 ou 10 anos",
+   "oque": "O USCIS publicou na sexta (18) uma orientação que vale de imediato, inclusive para pedidos já em andamento. Quem acumulou mais de 180 dias de presença irregular e depois viajou com advance parole, ou com a autorização de viagem do TPS, pode ser barrado por 3 ou 10 anos ao pedir um benefício como o green card. A regra atinge viagens iniciadas a partir de 14 de agosto de 2026. Ela confirma a notícia que ontem demos como não verificada.",
+   "contexto": "O advance parole é a autorização para viajar e voltar enquanto um pedido corre. Desde 2012, um precedente conhecido como Arrabally dizia que essa viagem não era uma 'saída' capaz de acionar a punição. Em 13 de agosto, o BIA, a segunda instância da imigração, derrubou esse entendimento. O caso tratava só da barreira de 10 anos e de uma beneficiária do DACA; o USCIS estendeu a lógica à barreira de 3 anos, a todo advance parole e ao TPS.",
+   "lados": "O USCIS apresenta a mudança como aplicação do novo precedente do BIA. A rede católica de assistência jurídica CLINIC diz que os beneficiários do DACA estarão 'entre os mais afetados'. Advogados recomendam que quem tem mais de 180 dias de presença irregular não viaje sem consulta, mesmo com documento válido na mão.",
+   "proximo": "Viagens iniciadas antes de 14 de agosto seguem a regra antiga. Existe um perdão para cônjuges e filhos de cidadãos ou residentes que provem dificuldade extrema para esse parente. Como é uma política interna, e não uma lei, a contestação deve vir em casos individuais. Outra data próxima: a partir de amanhã (21), o USCIS recusa a versão antiga do formulário I-131, usado para pedir esses documentos.",
+   "fontes": [
+    {
+     "titulo": "Murthy Law Firm: USCIS issues guidance on unlawful presence inadmissibility",
+     "url": "https://www.murthy.com/2026/12/18/newsflash-uscis-issues-policy-manual-guidance-on-unlawful-presence-inadmissibility/"
+    },
+    {
+     "titulo": "Immigration Analytics: Advance parole, TPS travel can trigger 10-year bar",
+     "url": "https://immigration-analytics.com/2026/12/18/advance-parole-unlawful-presence-uscis-tps-travel/"
+    },
+    {
+     "titulo": "Mwakilishi: boletim de 19/12, com o prazo do I-131",
+     "url": "https://mwakilishi.com/news/2026-12-19/mwakilishi-news-bulletin-midday-edition-saturday-19-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Brasil",
+    "Regulação"
+   ],
+   "historia": "marco-legal-ia-brasil",
+   "titulo": "Câmara tenta votar amanhã a lei brasileira de IA, sem consenso e a dois dias do recesso",
+   "oque": "O projeto 2.338/2023 está previsto para segunda (21), depois de a oposição ameaçar obstruir a votação na semana passada. O texto impõe mais obrigações aos sistemas de maior risco e obriga empresas a pagar por obras protegidas usadas para treinar IA. A urgência passou na quarta por 298 votos a 154.",
+   "contexto": "O Senado aprovou a primeira versão em dezembro de 2024, e ela ficou parada na Câmara sob pressão das grandes empresas de tecnologia. O relator, Aguinaldo Ribeiro (PP-PB), mudou pontos centrais: ampliou de 12 para 16 os casos de alto risco e criou um conselho chefiado pela Casa Civil, o que tira da ANPD, a agência de proteção de dados, o comando do sistema. A lógica de graduar regras pelo risco lembra a da lei europeia. Nos EUA, a discussão segue dividida entre os estados e o Congresso.",
+   "lados": "O governo quer aprovar ainda em 2026. A Associação Nacional de Jornais apoia o pagamento por conteúdo. OpenAI, Google e entidades do setor pedem mais tempo e dizem que regras rígidas afastam investimento. Grupos como Data Privacy Brasil e Coding Rights criticam por outro lado: veem proteção fraca, texto vago e controle excessivo do governo. Parte da oposição rejeita votar com o plenário vazio.",
+   "proximo": "A primeira dúvida é se haverá deputados suficientes. Se passar, o texto volta ao Senado, entre segunda e terça, e depois vai a Lula. Sem acordo até o recesso, no dia 23, fica para 2027. Observe a multa: a imprensa fala em teto de R$ 50 milhões, mas o escritório TozziniFreire diz que a nova versão prevê até 2% do faturamento global, sem esse teto.",
+   "fontes": [
+    {
+     "titulo": "Agência Câmara: Câmara pode votar na segunda projeto que regulamenta a IA",
+     "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+     "titulo": "TozziniFreire: PL 2.338/2023, novo substitutivo na Câmara",
+     "url": "https://tozzinifreire.com.br/publicacoes/boletins/pl-2338-2023-regulamentacao-inteligencia-artificial/"
+    },
+    {
+     "titulo": "VTV News: entenda o pagamento por direitos autorais e as novas regras",
+     "url": "https://vtvnews.com.br/noticias/politica/marco-legal-ia-pagamento-direitos-autorais-bb/"
+    },
+    {
+     "titulo": "TV Sim Brasil: votação é adiada após ameaça de obstrução",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/18/votacao-marco-legal-ia-adiada-segunda-obstrucao"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Israel",
+    "Irã"
+   ],
+   "historia": "israel-governo-eisenkot",
+   "titulo": "Israel tem o maior protesto contra o governo Eisenkot, a três dias do encontro dele com Trump",
+   "oque": "Milhares de pessoas bloquearam a principal rodovia de Tel Aviv no sábado (19) para pedir a queda do premiê Gadi Eisenkot; a AFP contou de 7 mil a 8 mil no início. A polícia relatou 29 agentes feridos e mais de 20 presos. Benjamin Netanyahu, hoje líder da oposição, discursou por vídeo e convocou novo ato para o próximo sábado.",
+   "contexto": "Eisenkot tomou posse no dia 10 com um governo de minoria, que depende do apoio externo de partidos árabes. Os cidadãos árabes são cerca de 20% da população, e a participação deles na eleição de 27 de outubro ajudou a tirar Netanyahu. Essa fragilidade interna pesa na política externa: um assessor do premiê disse à TV israelense que o país reavalia o objetivo de derrubar o regime iraniano e quer priorizar o urânio enriquecido. Sobre Gaza, Eisenkot fala em manter tropas por muito tempo.",
+   "lados": "Netanyahu acusa o governo de se aliar a 'apoiadores do terror' e de não ter 'maioria judaica'; líderes árabes dizem que a acusação é infundada e alimenta o racismo. Ele condenou a violência, mas, segundo a AP, não citou os ataques recentes a cidadãos árabes. Eisenkot disse que não ficará parado diante de uma 'caça às bruxas' contra eles. O Likud reclama que a polícia dificultou a chegada de manifestantes.",
+   "proximo": "Trump recebe Eisenkot na terça (22), em Mar-a-Lago. Observe três pontos: se os dois alinham as metas na guerra com o Irã, o que dizem sobre tropas em Gaza e se há avanço na aproximação com a Arábia Saudita, que cobra passos rumo a um Estado palestino. Em casa, o teste é o protesto do dia 26.",
+   "fontes": [
+    {
+     "titulo": "AP/Korea Times: Thousands gather for Israel's biggest protest yet",
+     "url": "https://www.koreatimes.co.kr/world/20261220/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+    },
+    {
+     "titulo": "Al Jazeera: Thousands join Israel's biggest protest yet against new government",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    },
+    {
+     "titulo": "ABC News (Austrália): Netanyahu calls for toppling of Eisenkot government",
+     "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010"
+    },
+    {
+     "titulo": "Antigua News: Israel rethinks its war aims in Iran",
+     "url": "https://antigua.news/2026/12/20/gadi-eisenkot-donald-trump-iran-uranium-mar-a-lago-talks"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Irã já atingiu 14 navios em uma semana, e Rubio diz que o fim da guerra não está mais perto",
+   "texto": "A contagem é do Washington Post. Uma análise da AFP sobre cerca de 200 ataques desde fevereiro não achou provas da versão iraniana de que os navios bateram em minas. Teerã diz que mais quatro petroleiros pegaram fogo no Estreito de Ormuz, o que a Reuters não conseguiu verificar.",
+   "fontes": [
+    {
+     "titulo": "Iran International: Iran expands attacks on shipping as US blockade holds",
+     "url": "https://www.iranintl.com/en/202612199273"
+    },
+    {
+     "titulo": "Reuters/Express Tribune: Four tankers on fire in Strait of Hormuz",
+     "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Ucrânia"
+   ],
+   "historia": "guerra-ucrania-tregua-fim-de-ano",
+   "titulo": "Zelensky quer transformar as três tréguas curtas em um cessar-fogo contínuo de 24 de dezembro a 8 de janeiro",
+   "texto": "Ele também propõe nova rodada de conversas em Abu Dhabi depois das festas. No sábado, um ataque russo matou uma pessoa em Zaporizhzhia, e destroços de drones ucranianos atingiram prédios em Rostov, na Rússia.",
+   "fontes": [
+    {
+     "titulo": "Political.org: Ukraine strikes Kerch Bridge again as Zelensky urges extended ceasefire",
+     "url": "https://political.org/2026/12/19/ukraine-strikes-crimeas-kerch-bridge-again-as-zelensky-urges-extended-holiday-ceasefire/"
+    },
+    {
+     "titulo": "Al Jazeera: Russia kills one, injures three in Zaporizhzhia",
+     "url": "https://aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Cuba"
+   ],
+   "historia": "cuba-operacao-militar",
+   "titulo": "Presidente de Cuba promete 'inferno na Terra' a quem atacar a ilha, mas diz aceitar diálogo",
+   "texto": "Miguel Díaz-Canel respondeu a Trump, que previu algo 'dramático' em Cuba em até dois anos. Sem o combustível da Venezuela e sob sanções, a economia cubana deve encolher cerca de 12% em 2026.",
+   "fontes": [
+    {
+     "titulo": "Jamaica Observer: Cuba leader vows 'hell on Earth' if attacked",
+     "url": "https://www.jamaicaobserver.com/2026/12/19/cuba-leader-vows-hell-earth-attacked-trump-threat/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Congresso"
+   ],
+   "historia": "ministerio-lula-2027",
+   "titulo": "Lula amplia o espaço do Centrão no ministério em troca de votos no Congresso",
+   "texto": "O MDB foi convidado para a articulação política, com Isnaldo Bulhões, e o PP negocia a pasta do Desenvolvimento, com Aguinaldo Ribeiro, relator da lei de IA, como favorito. A entrada do Republicanos divide o partido: o governador Tarcísio de Freitas é contra. Nem todos os nomes estão confirmados.",
+   "fontes": [
+    {
+     "titulo": "Correio Braziliense/Estado de Minas: Lula cede ao Centrão por apoio no Congresso",
+     "url": "https://www.em.com.br/politica/2026/12/7557392-lula-cede-ao-centrao-por-apoio-no-congresso-no-quarto-mandato.html"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Eleição de 2028"
+   ],
+   "historia": "republicanos-2028",
+   "titulo": "Vance é vaiado em evento conservador, e o racha republicano sobre a guerra com o Irã fica à mostra",
+   "texto": "Parte do público gritou 'Never Vance' e 'End the War' no AmericaFest, em Phoenix; outros o apoiaram. O vice não falou da guerra no discurso, e seu gabinete chamou as vaias de orquestradas. Ele diz que decide em 2027 se concorre à Presidência.",
+   "fontes": [
+    {
+     "titulo": "WJLA: 'Never Vance' chants disrupt vice president's speech",
+     "url": "https://wjla.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Justiça"
+   ],
+   "historia": "doj-investigacoes-adversarios",
+   "titulo": "Trump cobrou o secretário de Justiça por investigações paradas contra adversários, segundo a CNN",
+   "texto": "A ligação teria durado mais de 30 minutos, depois que promotores abandonaram a tese de uma 'grande conspiração' que uniria casos sobre James Comey e John Brennan. O relato vem de fontes anônimas. O Departamento de Justiça disse que Todd Blanche não comenta conversas com o presidente.",
+   "fontes": [
+    {
+     "titulo": "IBTimes UK, com base na CNN: 'Grand conspiracy' probe unravels",
+     "url": "https://www.ibtimes.co.uk/trump-justice-department-grand-conspiracy-probe-unravels-1839744"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Refugiados"
+   ],
+   "historia": "refugiados-somalis-eua",
+   "titulo": "Rubio declara refugiados somalis um risco à política externa e abre caminho para deportar mais de 4.400",
+   "texto": "A medida mira quem entrou como refugiado e ainda não tem green card, mas o próprio governo tinha congelado esses pedidos. A Casa Branca cita terrorismo e fraude; entidades de refugiados veem discriminação contra uma nacionalidade inteira. Cada pessoa ainda terá direito a audiência com um juiz.",
+   "fontes": [
+    {
+     "titulo": "NPR/OPB: Rubio says Somali refugees are a 'threat'",
+     "url": "https://www.opb.org/article/2026/12/19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands/"
+    },
+    {
+     "titulo": "Immigration Analytics: Detention limits and the green card hold",
+     "url": "https://immigration-analytics.com/2026/12/19/somali-refugees-detention-green-card-hold/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Congresso dos EUA"
+   ],
+   "historia": "ice-prisoes-cidadaos",
+   "titulo": "ICE prendeu 6.835 cidadãos americanos em cerca de 18 meses, diz carta do governo a deputados",
+   "texto": "O site da agência mostrava só seis prisões no ano fiscal de 2026. O total pode incluir crimes sem relação com imigração, e o ICE não esclareceu. Democratas, que assumem a maioria em janeiro, prometem intimações.",
+   "fontes": [
+    {
+     "titulo": "Roll Call: ICE arrests prompt Hill concerns and promise of probes",
+     "url": "https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Anthropic"
+   ],
+   "historia": "anthropic-restricao-pesquisa-ia",
+   "titulo": "Anthropic vai impedir que seu próximo modelo ajude a criar outros modelos de IA, e críticos veem manobra contra rivais",
+   "texto": "O bloqueio atinge a pesquisa de pré-treino, etapa inicial da construção desses sistemas, e não vale para os modelos internos da empresa. A Anthropic diz querer evitar avanços que escapem ao controle e defende leis iguais para todos. Tim Sweeney, da Epic Games, disse que isso 'não é de forma alguma' uma medida de segurança.",
+   "fontes": [
+    {
+     "titulo": "TechCrunch: Is Anthropic restricting AI research for safety or to 'kneecap' competitors?",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+     "titulo": "Anthropic: Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Economia",
+   "temas": [
+    "Economia dos EUA",
+    "Juros"
+   ],
+   "historia": "mercados-semana-dezembro",
+   "titulo": "Juro de 10 anos dos EUA encosta em 5% mesmo com a bolsa em alta",
+   "texto": "A taxa foi de 4,88% para 4,98% em uma semana, após a alta do Fed no dia 9, e encarece o crédito no mundo todo. O financiamento imobiliário de 30 anos está em 7,15%. Na quarta (23) sai o PIB americano revisado do terceiro trimestre, com previsão de 4,3%.",
+   "fontes": [
+    {
+     "titulo": "The Company Chronicle: Weekend brief, December 19",
+     "url": "https://thecompanychronicle.com/story/weekend-brief-december-19-2026"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "mercado-da-bola-2027",
+   "titulo": "Palmeiras acerta a compra do atacante Lucas Barbosa, do Bragantino, por R$ 45 milhões",
+   "texto": "O valor é por 80% dos direitos do jogador de 25 anos, esperado para a temporada de 2027. O Atlético-MG encerrou as conversas com Rodrigo Caetano, ex-dirigente da CBF. A janela brasileira abre em 4 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "Lance!: Mercado da bola, sábado (19/12)",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-deste-sabado-19-12.html"
+    },
+    {
+     "titulo": "O Tempo: principais movimentações deste sábado",
+     "url": "https://www.otempo.com.br/sports/futebol-nacional/2026/12/19/mercado-da-bola-saiba-as-principais-movimentacoes-deste-sabado-1912"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol internacional",
+    "Premier League"
+   ],
+   "historia": "premier-league-2026-27",
+   "titulo": "Líder Arsenal recebe hoje um Manchester United ameaçado de rebaixamento",
+   "texto": "O jogo é às 11h30 de Nova York (13h30 de Brasília). O United está em 19º, dentro da zona de queda. Uma vitória mantém o Arsenal à frente do Manchester City.",
+   "fontes": [
+    {
+     "titulo": "Dawan Africa: Leaders Arsenal host struggling Manchester United",
+     "url": "https://www.dawan.africa/news/leaders-arsenal-host-struggling-manchester-united-at-emirates"
+    },
+    {
+     "titulo": "ESPN: Arsenal x Manchester United",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Bilheteria"
+   ],
+   "historia": "bilheteria-2026",
+   "titulo": "'Vingadores: Doutor Destino' faz US$ 180 milhões na sexta, o maior dia da história das bilheterias dos EUA",
+   "texto": "O recorde anterior era do último 'Homem-Aranha', com US$ 169,8 milhões. A projeção para o fim de semana passa de US$ 380 milhões, e a de 'Duna: Parte Três' é de cerca de US$ 84 milhões. Os números finais saem amanhã.",
+   "fontes": [
+    {
+     "titulo": "The Numbers: Doomsday sets an opening-day record",
+     "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde pública",
+    "Vacinas"
+   ],
+   "historia": "sarampo-eua-2026",
+   "titulo": "Mortes por sarampo nos EUA sobem de 17 para 22 em uma semana",
+   "texto": "O CDC conta 9.210 casos no ano até 17 de dezembro, o pior surto em cerca de 35 anos. A Pensilvânia tem 11 das mortes, e Nova York, duas. Em 97% dos casos, a pessoa não era vacinada ou não tinha situação conhecida.",
+   "fontes": [
+    {
+     "titulo": "Reuters/KELO: US CDC reports 22 measles deaths in 2026",
+     "url": "https://kelo.com/2026/12/18/us-cdc-reports-22-measles-deaths-in-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "Oceanos"
+   ],
+   "historia": "circulacao-atlantico",
+   "titulo": "Cientistas acham um 'atalho' no fundo do Atlântico que leva água da Antártida para cima",
+   "texto": "A água sobe mais de 2 mil metros perto de uma falha submarina chamada Rio de Janeiro, entre o Brasil e Angola. O estudo, na Nature, ajuda a entender como o oceano guarda calor e carbono por longos períodos, peça importante nas previsões do clima.",
+   "fontes": [
+    {
+     "titulo": "ECO Magazine: Antarctic water 'chimney' rising in the Atlantic",
+     "url": "https://ecomagazine.com/news/research/scientists-discover-antarctic-water-chimney-rising-in-the-atlantic-ocean"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Missões de paz",
+    "RD Congo"
+   ],
+   "historia": "monusco-mandato-2027",
+   "titulo": "Conselho de Segurança renova por um ano a missão de paz no Congo e permite a volta ao Kivu do Sul",
+   "texto": "A votação de sexta foi unânime. A Monusco terá como prioridades proteger civis e verificar o cessar-fogo. China e Rússia votaram a favor, mas com ressalvas a ampliar a missão antes de uma trégua efetiva. Contrasta com o Líbano, onde a missão da ONU será encerrada.",
+   "fontes": [
+    {
+     "titulo": "Xtrafrica: UN renews MONUSCO mandate, allows conditional return to South Kivu",
+     "url": "https://www.xtrafrica.com/news/drc-un-monusco-mandate-renewal-resolution-2845"
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Saúde",
+    "Aborto"
+   ],
+   "historia": "ny-leis-saude-2026",
+   "titulo": "Hochul sanciona leis que protegem quem receita a pílula abortiva e quem aplica vacinas em Nova York",
+   "texto": "A primeira livra médicos, farmacêuticos e pacientes de punição criminal no estado mesmo que a regra federal mude; o governo Trump revisa a segurança da mifepristona. A segunda protege de processos quem aplica vacinas recomendadas.",
+   "fontes": [
+    {
+     "titulo": "Governo de NY: Governor Hochul signs legislation protecting access to abortion care",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-protecting-access-abortion-care"
+    },
+    {
+     "titulo": "News 12: New law protects providers who administer vaccines",
+     "url": "https://bronx.news12.com/2026/12/18/gov-kathy-hochul-signs-new-york-law-protecting-health-care-providers-who-administer-vaccines/2A0ZLIpDWg2X9QPJ14LeqX"
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Clima",
+    "Viagens"
+   ],
+   "historia": "tempestade-natal-2026",
+   "titulo": "Tempestade pode atrapalhar voos em Nova York na quarta (23), dois dias antes do Natal",
+   "texto": "A previsão é de chuva forte e vento no Nordeste do país, com calor perto do recorde na quarta e na quinta. São esperados mais de 49 mil voos por dia nos EUA na terça e na quarta. Ainda há incerteza sobre o horário e a intensidade.",
+   "fontes": [
+    {
+     "titulo": "AP/NY1: A massive storm threatens travel ahead of Christmas",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/19/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "O que acontece quando a ONU fica sem secretário-geral",
+  "texto": "O mandato de António Guterres acaba no dia 31, e 11 sondagens não definiram um sucessor. Amanhã (21), o Conselho de Segurança deve formalizar o nome de uma interina, com a guianense Catherine Pollard como favorita; a decisão final é da Assembleia Geral. A Carta da ONU não diz o que fazer com o cargo vago, então valem os precedentes. Em 1950, em plena Guerra Fria, a Assembleia prorrogou o mandato de Trygve Lie. Em 1961, depois da morte de Dag Hammarskjöld, U Thant assumiu como interino e acabou confirmado. O nó é o veto: na última sondagem, a costa-riquenha Rebeca Grynspan teve dez votos, mas dois membros permanentes foram contra. Um interino mantém a máquina funcionando, mas tende a ter pouca força para lançar iniciativas ou mediar crises. Em janeiro, cinco novos países entram no Conselho, o que pode mudar as contas, mas não o poder de veto.",
+  "fontes": [
+   {
+    "titulo": "Al Jazeera: UN set for caretaker leader. Here's what we know",
+    "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm nota ou destaque hoje. Pelas suas avaliações, os destaques puxaram para imigração e IA. Seu pedido sobre a Anthropic já foi atendido em edição anterior, e a eleição brasileira que você segue terminou em 25/10. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, empresa que é assunto de uma nota de Tecnologia. A regra do advance parole foi confirmada em resumos de escritórios e sites especializados, não no texto original do USCIS; nada aqui substitui um advogado. Avisos: o número de policiais feridos em Tel Aviv varia entre os veículos (usei 29, da AP e da Al Jazeera). Os 14 navios vêm do Washington Post, lido por meio da Iran International. A nota sobre Trump e Blanche vem da CNN, lida por meio do IBTimes. A comparação entre a lei brasileira e a europeia é análise do jornal. Algumas notícias são de sexta (18), mas não tinham saído aqui. NPR, Washington Post, CNN, France 24 e Gothamist não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-20T11:58:05Z"
+}
