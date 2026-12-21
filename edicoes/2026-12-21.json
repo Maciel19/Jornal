@@ -1,0 +1,442 @@
+{
+ "data": "2026-12-21",
+ "manchete": "Lei de Defesa dos EUA cai no Senado pela primeira vez em 65 anos por causa da guerra com o Irã; Senado aprova controle de chips de IA após escândalo da Nvidia, e tiroteio após ato do Hezbollah mata um em Beirute",
+ "abertura": "Na última madrugada antes do recesso, o Senado americano deixou para o novo Congresso, de maioria democrata, a lei anual de Defesa e aprovou um pacote para limitar a ida de chips de IA à China. No Oriente Médio, o Líbano vive a maior tensão interna em anos por causa das armas do Hezbollah, e Israel leva amanhã seu novo premiê a Trump.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "Chefe da OMS visita o epicentro e pede trégua de seis meses: 'precisamos de paz para parar o ebola'",
+   "texto": "Tedros Adhanom passou por Kinshasa, Bunia e Rwampara (Ituri) e Beni e Mabalako (Kivu do Norte). Até 18 de dezembro eram 13.566 casos confirmados e 6.800 mortes, além de 138 ataques a serviços de saúde desde maio. Ele renovou ao Conselho de Segurança o pedido de tréguas humanitárias de pelo menos seis meses e de corredores seguros; um quinto centro do teste da vacina Tumaini abriu em Rwampara.",
+   "fontes": [
+    {
+     "titulo": "OMS: WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+     "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
+    },
+    {
+     "titulo": "UN News: 'We need peace to stop Ebola'",
+     "url": "https://news.un.org/en/news"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Política internacional e geopolítica",
+    "Congresso",
+    "Irã"
+   ],
+   "historia": "ndaa-2027",
+   "titulo": "Lei anual de Defesa fracassa no Senado pela primeira vez em 65 anos, travada pela guerra com o Irã",
+   "oque": "Na madrugada de domingo (20), o Senado teve 56 votos a 42 para avançar a NDAA de 2027, abaixo dos 60 necessários para vencer a obstrução. A Câmara já tinha rejeitado sua versão na quarta (17). O texto, de cerca de US$ 1 trilhão a US$ 1,15 trilhão, previa aumento do soldo, compras de munição e até US$ 750 milhões para a Iniciativa de Assistência à Segurança da Ucrânia.",
+   "contexto": "A NDAA define a política e os limites de gasto do Pentágono e passa todo ano desde 1961; o dinheiro em si vem em outra lei, a de orçamento. O impasse é a guerra com o Irã, iniciada em fevereiro: democratas queriam incluir limites às operações ofensivas, e republicanos recusaram. Jack Reed, principal democrata da Comissão das Forças Armadas, votou a favor de avançar, mas cobrou votar uma emenda pelo fim da ofensiva. Pela lente de RI, é o Congresso usando o orçamento militar para disputar com o presidente o poder de fazer guerra, algo que a Lei de Poderes de Guerra de 1973 não resolveu.",
+   "lados": "Republicanos acusam os democratas de abandonar um compromisso bipartidário de 65 anos; Roger Wicker disse que 'alguns colegas decidiram que não há pressa'. Democratas dizem que não aprovam a lei sem tocar na guerra; Bernie Sanders disse que não vota 'um projeto de 3.000 páginas que aumenta o gasto militar em 30%'. Trump disse que só assina 'se disser algo bom'. Um assessor de Zelensky disse que a mudança de Congresso dobra as chances de mais apoio à Ucrânia.",
+   "proximo": "O Senado não tem mais sessões neste ano. O novo Congresso, com democratas no controle das duas Casas, toma posse em 3 de janeiro e deve escrever outra versão. Observe se ela trará limites à guerra no Irã e o que acontece com o aumento do soldo e com a ajuda à Ucrânia até lá.",
+   "fontes": [
+    {
+     "titulo": "Kyiv Independent: US Senate fails to pass national defense bill, stalling Ukraine funding",
+     "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding"
+    },
+    {
+     "titulo": "ABC45 (Sinclair): Defense bill fails in Senate for first time in 65 years",
+     "url": "https://abc45.com/news/nation-world/defense-bill-fails-in-senate-for-first-time-in-65-years"
+    },
+    {
+     "titulo": "Legis1: Senate Fails to Advance NDAA as Parties Split Over Blame",
+     "url": "https://legis1.com/news/ndaa-vote-senate-fails-to-advance-as-parties"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Política internacional e geopolítica",
+    "EUA",
+    "China"
+   ],
+   "historia": "controle-exportacao-chips",
+   "titulo": "Senado aprova por unanimidade pacote contra o desvio de chips de IA para a China; Câmara pode votar hoje",
+   "oque": "Na madrugada de domingo, o Senado aprovou sem objeções a Lei de Modernização do Controle de Exportações (S. 6088). Ela junta três propostas: o AI Overwatch Act, que dá ao Congresso mais voz sobre quais chips podem ser vendidos à China; o Chip Security Act, que exige verificação de localização nos chips exportados; e o MATCH Act, que estende controles a fabricantes estrangeiros de máquinas de chips que seguem vendendo à China. Também inclui o controle do acesso remoto a tecnologia restrita.",
+   "contexto": "O pacote nasce do escândalo da Nvidia. Jensen Huang deixou o cargo de CEO em 12 de novembro após a revelação de casos extraconjugais, um deles com uma ex-executiva da Megaspeed, empresa de Singapura investigada por suposto contrabando de chips para a China, e voltou 11 dias depois. Em 3 de dezembro, ele admitiu no Senado que computadores com chips da Nvidia chegaram à China por contrabando, mas negou violação consciente; a Megaspeed nega irregularidades. A ideia era pôr as regras na lei de Defesa, que fracassou, e por isso elas foram votadas à parte.",
+   "lados": "Democratas e republicanos apoiam: Elizabeth Warren falou em 'passo crítico', e Pete Ricketts, em conter a 'China comunista'. Chuck Schumer disse que o alvo é sobretudo a Nvidia, e Ruben Gallego acusou o secretário de Comércio, Howard Lutnick, de não fiscalizar direito; Lutnick disse dias antes que 'contrabando acontece'. Fora dos EUA, o premiê holandês, Rob Jetten, chamou o MATCH Act de 'desproporcional' e 'inaceitável', porque atingiria a ASML.",
+   "proximo": "A Câmara deve votar nesta segunda (21) em rito rápido, que exige dois terços; não está claro se votará o texto do Senado ou versões próprias. Se passar, vai à sanção de Trump. Observe a reação da Holanda e do Japão, sedes de fabricantes de equipamentos, e da China.",
+   "fontes": [
+    {
+     "titulo": "SiliconANGLE: Senate passes AI chip export control package after hearings on Nvidia chip smuggling",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    },
+    {
+     "titulo": "Al Jazeera: US Senate passes chip export controls amid Nvidia scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Líbano",
+    "Oriente Médio"
+   ],
+   "historia": "libano-hezbollah-desarmamento",
+   "titulo": "Maior ato do Hezbollah contra o governo libanês termina com tiros e um morto em Beirute",
+   "oque": "No domingo (20), milhares de apoiadores do Hezbollah protestaram perto da sede do governo, em Beirute. Na dispersão, tiros no bairro de Cola mataram um homem; a Cruz Vermelha fala em 23 feridos. O Exército prendeu o suspeito, e o premiê Nawaf Salam pediu investigação rápida. Os números variam: a Reuters chegou a citar dois mortos e depois corrigiu.",
+   "contexto": "Em março, quando o Hezbollah disparou contra Israel em apoio ao Irã, o governo libanês proibiu as atividades militares do grupo e exigiu a entrega das armas ao Estado. Em outubro, um caminhão com cerca de 780 kg de explosivos foi apreendido em Dahr al-Baidar; o Hezbollah admitiu que a carga ia contra forças israelenses no sul. Em 1º de dezembro, o governo mandou o caso ao Conselho Judicial, a corte para crimes contra o Estado, e desde então há protestos quase diários. É o teste mais sério do Estado libanês contra o grupo armado mais forte do país.",
+   "lados": "O líder do Hezbollah, Naim Qassem, diz que o governo age sob pressão dos EUA e de Israel, promete protestos 'sem limite' e pediu a expulsão do embaixador americano, Michel Issa. A Presidência rejeita as acusações de 'traição' e diz que as decisões não miram nenhuma seita. O aliado xiita Amal não aderiu aos atos, e o cristão Samir Geagea diz que o desarmamento é 'questão de tempo'.",
+   "proximo": "O presidente Joseph Aoun já disse que não há volta no envio do caso ao Conselho Judicial. Observe se os protestos continuam, se o Amal muda de posição e como isso pesa na saída dos capacetes azuis da Unifil, cuja fase final o Conselho de Segurança aprovou na semana passada.",
+   "fontes": [
+    {
+     "titulo": "Asharq Al-Awsat: Two Killed After Hezbollah Stages Largest Anti-Government Rally Yet in Beirut",
+     "url": "https://english.aawsat.com/arab-world/5354756-two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut"
+    },
+    {
+     "titulo": "N Globe News: Gunfire after Hezbollah's biggest Beirut rally kills one",
+     "url": "https://nglobenews.com/en/article/lebanon-beirut-hezbollah-rally-shooting-one-killed-23-injured-2026-12-20"
+    },
+    {
+     "titulo": "Wikipedia: 2026 Lebanese protests",
+     "url": "https://en.wikipedia.org/wiki/2026_Lebanese_protests"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia"
+   ],
+   "historia": "guerra-ucrania",
+   "titulo": "Ucrânia ataca de novo a ponte da Crimeia, e Rússia mata quatro em Zaporíjia a três dias da trégua",
+   "texto": "Segundo o governo instalado pela Rússia na Crimeia, mais de 200 drones e mísseis miraram a ponte de Kerch no domingo, e o tráfego foi suspenso; desde novembro só trens cruzam. Zelensky disse que ataques russos mataram 4 e feriram 65 em Zaporíjia. As tréguas acertadas com mediação dos EUA valem de 24 a 26 de dezembro e de 6 a 8 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Israel",
+    "EUA"
+   ],
+   "historia": "israel-governo-eisenkot",
+   "titulo": "Eisenkot encontra Trump amanhã na Flórida para refazer a confiança depois da era Netanyahu",
+   "texto": "É o primeiro encontro de Trump com um premiê israelense que não seja Netanyahu. Na pauta: Irã, o plano de 20 pontos para Gaza, zonas-tampão no Líbano e na Síria e uma possível normalização com a Arábia Saudita. 'Não vou fazer promessas que não posso cumprir', disse Eisenkot, segundo o Axios.",
+   "fontes": [
+    {
+     "titulo": "The National: Eisenkot seeks to rebuild Trump trust as Netanyahu rallies against government",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/eisenkot-seeks-to-rebuild-trump-trust-as-netanyahu-rallies-against-government/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "Energia"
+   ],
+   "historia": "guerra-ira-2026",
+   "titulo": "Irã diz que mais dois petroleiros bateram em minas em Ormuz e admite o peso das sanções",
+   "texto": "Forças iranianas disseram que dois petroleiros atingiram minas e pegaram fogo no domingo; a autoria das minas não foi esclarecida. O chanceler Abbas Araghchi reconheceu sanções 'duras', mas disse que 'ninguém no Irã vai se ajoelhar'.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Iran war live, 21 Dec",
+     "url": "https://aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Política internacional e geopolítica",
+    "América do Sul"
+   ],
+   "historia": "lula-politica-externa",
+   "titulo": "Lula critica quem 'lambe botas' de outro presidente e defende um bloco sul-americano",
+   "texto": "Em live com André Janones no domingo, Lula criticou o 'Escudo das Américas', coalizão contra cartéis liderada pelos EUA com mais de dez países latino-americanos, e citou Trump. Defendeu um bloco forte para negociar 'com outros blocos, como o asiático e o europeu'.",
+   "fontes": [
+    {
+     "titulo": "Agência Brasil: Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Tecnologia e IA",
+    "Brasil e eleição",
+    "Regulação"
+   ],
+   "historia": "marco-legal-ia-brasil",
+   "titulo": "Câmara tenta votar hoje o marco legal da IA, e o Senado pode concluir no mesmo dia",
+   "texto": "O parecer de Aguinaldo Ribeiro (PP-PB) prevê multas de até 2% do faturamento global, rótulo para conteúdo gerado por IA e pagamento a autores cujas obras treinam os sistemas, o ponto mais disputado. Como muda o texto, volta ao Senado; o acordo prevê votação lá também nesta segunda, último dia antes do recesso.",
+   "fontes": [
+    {
+     "titulo": "O Tempo: Câmara deve votar marco legal da inteligência artificial nesta segunda-feira (21/12)",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/21/camara-deve-votar-marco-legal-da-inteligencia-artificial-nesta-segunda-feira-21-12"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso"
+   ],
+   "historia": "senado-nomeacoes-trump",
+   "titulo": "Republicanos de saída se juntam a democratas e derrubam dois indicados de Trump",
+   "texto": "O Senado rejeitou Christopher Mufarrige para a FTC, por 51 a 47, e Nate Morris para embaixador na Colômbia, por 54 a 44; Collins, Ernst, Tillis e outros votaram contra. No mesmo dia, confirmou 103 nomes num só pacote, entre eles Brian Johnson para o órgão de defesa do consumidor financeiro (CFPB), antes de os democratas assumirem a maioria em janeiro.",
+   "fontes": [
+    {
+     "titulo": "Yahoo/HuffPost: Trump's FTC and Colombia Ambassador Picks Rejected",
+     "url": "https://ca.style.yahoo.com/trumps-ftc-colombia-ambassador-picks-214022134.html"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Refugiados"
+   ],
+   "historia": "refugiados-somalis",
+   "titulo": "ICE pede ao USCIS a lista de somalis e se prepara para prisões em todo o país",
+   "texto": "Segundo a CBS, o pedido veio no fim de semana, após a decisão de Rubio de declarar refugiados somalis um risco à política externa. O alvo são cerca de 4.400 refugiados sem green card e cerca de 1.000 pessoas que perderam o TPS; a maioria dos somalis nos EUA, com green card ou cidadania, não é afetada. Grupos de refugiados prometem ir à Justiça.",
+   "fontes": [
+    {
+     "titulo": "CBS News: ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+     "url": "https://cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Texas"
+   ],
+   "historia": "ice-texas",
+   "titulo": "ICE planeja ofensiva de Natal no Texas antes de democratas assumirem o estado",
+   "texto": "Segundo a Reuters, Houston é o foco, e Austin e San Antonio vêm depois; a governadora eleita, Gina Hinojosa, promete limitar a cooperação com o ICE. Dados do Deportation Data Project mostram que, na região de Houston, as prisões de pessoas sem condenação nem acusação pendente subiram 138% de janeiro a agosto, enquanto as de condenados caíram 17%.",
+   "fontes": [
+    {
+     "titulo": "Reuters via The Star: ICE plans Christmas crackdown in Texas before Democrats take office",
+     "url": "https://www.thestar.com.my/news/world/2026/12/18/exclusive-ice-plans-christmas-crackdown-in-texas-before-democrats-take-office"
+    },
+    {
+     "titulo": "KPRC Click2Houston: ICE reportedly planning Houston enforcement surge",
+     "url": "https://www.click2houston.com/news/local/2026/12/21/ice-reportedly-planning-houston-enforcement-surge-as-arrests-of-people-with-no-criminal-history-more-than-double/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Economia",
+   "temas": [
+    "Brasil",
+    "Inflação",
+    "Juros"
+   ],
+   "historia": "focus-bc",
+   "titulo": "Focus sobe a inflação de 2027 para 5,38% e corta o PIB do ano que vem para 0,6%",
+   "texto": "No boletim mais recente, o mercado manteve o IPCA de 2026 em 5,20%, reduziu a Selic do fim de 2027 de 13% para 12,75% e elevou o dólar de fim de ano para R$ 5,68. Os números mostram inflação acima da meta e crescimento fraco no primeiro ano do novo mandato.",
+   "fontes": [
+    {
+     "titulo": "Tribuna do Sertão: Focus eleva projeção de inflação de 2027 para 5,38% e reduz previsão do PIB",
+     "url": "https://www.tribunadosertao.com.br/economia/2026/12/21/1050024-focus-eleva-projecao-de-inflacao-de-2027-para-538-e-reduz-previsao-do-pib"
+    },
+    {
+     "titulo": "Exame: Focus eleva previsão para o dólar a R$ 5,68 em dezembro",
+     "url": "https://exame.com/economia/focus-dolar-568-dezembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Economia",
+   "temas": [
+    "EUA",
+    "Mercados",
+    "Inflação"
+   ],
+   "historia": "mercados-eua",
+   "titulo": "Semana curta nos EUA tem inflação PCE na quarta e bolsa fechada no Natal",
+   "texto": "Os futuros do S&P 500 subiam 0,4% no início da manhã, e o Brent caía para cerca de US$ 89,50 o barril. O índice de preços PCE de novembro, que o Fed acompanha, sai na quarta (24); as bolsas fecham na sexta (25).",
+   "fontes": [
+    {
+     "titulo": "TipRanks: Stock Market Today, Dec. 21",
+     "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol",
+    "Premier League"
+   ],
+   "historia": "premier-league-2026-27",
+   "titulo": "Arsenal vence o Manchester United por 3 a 2 e deixa o rival na lanterna",
+   "texto": "Tzolis, Hincapié e Havertz marcaram; Bruno Fernandes fez os dois do United. O Arsenal volta a abrir seis pontos sobre o Manchester City, e o United fica em último, dois pontos atrás do Fulham.",
+   "fontes": [
+    {
+     "titulo": "Modern Ghana: Leaders Arsenal hang on to win and leave Manchester United bottom",
+     "url": "https://www.modernghana.com/sports/1555384/pl-leaders-arsenal-hang-on-to-win-and-leave-manch.html"
+    },
+    {
+     "titulo": "ESPN: Arsenal 3-2 Man Utd (20 Dec, 2026)",
+     "url": "https://global.espn.com/football/match/_/gameId/401879204/manchester-united-arsenal"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "mercado-da-bola-2027",
+   "titulo": "Grêmio anuncia Bruno Rodrigues, ex-Cruzeiro, e Inter segue travado por dívida de mais de R$ 1 bilhão",
+   "texto": "O atacante de 29 anos assinou até dezembro de 2029, e o Palmeiras apresentou Lucas Barbosa. A janela de transferências no Brasil abre em 4 de janeiro e vai até 2 de março.",
+   "fontes": [
+    {
+     "titulo": "Lance: Mercado da bola, principais movimentações deste domingo (20/12)",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-deste-domingo-20-12.html"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Esportes",
+   "temas": [
+    "Política e história dos EUA",
+    "Esporte universitário"
+   ],
+   "historia": "protect-college-sports-act",
+   "titulo": "Congresso aprova lei que muda as regras do esporte universitário dos EUA",
+   "texto": "O Senado aprovou por 71 a 27 o Protect College Sports Act, que limita a US$ 48 milhões o gasto com atletas na Divisão I, permite uma só transferência sem punição, dá isenção antitruste para vender direitos de TV em conjunto e limita a 20% os estrangeiros por elenco. Sindicatos de atletas criticam; o texto vai à sanção de Trump.",
+   "fontes": [
+    {
+     "titulo": "Front Office Sports: Senate Passes Protect College Sports Act, Sending Bill to Trump",
+     "url": "https://frontofficesports.com/article/senate-passes-protect-college-sports-act-sending-bill-to-trump/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Bilheteria"
+   ],
+   "historia": "bilheteria-dezembro-2026",
+   "titulo": "'Vingadores: Doutor Destino' e 'Duna: Parte Três' fazem o maior fim de semana da história do cinema nos EUA",
+   "texto": "Doutor Destino estreou com US$ 365 milhões nos EUA e Canadá e US$ 975 milhões no mundo, segundo estimativas; Duna fez US$ 78 milhões. Juntos, os filmes levaram o fim de semana a US$ 465 milhões, e 2026 deve passar de US$ 10 bilhões, o primeiro ano assim desde a pandemia.",
+   "fontes": [
+    {
+     "titulo": "Spokesman-Review (AP): 'Avengers: Doomsday' and 'Dune: Part Three' combine for biggest domestic opening weekend ever",
+     "url": "https://www.spokesman.com/stories/2026/dec/20/avengers-doomsday-and-dune-part-three-combine-for-/"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "Groenlândia"
+   ],
+   "historia": "groenlandia-camp-century",
+   "titulo": "Sedimento de base secreta da Guerra Fria mostra Groenlândia sem gelo e 4,7 °C mais quente há 416 mil anos",
+   "texto": "O estudo da Universidade de Buffalo, no Climate of the Past, analisou solo retirado nos anos 1960 sob a base americana de Camp Century. O gelo recuou mais de 95 km na região, e os autores sugerem que a duração de um período quente pesa tanto quanto sua intensidade para o derretimento.",
+   "fontes": [
+    {
+     "titulo": "ScienceDaily: A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland's ice",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "ONU",
+    "Secretário-geral"
+   ],
+   "historia": "onu-secretario-geral-2026",
+   "titulo": "Conselho de Segurança tenta de novo hoje escolher um chefe interino para a ONU",
+   "texto": "Depois de 11 votações sem consenso sobre o sucessor de Guterres, que sai em 31 de dezembro, o Conselho não fechou na sexta o nome da guianense Catherine Pollard como interina e marcou nova reunião para esta segunda. Os membros precisavam consultar seus governos antes.",
+   "fontes": [
+    {
+     "titulo": "MercoPress: Stories for December 21st 2026",
+     "url": "https://en.mercopress.com/2026/12/21"
+    },
+    {
+     "titulo": "NV (Reuters): UN Security Council fails to pick Guterres successor, may name Catherine Pollard interim chief",
+     "url": "https://english.nv.ua/nation/un-security-council-fails-to-pick-guterres-successor-may-name-catherine-pollard-interim-chief-50669534.html"
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova Jersey",
+    "Educação"
+   ],
+   "historia": "nj-credito-bolsas-escolares",
+   "titulo": "Sherrill vai aderir ao crédito fiscal de Trump para bolsas em escolas privadas",
+   "texto": "Nova Jersey deve ser o sexto estado de governo democrata a aderir, como Nova York; o anúncio é esperado hoje, e o prazo vence em 1º de janeiro. O programa dá crédito de até US$ 1.700 por ano a quem doar para bolsas escolares; sindicatos de professores criticam, e defensores dizem que amplia a escolha sem gasto estadual.",
+   "fontes": [
+    {
+     "titulo": "New Jersey Globe: Sherrill will opt New Jersey into Trump's federal education scholarship program",
+     "url": "https://newjerseyglobe.com/governor/sherrill-will-opt-new-jersey-into-trumps-federal-education-scholarship-program/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "A Lei de Poderes de Guerra: a disputa de 1973 por trás da queda da lei de Defesa",
+  "texto": "A Constituição dos EUA dá ao Congresso o poder de declarar guerra e ao presidente o comando das Forças Armadas. Depois do bombardeio secreto do Camboja, o Congresso aprovou em 1973, por cima do veto de Nixon, a Lei de Poderes de Guerra: o presidente deve notificar o Congresso, e as hostilidades sem autorização devem acabar em 60 dias, com mais 30 para a retirada. Na prática, presidentes dos dois partidos (Reagan em Granada, Clinton em Kosovo) contornaram a lei. Na guerra com o Irã, iniciada em 28 de fevereiro, o governo Trump disse em maio que as hostilidades tinham 'terminado' com o cessar-fogo de abril, o que parou o relógio dos 60 dias, leitura contestada por senadores como Tim Kaine. Sem conseguir impor limites por essa via, os democratas usaram a lei anual de Defesa como alavanca.",
+  "fontes": [
+   {
+    "titulo": "Military Times: A history of the War Powers Resolution and what it means for the Iran war",
+    "url": "https://www.militarytimes.com/veterans/military-history/2026/05/01/a-history-of-the-war-powers-resolution-and-what-it-means-for-the-iran-war/"
+   },
+   {
+    "titulo": "CBS News: Trump tells Congress 'hostilities' with Iran have 'terminated'",
+    "url": "https://www.cbsnews.com/amp/news/trump-iran-war-powers-act-hostilities-terminated/"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm destaque ou nota hoje. Pelas suas avaliações, os destaques ficaram com política dos EUA, IA e geopolítica; imigração entrou em duas notas. Seu pedido sobre a Anthropic já foi atendido em edição anterior, e a eleição brasileira que você segue terminou em 25/10. Avisos: o número de mortos e feridos em Beirute ainda não está consolidado. A autoria das minas em Ormuz não foi esclarecida, e a informação vem do Irã. A ofensiva do ICE no Texas e o pedido de lista de somalis vêm de fontes anônimas ouvidas por Reuters e CBS. As notícias do escândalo da Nvidia vêm de SiliconANGLE e Al Jazeera, e as acusações contra a Megaspeed estão sob investigação. A data exata do Boletim Focus citado não ficou clara nas fontes; os números são do boletim mais recente. A leitura de RI sobre a NDAA é análise do jornal. CNBC, Washington Post, US News, France 24 e Gothamist não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-21T12:04:30Z"
+}
