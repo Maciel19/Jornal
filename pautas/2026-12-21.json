@@ -1,0 +1,365 @@
+{
+ "semana": "2026-12-21",
+ "geradoEm": "2026-12-21T11:46:24+00:00",
+ "topicos": [
+  {
+   "id": "p1",
+   "titulo": "Cuba na mira: o que se sabe do plano do Pentágono e das novas sanções de Trump",
+   "secao": "Mundo",
+   "gancho": "Na mesma semana, o Pentágono revisou planos para uma possível operação em Cuba, os EUA anunciaram nova rodada de sanções e o governo cubano admitiu que a economia vai encolher 12% em 2026. É a história mais quente da América Latina e mexe com a diplomacia brasileira.",
+   "slides": [
+    {
+     "titulo": "Cuba na mira dos EUA",
+     "texto": "O Pentágono revisou planos para uma possível operação militar em Cuba. Washington diz que nada é iminente, mas a pressão sobre Havana nunca foi tão alta desde a queda de Maduro."
+    },
+    {
+     "titulo": "A reunião no Pentágono",
+     "texto": "Segundo a CNN e a ABC, a reunião teve o chefe do Comando Sul e o comandante das operações especiais. O foco seriam forças especiais, sem data nem objetivo definidos. Mais tropas devem treinar em Guantánamo."
+    },
+    {
+     "titulo": "Como chegamos aqui",
+     "texto": "Em 3 de janeiro, os EUA tiraram Maduro do poder e cortaram o petróleo venezuelano que abastecia Cuba. Depois vieram tarifas a quem vendesse combustível à ilha e bloqueio a petroleiros."
+    },
+    {
+     "titulo": "Os números da crise",
+     "texto": "O governo cubano prevê queda de 12% do PIB em 2026, pior que na pandemia (10,9%), e inflação acima de 34%. Só 30% dos turistas esperados chegaram, e 73% dos hotéis fecharam."
+    },
+    {
+     "titulo": "Sanções e pressão política",
+     "texto": "A nova rodada atinge 11 empresas e cinco pessoas, incluindo um banco no Reino Unido controlado pelo banco central cubano. Segundo o NYT, Washington pressionou a cúpula cubana a aceitar o exílio."
+    },
+    {
+     "titulo": "O que cada lado diz",
+     "texto": "Trump diz que algo 'muito dramático e positivo' acontecerá em Cuba em até dois anos. Díaz-Canel promete 'inferno na Terra' a quem atacar, mas diz aceitar diálogo respeitoso."
+    },
+    {
+     "titulo": "O que observar",
+     "texto": "Os exercícios em Guantánamo nas próximas semanas, novas sanções e se as conversas diplomáticas, que esfriaram, voltam a andar. Brasil, México e Espanha já pediram respeito ao direito internacional."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: ABC News, CNN, Euronews/AFP, New York Times, Jamaica Observer, Gazeta do Povo. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Cuba virou o próximo foco da pressão de Trump na América Latina. Nesta semana, a cúpula do Pentágono revisou opções para uma possível operação na ilha, com foco em forças especiais, e o governo americano anunciou sanções contra 11 empresas e cinco pessoas ligadas a Havana. Autoridades dizem que não há ação iminente. Do outro lado, a economia cubana deve encolher 12% em 2026, mais do que na pandemia, depois que o petróleo venezuelano deixou de chegar. Díaz-Canel promete resistência, mas diz aceitar conversar. No carrossel, explicamos como a crise chegou a esse ponto e o que acompanhar nas próximas semanas. Na sua avaliação, a pressão dos EUA aproxima ou afasta uma saída negociada para Cuba?",
+   "hashtags": [
+    "#Cuba",
+    "#EstadosUnidos",
+    "#Trump",
+    "#AmericaLatina",
+    "#Geopolitica",
+    "#Sancoes",
+    "#RelacoesInternacionais"
+   ],
+   "visual": "Capa com mapa do Caribe destacando Cuba, Flórida e a base de Guantánamo (mapa de domínio público, por exemplo do Wikimedia Commons). Slide de números com gráfico simples de barras: queda do PIB em 2020 (-10,9%) e 2026 (-12%). Foto oficial do Departamento de Defesa (DVIDS, domínio público) de Guantánamo, com crédito.",
+   "fontes": [
+    {
+     "titulo": "ABC News: Pentagon ramps up military planning for potential operation targeting Cuba",
+     "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930"
+    },
+    {
+     "titulo": "Euronews: La economía cubana se hunde un 12% ante la creciente presión de EE.UU.",
+     "url": "https://es.euronews.com/2026/12/18/la-economia-cubana-se-hunde-un-12-ante-la-creciente-presion-de-estados-unidos"
+    },
+    {
+     "titulo": "Jamaica Observer: Cuba leader vows 'hell on Earth' if attacked",
+     "url": "https://www.jamaicaobserver.com/2026/12/19/cuba-leader-vows-hell-earth-attacked-trump-threat/"
+    },
+    {
+     "titulo": "Wikipedia: 2026 Cuban crisis (cronologia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+    },
+    {
+     "titulo": "Gazeta do Povo: Cuba agradece a Brasil, México e Espanha",
+     "url": "https://www.gazetadopovo.com.br/mundo/cuba-elogia-lula-agradece-brasil-mexico-espanha-oporem-acao-militar-eua-ilha/"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "titulo": "Entenda a reforma tributária que começa em 1º de janeiro: o que muda com a CBS e o IBS",
+   "secao": "Brasil",
+   "gancho": "O STF rejeitou adiar a cobrança, e em dez dias o Brasil começa a trocar PIS e Cofins pela CBS. É a maior mudança nos impostos sobre consumo em décadas e afeta notas fiscais, preços e empresas a partir de janeiro.",
+   "slides": [
+    {
+     "titulo": "Os novos impostos começam em 1º de janeiro",
+     "texto": "O STF rejeitou o pedido para adiar a reforma tributária. Em janeiro, o Brasil começa a trocar cinco tributos sobre consumo por um modelo único, dividido entre União, estados e municípios."
+    },
+    {
+     "titulo": "O que é a reforma",
+     "texto": "Aprovada em 2023, ela substitui PIS, Cofins e IPI pela CBS, federal, e ICMS e ISS pelo IBS, de estados e cidades. A ideia é acabar com tributos sobrepostos e a cobrança em cascata."
+    },
+    {
+     "titulo": "O que muda em 2027",
+     "texto": "A CBS entra no lugar de PIS e Cofins, com alíquota de referência de 10,5%. O IBS estreia com 0,1%, só para testar o sistema. ICMS e ISS seguem valendo por enquanto."
+    },
+    {
+     "titulo": "A transição até 2033",
+     "texto": "Entre 2029 e 2032, o IBS sobe aos poucos enquanto ICMS e ISS caem. Em 2033, os impostos antigos deixam de existir e o novo sistema passa a valer por completo."
+    },
+    {
+     "titulo": "Por que foi parar no STF",
+     "texto": "Confederações do agro, comércio, serviços e transportes pediram adiamento: dizem que faltam regras e sistemas prontos. A alíquota da CBS só foi publicada em 10 de dezembro."
+    },
+    {
+     "titulo": "O que decidiu o Supremo",
+     "texto": "Por 7 a 3, o STF seguiu o relator, Dias Toffoli, que viu pendências, mas não dano comprovado. A Fazenda estima que adiar um ano custaria R$ 65 bilhões. O mérito ainda será julgado."
+    },
+    {
+     "titulo": "E os preços?",
+     "texto": "Os novos tributos substituem os antigos, então não são aumento automático. O efeito pode variar por setor. O primeiro teste é a emissão de notas e o uso de créditos pelas empresas em janeiro."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: Agência Brasil, Contábeis, Conjur, Migalhas, STF. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "A partir de 1º de janeiro, o Brasil começa a aplicar a reforma tributária sobre o consumo. A CBS, federal, substitui PIS e Cofins, e o IBS, de estados e municípios, estreia com alíquota simbólica de 0,1% para testar o sistema. A troca completa só termina em 2033, quando ICMS e ISS deixam de existir. Confederações empresariais pediram ao STF para adiar a cobrança, alegando falta de regras e de prazo, mas o tribunal negou por 7 votos a 3. No carrossel, explicamos o que muda agora, o cronograma até 2033 e o que ainda está em aberto. Você acha que a mudança vai simplificar a vida de quem paga imposto no Brasil? Deixa sua opinião nos comentários.",
+   "hashtags": [
+    "#ReformaTributaria",
+    "#CBS",
+    "#IBS",
+    "#Impostos",
+    "#STF",
+    "#Economia",
+    "#Brasil"
+   ],
+   "visual": "Linha do tempo horizontal de 2027 a 2033 mostrando a entrada da CBS e do IBS e a saída de PIS/Cofins, IPI, ICMS e ISS. Slide com dois blocos (tributos que saem x tributos que entram). Foto oficial do plenário do STF (Flickr do STF, com crédito ao fotógrafo).",
+   "fontes": [
+    {
+     "titulo": "Agência Brasil: STF mantém início da reforma tributária em janeiro de 2027",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+    },
+    {
+     "titulo": "Contábeis: STF mantém cronograma da CBS e do IBS para 2027",
+     "url": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/"
+    },
+    {
+     "titulo": "Conjur: STF conclui julgamento e mantém cronograma da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-18/stf-conclui-julgamento-e-mantem-cronograma-da-reforma-tributaria/"
+    },
+    {
+     "titulo": "Migalhas: Toffoli mantém cobrança de IBS e CBS em janeiro",
+     "url": "https://www.migalhas.com.br/quentes/470665/reforma-tributaria-toffoli-mantem-cobranca-de-ibs-e-cbs-em-janeiro"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "titulo": "A lei brasileira de IA vai a voto: o que está no marco legal e por que ele divide o Congresso",
+   "secao": "Tecnologia",
+   "gancho": "A Câmara tenta votar nesta segunda (21) o PL 2.338/2023, parado desde que passou no Senado em 2024, e o texto pode voltar ao Senado antes do recesso. Antes de postar, confira o resultado da votação e ajuste o slide 1 e o último slide do meio.",
+   "slides": [
+    {
+     "titulo": "O Brasil vai ter lei de IA?",
+     "texto": "A Câmara tenta votar o marco legal da inteligência artificial antes do recesso. O texto define o que a IA não pode fazer, regras para sistemas de alto risco e quem fiscaliza."
+    },
+    {
+     "titulo": "De onde vem o projeto",
+     "texto": "O PL 2.338/2023 passou no Senado em dezembro de 2024 e ficou parado na Câmara. A urgência foi aprovada na semana passada, por 298 votos a 154. O relator é Aguinaldo Ribeiro (PP-PB)."
+    },
+    {
+     "titulo": "Regras pelo risco",
+     "texto": "Como a lei europeia, o texto gradua obrigações pelo risco. Alguns usos ficam proibidos. A versão da Câmara amplia de 12 para 16 os casos de alto risco, que exigem mais controle."
+    },
+    {
+     "titulo": "Quem fiscaliza",
+     "texto": "Um conselho chefiado pela Casa Civil coordena a política de IA. A ANPD regula a IA generativa e de uso geral; setores com agência própria, como saúde e bancos, ficam com seus reguladores."
+    },
+    {
+     "titulo": "Direitos autorais e multas",
+     "texto": "Empresas terão de pagar a autores por obras usadas para treinar IA generativa. A multa pode chegar a 2% do faturamento global do grupo, segundo o novo texto, sem o teto de R$ 50 milhões do Senado."
+    },
+    {
+     "titulo": "O que cada lado diz",
+     "texto": "O governo e jornais apoiam a votação. Big techs pedem mais tempo e falam em risco ao investimento. Entidades de direitos digitais veem proteção fraca. Parte da oposição rejeita votar com plenário vazio."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Se a Câmara aprovar, o texto volta ao Senado e depois vai à sanção de Lula. Sem votação até o recesso, o debate fica para 2027. A maior parte das regras só vale 12 meses após a publicação."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: Agência Câmara, Convergência Digital, Mobile Time, TozziniFreire, Cientistas Digitais. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "O Brasil pode ganhar sua primeira lei geral de inteligência artificial. A Câmara tenta votar nesta segunda o PL 2.338/2023, aprovado no Senado há dois anos. O texto segue a lógica europeia: proíbe alguns usos, cria regras mais duras para sistemas de alto risco, obriga empresas a pagar por obras usadas no treinamento de IA e prevê multas de até 2% do faturamento global. A versão da Câmara mudou pontos centrais, como quem comanda a fiscalização. Governo e big techs divergem, e grupos de direitos digitais também têm críticas. No carrossel, explicamos o que está no texto e o que acontece depois da votação. Para você, o Brasil deve regular a IA agora ou esperar mais debate?",
+   "hashtags": [
+    "#InteligenciaArtificial",
+    "#MarcoLegalDaIA",
+    "#PL2338",
+    "#Tecnologia",
+    "#CamaraDosDeputados",
+    "#Regulacao"
+   ],
+   "visual": "Capa com foto oficial do plenário da Câmara (Agência Câmara, com crédito). Slide de risco com pirâmide simples em três níveis: proibido, alto risco, demais usos. Slide de próximos passos com fluxograma Senado (2024) → Câmara → Senado → sanção.",
+   "fontes": [
+    {
+     "titulo": "Agência Câmara: Câmara pode votar na segunda-feira projeto que regulamenta a IA",
+     "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+     "titulo": "Convergência Digital: Sem consenso, Congresso tenta votar PL de IA na segunda, 21",
+     "url": "https://convergenciadigital.com.br/governo/sem-consenso-congresso-tenta-votar-pl-de-inteligencia-artificial-na-segunda-21-de-dezembro/"
+    },
+    {
+     "titulo": "Mobile Time: Câmara aprova urgência para votar PL do Marco Legal de IA",
+     "url": "https://www.mobiletime.com.br/noticias/16/12/2026/camara-urgencia-votar-ia/"
+    },
+    {
+     "titulo": "TozziniFreire: PL 2.338/2023, novo substitutivo na Câmara",
+     "url": "https://tozzinifreire.com.br/publicacoes/boletins/pl-2338-2023-regulamentacao-inteligencia-artificial/"
+    },
+    {
+     "titulo": "Cientistas Digitais: o que a Câmara muda no Marco Legal da IA",
+     "url": "https://cientistasdigitais.com/inteligencia-artificial/pl-2338-camara-marco-legal-ia/"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "titulo": "Vance vaiado pela própria base: o racha da direita americana sobre a guerra com o Irã",
+   "secao": "EUA",
+   "gancho": "O vice-presidente ouviu gritos de 'Never Vance' e 'End the War' no maior evento da juventude conservadora, um mês depois da derrota republicana nas midterms. O episódio mostra a divisão sobre o Irã e abre a disputa de 2028.",
+   "slides": [
+    {
+     "titulo": "Vaias no próprio campo",
+     "texto": "JD Vance foi vaiado no sábado (19) no AmericaFest, evento da Turning Point USA em Phoenix. Parte do público gritou 'Never Vance' e 'End the War'; outra parte respondeu com 'USA' e 'JD'."
+    },
+    {
+     "titulo": "O que aconteceu",
+     "texto": "Seguranças retiraram alguns manifestantes. Vance desafiou os críticos a subir ao palco e falou por cerca de 40 minutos sobre custo de vida e imigração. Não mencionou a guerra com o Irã."
+    },
+    {
+     "titulo": "Por que 'End the War'",
+     "texto": "A guerra dos EUA e de Israel contra o Irã divide os conservadores. Parte da base vê nela uma quebra da promessa de Trump de evitar novas guerras. O próprio Vance já a citou como causa da derrota nas midterms."
+    },
+    {
+     "titulo": "O peso das midterms",
+     "texto": "Em novembro, os democratas chegaram a 260 cadeiras na Câmara, com forte virada entre eleitores da geração Z. Mesmo antes da posse, a Câmara atual já aprovou resoluções para frear a guerra."
+    },
+    {
+     "titulo": "O que dizem os lados",
+     "texto": "O gabinete de Vance chamou as vaias de ação orquestrada. A Turning Point disse aceitar divergência, mas não tumulto. Aliados de Trump criticam o discurso econômico do vice; Donald Trump Jr. o defende."
+    },
+    {
+     "titulo": "A corrida de 2028",
+     "texto": "Vance e Marco Rubio são vistos como favoritos à indicação republicana. Numa pesquisa Reuters/Ipsos, 38% dos republicanos veem Rubio como potencial 'grande' presidente, contra 35% para Vance e 30% para DeSantis."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Vance diz que decide em 2027 se concorre. O novo Congresso toma posse em janeiro, e a guerra com o Irã deve ser o primeiro grande teste entre a Casa Branca e a maioria democrata."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: ABC News (Austrália)/Reuters, AP via WJLA e Fox23, Al Jazeera, Stars and Stripes. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "O vice-presidente JD Vance foi vaiado por parte do público no AmericaFest, o principal evento da juventude conservadora dos EUA, no sábado, em Phoenix. Os gritos de 'End the War' miram a guerra dos EUA e de Israel contra o Irã, que divide a direita americana e pesou na derrota republicana nas midterms de novembro. O gabinete de Vance chamou o protesto de orquestrado, e outra parte da plateia saiu em defesa dele. O episódio também antecipa a disputa pela candidatura republicana em 2028, em que Vance e Marco Rubio aparecem à frente nas pesquisas. No carrossel, explicamos o que aconteceu e o que está por trás. Na sua leitura, a guerra com o Irã vai definir a eleição de 2028?",
+   "hashtags": [
+    "#EUA",
+    "#JDVance",
+    "#PartidoRepublicano",
+    "#Eleicoes2028",
+    "#Ira",
+    "#PoliticaAmericana"
+   ],
+   "visual": "Capa com retrato oficial de JD Vance (Casa Branca, domínio público, com crédito). Slide da pesquisa com gráfico de barras simples: Rubio 38%, Vance 35%, DeSantis 30%. Slide das midterms com a composição da Câmara (260 democratas) em gráfico de hemiciclo.",
+   "fontes": [
+    {
+     "titulo": "ABC News (Austrália): JD Vance heckled while trying to rally Turning Point USA crowd",
+     "url": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102"
+    },
+    {
+     "titulo": "Fox23/AP: 'Never Vance' chants disrupt vice president's speech",
+     "url": "https://fox23.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event"
+    },
+    {
+     "titulo": "WJLA: 'Never Vance' chants disrupt vice president's speech at Turning Point USA event",
+     "url": "https://wjla.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event"
+    },
+    {
+     "titulo": "Al Jazeera: Democrats secure 260 seats in US House",
+     "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years"
+    },
+    {
+     "titulo": "Stars and Stripes: House approves another resolution to stop Iran war",
+     "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "titulo": "Três tréguas de Natal na Ucrânia: o que foi combinado e o que pode vir depois de 8 de janeiro",
+   "secao": "Mundo",
+   "gancho": "A primeira das três pausas nos combates entre Rússia e Ucrânia começa na quinta (24). Zelensky quer transformá-las num cessar-fogo contínuo até 8 de janeiro, e a semana vai mostrar se a trégua se sustenta.",
+   "slides": [
+    {
+     "titulo": "Trégua de Natal na guerra",
+     "texto": "Rússia e Ucrânia devem parar os ataques em três janelas de 48 horas entre 24 de dezembro e 8 de janeiro. A primeira começa na quinta. É a pausa mais ampla desde 2022."
+    },
+    {
+     "titulo": "As datas",
+     "texto": "24 a 26 de dezembro: Natal ocidental. 31 de dezembro a 2 de janeiro: Ano-Novo. 6 a 8 de janeiro: Natal ortodoxo. A Rússia diz que não usará artilharia, mísseis nem drones nesses dias."
+    },
+    {
+     "titulo": "O papel de Trump",
+     "texto": "As pausas foram anunciadas depois de uma ligação de Trump com Putin. Moscou atribuiu o pedido ao presidente americano. Zelensky disse que a Ucrânia vai agir de forma recíproca."
+    },
+    {
+     "titulo": "A disputa no Mar Negro",
+     "texto": "O Kremlin diz que a trégua vale no mar só se a Ucrânia não atacar ali. Na sexta (18), drones atingiram três navios perto da Romênia, país da Otan. A Romênia culpou a Rússia, que nega."
+    },
+    {
+     "titulo": "O que Kiev quer",
+     "texto": "Zelensky propõe juntar as três pausas num cessar-fogo contínuo de 24 de dezembro a 8 de janeiro. Ele diz não ter recebido sinal positivo de Moscou e acusa Putin de adiar negociações."
+    },
+    {
+     "titulo": "O histórico",
+     "texto": "Tréguas anteriores tiveram resultados mistos, com acusações mútuas de violação. Uma pausa local perto de Oleshky, entre outubro e novembro, permitiu a saída de cerca de 800 moradores."
+    },
+    {
+     "titulo": "O que vem",
+     "texto": "Observe se a primeira pausa é respeitada e se Moscou aceita estendê-la. Kiev propõe nova rodada de conversas com EUA e Rússia em Abu Dhabi depois das festas."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Fontes: Al Jazeera, Reuters via The Star, Ukrinform, The Defense Post, Kyiv Independent. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Pela primeira vez desde o início da invasão, Rússia e Ucrânia combinaram três pausas nos ataques durante as festas de fim de ano: no Natal ocidental, no Ano-Novo e no Natal ortodoxo, todas com 48 horas. As tréguas foram anunciadas depois de uma conversa entre Trump e Putin, e a primeira começa nesta quinta (24). O Mar Negro segue como ponto de tensão, depois de ataques a navios perto da Romênia. Zelensky quer unir as pausas num cessar-fogo contínuo até 8 de janeiro, mas diz que Moscou ainda não respondeu. No carrossel, mostramos as datas, o que cada lado promete e o que observar. Você acredita que essas tréguas podem abrir caminho para uma negociação de paz?",
+   "hashtags": [
+    "#Ucrania",
+    "#Russia",
+    "#CessarFogo",
+    "#Geopolitica",
+    "#Zelensky",
+    "#Putin",
+    "#MarNegro"
+   ],
+   "visual": "Capa com mapa da Ucrânia e do Mar Negro (domínio público, Wikimedia Commons), marcando a Romênia. Slide de datas em formato de calendário com as três janelas de 48 horas destacadas. Foto oficial da Presidência da Ucrânia (president.gov.ua, licença CC BY 4.0) com crédito.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Russia agrees additional holiday pause in hostilities against Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    {
+     "titulo": "The Star/Reuters: Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+     "url": "https://www.thestar.com.my/news/world/2026/12/18/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea"
+    },
+    {
+     "titulo": "Ukrinform: Zelensky confirms agreement on ceasefire for Christmas and New Year holidays",
+     "url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html"
+    },
+    {
+     "titulo": "The Defense Post: Zelensky wants holiday ceasefires with Russia extended beyond January 8",
+     "url": "https://thedefensepost.com/2026/12/19/zelensky-wants-holiday-ceasefires-with-russia-extended-beyond-january-8/"
+    },
+    {
+     "titulo": "Kyiv Independent: Black Sea and the holiday ceasefire",
+     "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
+    }
+   ]
+  }
+ ]
+}
