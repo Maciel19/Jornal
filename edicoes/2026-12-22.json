@@ -1,0 +1,443 @@
+{
+ "data": "2026-12-22",
+ "manchete": "Trump recebe hoje o premiê israelense Eisenkot enquanto o Irã ataca uma base dos EUA no Kuwait; Câmara adia para fevereiro a lei brasileira de IA, e a ONU terá pela primeira vez uma mulher no comando, ainda que interina",
+ "abertura": "A terça começa com a guerra do Irã de volta ao Golfo e com o primeiro encontro entre Trump e o novo governo de Israel. No Congresso dos EUA e no do Brasil, a inteligência artificial teve destinos opostos: Washington aprovou controle de chips por unanimidade, Brasília empurrou sua lei para 2027.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Diretor da OMS para a África vai ao epicentro do ebola no Congo",
+   "titulo": "Dez pacientes recebem alta em Beni após tratamento com um remédio novo, segundo a coordenação local",
+   "texto": "O centro de tratamento de Beni, no Kivu do Norte, deu alta a dez pacientes na segunda (21). O coordenador médico da resposta, Jérémie Muhindo, atribui as curas a um medicamento novo, que não foi identificado; não há dados de estudo publicados, então é cedo para tirar conclusões. O total oficial mais recente segue o de 18 de dezembro: 13.566 casos confirmados e 6.800 mortes no país, sendo 1.443 casos e 948 mortes só na zona de Beni.",
+   "fontes": [
+    {
+     "titulo": "Afreeque: Ebola: ten patients recover in Beni after treatment with new molecule",
+     "url": "https://afreeque.com/en/news/ebola-ten-patients-recover-in-beni-after-treatment-with-new-molecule"
+    },
+    {
+     "titulo": "Ghanamma: Congo Ebola cases pass 13,000 as fighting slows response",
+     "url": "https://www.ghanamma.com/2026/12/21/congo-ebola-cases-pass-13000-as-fighting-slows-response-8/"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Israel",
+    "Irã",
+    "EUA"
+   ],
+   "historia": "israel-governo-eisenkot",
+   "titulo": "Trump e Eisenkot se encontram hoje pela primeira vez, um dia depois de o Irã atacar uma base dos EUA no Kuwait",
+   "oque": "Trump recebe nesta terça (22), em Mar-a-Lago, o premiê israelense Gadi Eisenkot. Na pauta estão Irã, Gaza, Síria, Líbano e Cisjordânia. Na véspera, a Guarda Revolucionária do Irã disse ter disparado mísseis contra um sistema antiaéreo Patriot dos EUA na base de Ali Al Salem, no Kuwait. O Kuwait diz que suas defesas reagiram a mísseis e drones, mas não confirmou danos nem vítimas.",
+   "contexto": "Eisenkot assumiu em 10 de dezembro, depois da eleição de 27 de outubro, em que Trump apoiou Netanyahu. EUA e Israel estão em guerra com o Irã há quase dez meses, e Netanyahu acusa Eisenkot de ter cancelado uma grande operação contra Teerã; o partido dele, o Yashar, nega que houvesse ataque iminente. O Irã diz que o ataque no Kuwait respondeu a uma incursão americana fracassada perto de Jask, no sul do país; os EUA não comentaram. Na leitura de Relações Internacionais, é o caso de um aliado menor que precisa refazer a confiança com uma potência que apoiou seu rival, mas que tem agenda própria em temas como a Síria.",
+   "lados": "Trump quer saber se Israel aceita seu plano de 20 pontos para Gaza, quer que o país reduza as operações na Síria e negocie um acordo de segurança com Damasco, e vai cobrar promessas de estabilizar a Cisjordânia, onde a violência de colonos cresceu. Eisenkot reafirmou o compromisso com o plano, mas diz que Israel 'não aceitará o Hamas armado', e seu ministro da Defesa, Avigdor Lieberman, deu 90 dias para o desarmamento. Sobre o Irã, Eisenkot promete fazer 'tudo ao nosso alcance' contra a bomba, sem dizer se quer nova operação conjunta. A agência estatal turca Anadolu contou 55 palestinos mortos em Gaza nos dez primeiros dias do novo governo; Israel não comentou esse número.",
+   "proximo": "Eisenkot disse esperar uma reunião curta e focada. Observe se sai algum anúncio sobre o Irã, sobre a zona-tampão que Israel ocupa no sul da Síria, onde artilharia israelense matou quatro capacetes azuis na semana passada, e sobre a resposta dos EUA ao ataque no Kuwait. Em Israel, o próximo teste é o protesto do dia 26 contra o governo.",
+   "fontes": [
+    {
+     "titulo": "AP (via ClickOnDetroit): Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/22/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
+    },
+    {
+     "titulo": "The National: Kuwait says air defences responding to hostile missile and drone threats",
+     "url": "https://thenationalnews.com/news/gulf/2026/12/22/kuwait-attack-iran-drones"
+    },
+    {
+     "titulo": "Gulf News: Iran claims missile strike on US Patriot system in Kuwait after alleged Jask attack",
+     "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
+    },
+    {
+     "titulo": "Anadolu: Morning Briefing, Dec. 22, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Tecnologia e IA",
+    "Regulação",
+    "Congresso"
+   ],
+   "historia": "marco-legal-ia-brasil",
+   "titulo": "Câmara adia para fevereiro a lei brasileira de IA, depois de pressão de empresas e da oposição",
+   "oque": "O presidente da Câmara, Hugo Motta, adiou na segunda (21) a votação do marco legal da inteligência artificial (PL 2.338/2023) para depois do recesso, em fevereiro. Ele decidiu depois de reunião com líderes, que pediram mais tempo para analisar o parecer do relator, Aguinaldo Ribeiro (PP-PB). Uma carta de 49 entidades empresariais pedia o mesmo.",
+   "contexto": "O Senado aprovou o projeto em dezembro de 2024, e a Câmara aprovou a urgência no dia 16, por 298 votos a 154. O texto classifica os sistemas de IA por nível de risco e impõe mais obrigações aos de alto risco, numa lógica parecida com a da lei europeia (comparação do jornal). PL e Novo ameaçaram obstruir a sessão. Em fevereiro começa a nova legislatura, com os deputados eleitos em outubro.",
+   "lados": "O governo Lula queria votar ainda em 2026, e o líder do PT, Pedro Uczai, criticou a pressão das big techs. Entidades como Brasscom, Amcham, Firjan e FecomercioSP pediram mais tempo, e o Google criticou a pressa. Os pontos mais disputados são o artigo 65, que obriga quem treina IA generativa com músicas, livros e reportagens a pagar os donos dos direitos, e as multas de até 2% do faturamento global, sem o teto de R$ 50 milhões do texto do Senado. O relator diz que 'todo mundo é a favor de regular, inclusive as big techs' e admite negociar as multas. A cantora Marisa Monte disse que ele 'cedeu às pressões'.",
+   "proximo": "Motta promete votar no início de fevereiro de 2027. Se a Câmara mudar o texto, ele volta ao Senado antes da sanção de Lula. Observe o que muda no recesso sobre direitos autorais e multas, e se Ribeiro, citado como possível ministro do novo governo, continua como relator.",
+   "fontes": [
+    {
+     "titulo": "CNN Brasil: Após acordo com líderes, Câmara adia análise do projeto sobre IA",
+     "url": "https://www.cnnbrasil.com.br/politica/apos-acordo-com-lideres-camara-adia-analise-do-projeto-da-ia/"
+    },
+    {
+     "titulo": "Revista Fórum: Após pressão das big techs, Câmara adia regulamentação da inteligência artificial para 2027",
+     "url": "https://revistaforum.com.br/politica/regulamentacao-da-inteligencia-artificial"
+    },
+    {
+     "titulo": "Brasil de Fato: Sob pressão de setores empresariais, Câmara adia votação de marco regulatório da IA para 2027",
+     "url": "https://www.brasildefato.com.br/2026/12/21/sob-pressao-de-setores-empresariais-camara-adia-votacao-de-marco-regulatorio-da-inteligencia-artificial-para-2027/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "ONU",
+    "Multilateralismo"
+   ],
+   "historia": "sucessao-secretario-geral-onu",
+   "titulo": "Sem acordo sobre o sucessor de Guterres, Conselho de Segurança indica a primeira secretária-geral interina da ONU",
+   "oque": "O Conselho de Segurança recomendou na segunda (21), por aclamação, a guianense Catherine Pollard como secretária-geral interina, de 1º de janeiro a 28 de fevereiro de 2027. A resolução diz que ela não poderá ser considerada para o cargo efetivo. Pollard está há 37 anos na ONU e hoje cuida da gestão e do orçamento da organização.",
+   "contexto": "O segundo mandato de António Guterres termina em 31 de dezembro. O Conselho fez 11 rodadas de votação informal sem consenso: divisões entre os cinco membros permanentes, que têm poder de veto, travaram as candidaturas de Rebeca Grynspan, da Costa Rica, e de Lana Nusseibeh, dos Emirados Árabes. A Carta da ONU não prevê um chefe interino; a saída foi negociada pelos cinco permanentes. Na leitura de Relações Internacionais, o impasse mostra como a rivalidade entre as potências chega até a escolha do principal cargo administrativo da ONU. Nenhuma mulher ocupou o cargo efetivo nos 81 anos da organização.",
+   "proximo": "A Assembleia Geral, com 193 países, precisa confirmar a indicação, por aclamação ou voto, antes de 1º de janeiro. Depois, o Conselho terá até o fim de fevereiro para chegar a um nome definitivo. Observe se Grynspan ou Nusseibeh voltam à disputa ou se surge um nome de consenso.",
+   "fontes": [
+    {
+     "titulo": "ONU News: Conselho de Segurança recomenda primeira secretária-geral interina da ONU",
+     "url": "https://news.un.org/pt/story/2026/12/1855227"
+    },
+    {
+     "titulo": "The National: UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
+     "url": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Irã",
+    "Oriente Médio",
+    "Guerra"
+   ],
+   "historia": "guerra-ira-ormuz",
+   "titulo": "Ataque aéreo mata três iranianos no sul do Iraque, e um petroleiro pega fogo em Ormuz",
+   "texto": "Um ataque contra um veículo na província de Dhi Qar, no Iraque, matou quatro pessoas na segunda (21), três delas iranianas. Um funcionário americano disse à Axios que houve um ataque dos EUA no Iraque, mas a ligação entre os dois fatos não foi confirmada, e o Comando Central não comentou. A Marinha iraniana relatou mais um petroleiro em chamas após bater numa mina em Ormuz.",
+   "fontes": [
+    {
+     "titulo": "Iran International: Three Iranians killed in reported US strike on vehicle in southern Iraq",
+     "url": "https://www.iranintl.com/en/202612211687"
+    },
+    {
+     "titulo": "Anadolu: Morning Briefing, Dec. 22, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Rússia",
+    "Ucrânia",
+    "Guerra"
+   ],
+   "historia": "guerra-ucrania-tregua-fim-de-ano",
+   "titulo": "Zelensky aprova novos ataques de longo alcance na Rússia, e o Kremlin diz não saber de pedido para estender as tréguas",
+   "texto": "Depois de reunião com a cúpula militar, Zelensky disse na segunda (21) ter aprovado 'novas operações' contra alvos estratégicos dentro da Rússia, sem detalhar quais. O Kremlin afirmou não ter recebido pedido ucraniano para estender as tréguas de fim de ano, que Zelensky quer transformar num cessar-fogo contínuo até 8 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "Kyiv Independent: Zelensky approves new long-range strikes against Russia",
+     "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/"
+    },
+    {
+     "titulo": "Anadolu: Morning Briefing, Dec. 22, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Governo Lula",
+    "Congresso"
+   ],
+   "historia": "ministerio-lula-2027",
+   "titulo": "Lula entrega ao MDB os Transportes, as Comunicações e a liderança do governo no Congresso",
+   "texto": "Em reunião no Alvorada, Lula convidou Renan Filho para os Transportes e Jader Filho para as Comunicações; Isnaldo Bulhões já havia sido chamado para a articulação política, e Marcelo Castro será o líder do governo no Congresso. Com isso, os ministérios do Centrão passam de 8 para 11 no novo mandato, segundo a TV Sim; os nomes ainda não foram anunciados oficialmente.",
+   "fontes": [
+    {
+     "titulo": "Diário do Grande ABC: Lula fecha acordo com MDB e convida três nomes para ministérios",
+     "url": "https://www.dgabc.com.br/Noticia/4375719/lula-fecha-acordo-com-mdb-e-convida-tres-nomes-para-ministerios"
+    },
+    {
+     "titulo": "TV Sim: Ministérios do Centrão sobem de 8 para 11 no governo Lula",
+     "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/12/21/ministerios-centrao-sobem-8-para-11-governo-lula"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Eleições"
+   ],
+   "historia": "relatorio-fraude-eleitoral-2026",
+   "titulo": "Trump diz ter recebido relatório sigiloso sobre fraude nas eleições de meio de mandato",
+   "texto": "Trump disse no domingo (20) que o diretor de Inteligência Nacional, Jay Clayton, entregou um relatório sobre fraude e interferência estrangeira nas eleições de novembro, que ele chamou de 'altamente preciso'. O documento está classificado como sigiloso e não foi divulgado, e até agora a força-tarefa da Casa Branca não apresentou prova crível de fraude.",
+   "fontes": [
+    {
+     "titulo": "NBC16/Sinclair: Trump says DNI submitted election fraud, foreign election interference report",
+     "url": "https://nbc16.com/news/nation-world/trump-says-dni-submitted-election-fraud-foreign-election-interference-report-jay-clayton-midterms-dhs-ice-markwayne-mullin-rrt"
+    },
+    {
+     "titulo": "Democracy Docket: Trump teases 'stunning evidence' of election threats",
+     "url": "https://www.democracydocket.com/news-alerts/trump-teases-stunning-evidence-of-election-threats-from-white-house-taskforce-thats-yet-to-produce-credible-proof-of-any-fraud/"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Senado"
+   ],
+   "historia": "senado-minnesota-morrison",
+   "titulo": "Klobuchar escolhe a deputada e médica Kelly Morrison para sua vaga no Senado",
+   "texto": "A senadora Amy Klobuchar, eleita governadora de Minnesota, indicou a deputada democrata Kelly Morrison, ginecologista de 57 anos, para ocupar sua cadeira. Morrison deve disputar a eleição especial de novembro de 2027 para completar o mandato, que vai até 2030.",
+   "fontes": [
+    {
+     "titulo": "Minnesota Reformer: Klobuchar picks US Rep. Kelly Morrison to replace her in Senate",
+     "url": "https://minnesotareformer.com/2026/12/21/klobuchar-picks-us-rep-kelly-morrison-to-replace-her-in-senate/"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Viagens",
+    "Justiça"
+   ],
+   "historia": "ice-dados-passageiros",
+   "titulo": "Sindicato de comissários e grupos de imigrantes processam o governo pelo uso de dados de voos em prisões do ICE",
+   "texto": "A ação, aberta na sexta (19) em Boston por grupos como Make the Road New York e pelo sindicato dos comissários de bordo, contesta o repasse ao ICE dos dados do programa Secure Flight, da TSA, feito desde maio de 2025. Os autores dizem que as prisões em aeroportos chegaram a subir 800% em um mês e que houve detidos com situação regular; o DHS não comentou. Vale para quem vai viajar no fim de ano.",
+   "fontes": [
+    {
+     "titulo": "Reuters (via Free Malaysia Today): US govt sued over use of airline passenger data for immigration arrests",
+     "url": "https://freemalaysiatoday.com/category/world/2026/12/19/us-govt-sued-over-use-of-airline-passenger-data-for-immigration-arrests"
+    },
+    {
+     "titulo": "Asian Law Caucus: TSA-ICE airport arrest lawsuit",
+     "url": "https://www.asianlawcaucus.org/news-resources/news/tsa-ice-airport-arrest-lawsuit"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "China",
+    "Comércio"
+   ],
+   "historia": "controle-exportacao-chips",
+   "titulo": "Câmara aprova por 331 a 0 o controle de chips de IA, e o pacote vai a Trump",
+   "texto": "A Câmara aprovou na segunda (21) o pacote já votado pelo Senado: exige licença para vender chips avançados à China, Irã, Coreia do Norte e Rússia, com aviso prévio de 15 dias ao Congresso, rastreamento dos chips e veto à venda e manutenção de máquinas de fabricação para esses países. A Casa Branca não disse se Trump vai sancionar, e a China pediu que os EUA parem de 'transformar o comércio em arma'.",
+   "fontes": [
+    {
+     "titulo": "ABC News: House unanimously passes chip export control package",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "titulo": "Reuters (via Yahoo): US House votes to tighten AI chip exports to China amid Nvidia scandal",
+     "url": "https://www.yahoo.com/news/politics/articles/us-house-votes-tighten-ai-215559680.html"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Segurança de IA"
+   ],
+   "historia": "modelos-ia-lancamentos",
+   "titulo": "Anthropic lança o Claude Opus 5.6 depois de adiá-lo por risco de uso em armas biológicas",
+   "texto": "O modelo saiu na segunda (21) com bloqueios em biologia, criptografia e pesquisa para treinar outras IAs; pedidos barrados passam a ser respondidos por um modelo mais antigo. Pesquisadores dizem que esses filtros reduzem a utilidade para a ciência, e a própria empresa admite que eles são conservadores.",
+   "fontes": [
+    {
+     "titulo": "R&D World: Anthropic releases Claude Opus 5.6 after delaying it over biological weapons concerns",
+     "url": "https://www.rdworldonline.com/anthropic-releases-claude-opus-5-6-after-delaying-it-over-biological-weapons-concerns/"
+    },
+    {
+     "titulo": "The Next Web: Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+     "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "EUA",
+    "Juros"
+   ],
+   "historia": "mercados-semana-dezembro",
+   "titulo": "Juro de 10 anos dos EUA volta a passar de 5%, e a Anthropic cai 4% na estreia no Nasdaq-100",
+   "texto": "O título de 10 anos fechou a segunda a 5,02%, primeira vez acima de 5% desde 8 de dezembro, mesmo com o S&P 500 em alta pela quarta sessão seguida. As ações da Anthropic caíram 4,2% no primeiro dia no índice. O mercado espera para quarta (23) a inflação PCE de novembro, com previsão de 3,7% em 12 meses, a última antes da reunião do Fed de 27 de janeiro, para a qual se aposta em nova alta de juros.",
+   "fontes": [
+    {
+     "titulo": "The Company Chronicle: S&P 500 gains a fourth day as the 10-year yield climbs back above 5%",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+    },
+    {
+     "titulo": "BigGo Finance: PCE and GDP face same-day test Wednesday",
+     "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Brasil",
+    "Câmbio"
+   ],
+   "historia": "mercado-brasil-dezembro-2026",
+   "titulo": "Dólar cai a R$ 5,65 e Ibovespa sobe 1,4%, puxado pelo exterior e pela Petrobras",
+   "texto": "O Ibovespa fechou a segunda aos 167.388 pontos, alta de 1,41%, acompanhando as bolsas americanas, e o dólar recuou levemente, a R$ 5,6565.",
+   "fontes": [
+    {
+     "titulo": "SpaceMoney: Ibovespa sobe 1,41%, aos 167.388 pontos, e dólar cai",
+     "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-21-12-2026/"
+    },
+    {
+     "titulo": "A Crítica: Dólar cai a R$ 5,6565 e Ibovespa sobe 1,41%",
+     "url": "https://acritica.net/economia/dolar-cai-r-5-6565-ibovespa-sobe-1-41-167-mil-pontos-segunda-21/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol",
+    "Seleção dos EUA"
+   ],
+   "historia": "usmnt-tecnico-2030",
+   "titulo": "Roberto Martínez, ex-Bélgica e Portugal, é o novo técnico da seleção dos EUA até 2030",
+   "texto": "O espanhol substitui Mauricio Pochettino, que foi para o Manchester United. Ele deixou Portugal depois da eliminação para a Espanha nas oitavas da Copa de 2026; sua primeira competição pelos EUA deve ser a Copa Ouro de 2027.",
+   "fontes": [
+    {
+     "titulo": "NPR (via KALW): U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+     "url": "https://www.kalw.org/npr-news/2026-12-21/u-s-soccer-names-roberto-martinez-as-head-coach-of-the-mens-national-team"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "mercado-da-bola-2027",
+   "titulo": "Neymar renova com o Santos até o fim de 2027 e vai jogar a Libertadores",
+   "texto": "Será a terceira temporada seguida dele no clube, que disputa a pré-Libertadores em 2027. No mercado, Richarlison tem acordo verbal com o Trabzonspor, da Turquia, por 10 milhões de euros, e o Grêmio procurou Éverton Ribeiro; a janela brasileira abre em 4 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "Lance!: Mercado da bola, principais movimentações desta segunda-feira (21/12)",
+     "url": "https://www.lance.com.br/futebol-internacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-21-12.html"
+    },
+    {
+     "titulo": "Mais Goiás: Santos anuncia renovação de Neymar",
+     "url": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/pegada-vingadores-santos-anuncia-renovacao-neymar/"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Cultura",
+   "temas": [
+    "Música",
+    "Nova Jersey"
+   ],
+   "historia": "frankie-valli",
+   "titulo": "Morre Frankie Valli, voz do Four Seasons e inspiração do musical 'Jersey Boys', aos 92 anos",
+   "texto": "Nascido em Newark, Nova Jersey, Valli morreu no domingo (20), de pneumonia e insuficiência respiratória, segundo um representante. Cantou 'Sherry' e 'Big Girls Don't Cry' com o grupo e, sozinho, 'Can't Take My Eyes Off You' e o tema de 'Grease'.",
+   "fontes": [
+    {
+     "titulo": "Hello! Magazine: Frankie Valli dies at 92",
+     "url": "https://www.hellomagazine.com/us/942128/frankie-valli-dies-at-92-as-heartbroken-family-shares-poignant-final-moments/"
+    },
+    {
+     "titulo": "NBC Los Angeles: Four Seasons singer Frankie Valli dies at 92",
+     "url": "https://www.nbclosangeles.com/news/local/four-seasons-singer-frankie-valli-dies/3985004/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima e meio ambiente",
+    "Camada de ozônio"
+   ],
+   "historia": "ozonio-2026",
+   "titulo": "Buraco de ozônio de 2026 sobre a Antártida foi um dos maiores em 48 anos, mas a recuperação segue no rumo",
+   "texto": "Segundo a Agência Espacial Europeia, o buraco chegou a 27,3 milhões de km² em 20 de setembro, 31% acima da média das últimas duas décadas, por causa de um vórtice polar forte e duradouro. A profundidade ficou perto da média, e a ESA diz que a recuperação prevista pelo Protocolo de Montreal continua.",
+   "fontes": [
+    {
+     "titulo": "ScienceDaily (release da ESA): One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+     "url": "https://sciencedaily.com/releases/2026/12/261220024128.htm"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Eleições",
+    "Partido Democrata"
+   ],
+   "historia": "senado-ny-2028",
+   "titulo": "Hochul apoia Alexandria Ocasio-Cortez para a vaga de Schumer no Senado em 2028",
+   "texto": "A governadora, da ala moderada do partido, disse que as duas acreditam que os democratas 'são melhores quando os trabalhadores se veem no partido'. Ocasio-Cortez lançou a candidatura dias depois de Schumer anunciar que se aposenta; a procuradora-geral Letitia James disse que não vai concorrer contra ela, e três republicanos estudam entrar na disputa.",
+   "fontes": [
+    {
+     "titulo": "NY Daily News (via Yahoo): Gov. Hochul backs AOC bid for Senate in 2028",
+     "url": "https://www.yahoo.com/news/politics/articles/gov-hochul-backs-aoc-bid-185600165.html"
+    },
+    {
+     "titulo": "Bloomberg: AOC wins Hochul's support for Senate",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/aoc-wins-hochul-s-support-for-senate-in-latest-ny-endorsement"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Por que chip virou assunto de segurança nacional",
+  "texto": "Os EUA controlam exportações de tecnologia sensível desde a Guerra Fria, e a lei em vigor é a Lei de Reforma do Controle de Exportações, de 2018, executada pelo Departamento de Comércio. O pacote aprovado ontem muda o equilíbrio: tira parte da decisão do Executivo e dá ao Congresso aviso prévio sobre licenças. Também tenta resolver o maior limite dessas regras, que é a dependência de aliados: as máquinas que fabricam chips avançados vêm da holandesa ASML e da japonesa Tokyo Electron, e o texto manda Washington buscar regras iguais com esses países. Na teoria de RI, é um caso de 'interdependência usada como arma': quem controla um ponto estreito de uma cadeia global pode usá-lo para pressionar rivais.",
+  "fontes": [
+   {
+    "titulo": "Newsweek: Senate passes AI chip export controls, House vote next",
+    "url": "https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240"
+   },
+   {
+    "titulo": "Reuters (via Yahoo): US House votes to tighten AI chip exports to China",
+    "url": "https://www.yahoo.com/news/politics/articles/us-house-votes-tighten-ai-215559680.html"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm destaque ou nota hoje. Pelas suas avaliações, os destaques ficaram com geopolítica, a lei de IA no Brasil e a ONU. Seu pedido sobre a Anthropic já foi atendido em edição anterior, e a eleição brasileira que você segue terminou em 25/10. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, empresa citada em duas notas (Tecnologia e Economia). Avisos: o ataque iraniano no Kuwait é alegação da Guarda Revolucionária, e os danos não foram verificados de forma independente; a ligação entre o ataque americano e as mortes no Iraque não foi confirmada. A contagem de mortos em Gaza é da agência estatal turca Anadolu. A melhora dos pacientes em Beni vem de fonte local e não tem estudo publicado. A ação sobre dados de voos é de sexta (19), mas não tinha saído aqui. As leituras de RI e a comparação com a lei europeia são análise do jornal. NPR, NBC News, The Hill, US News, Deadline e Gothamist não abriram diretamente; a previsão de chuva forte em NY na véspera de Natal não pôde ser confirmada por isso.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-22T12:05:01+00:00"
+}
