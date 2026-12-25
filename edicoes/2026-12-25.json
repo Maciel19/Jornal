@@ -1,0 +1,430 @@
+{
+ "data": "2026-12-25",
+ "manchete": "Sam Altman pede uma agência federal que limite a capacidade das IAs mais poderosas, enquanto a primeira de três tréguas de Natal na Ucrânia se mantém, com acusações de violações dos dois lados",
+ "abertura": "O Natal traz uma pausa rara: a primeira trégua intermediada pelos EUA entre Rússia e Ucrânia segura os ataques de longo alcance, embora a linha de frente siga ativa. Em Washington, o debate sobre como frear a IA ganha um novo ator, o chefe da OpenAI, que agora defende um regulador com poder de inspeção.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Diretor da OMS para a África vai ao epicentro do ebola no Congo",
+   "titulo": "Surto passa de 13.600 casos e 6.800 mortes, e o CDC diz que ele se espalha mais rápido que os anteriores",
+   "texto": "Até 19/12, o Congo somava 13.637 casos confirmados e 6.843 mortes, com letalidade perto de 50%, segundo o CDC americano, que descreve um surto que se espalha 'substancialmente mais rápido' que os anteriores. A OMS conta 125 ataques a serviços de saúde e acompanhamento de só 74% dos contatos, abaixo da meta de 95%. No teste de vacinas Tumaini, em Bunia, já há mais de 600 participantes, agora com três candidatas, incluindo a da Moderna.",
+   "fontes": [
+    {
+     "titulo": "Contagion Live: Ebola Outbreak Nears 13,700 Cases as DRC Deaths Top 6800",
+     "url": "https://www.contagionlive.com/view/ebola-outbreak-nears-13700-cases-as-drc-deaths-top-6800"
+    },
+    {
+     "titulo": "OMS: Ebola disease caused by Bundibugyo virus – DRC (DON636)",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "EUA"
+   ],
+   "historia": "regulacao-ia-agencia-federal-eua",
+   "titulo": "Altman propõe agência federal que imponha limites de capacidade às IAs mais avançadas e possa inspecionar laboratórios",
+   "oque": "O presidente-executivo da OpenAI, Sam Altman, defendeu na quarta (23), no X, a criação de uma agência federal para supervisionar só os poucos laboratórios que fazem os sistemas mais avançados, 'razoavelmente capazes de causar dano catastrófico'. Ela fixaria limites comuns de capacidade, que só poderiam ser ultrapassados com um 'caso de segurança' aprovado, e poderia inspecionar o desenvolvimento dentro das empresas. Altman diz que, no futuro, será preciso limitar o quão inteligente a IA pode ser em relação às pessoas.",
+   "contexto": "A proposta chega depois de semanas de incidentes com agentes de IA e de outra ideia do setor: em novembro, Dario Amodei, da Anthropic, propôs uma lei que obrigaria as empresas a esperar de 60 a 90 dias antes de usar um modelo novo para criar outro mais avançado. Altman argumenta que uma agência é melhor que uma lei fixa porque a tecnologia muda rápido demais, e prefere regras nacionais às estaduais, como as da Califórnia. Pela lente de Relações Internacionais, ele quer que a agência represente os EUA na criação de padrões globais, um papel parecido com o que órgãos nucleares tiveram na Guerra Fria.",
+   "lados": "Altman diz que a OpenAI já 'desacelerou substancialmente' seus avanços por conta própria, sem dar números. O senador democrata Mark Warner disse à CNBC duvidar que a agência saia, porque exige lei do Congresso. Críticos apontam o risco de grandes empresas desenharem regras que dificultem a entrada de concorrentes, e a Casa Branca não comentou; dias atrás, ela orientou as agências a aplicar as leis que já existem à IA, em vez de criar novas.",
+   "proximo": "Altman e Greg Brockman já levaram o plano ao Congresso e ao governo. A nova legislatura toma posse em 3 de janeiro, e a Anthropic diz que adiou para janeiro o treino do próximo modelo. Observe se algum projeto de lei adota a ideia e como reagem Casa Branca e estados.",
+   "fontes": [
+    {
+     "titulo": "SiliconANGLE: Sam Altman wants the US government to create a federal agency to regulate AI systems",
+     "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+    },
+    {
+     "titulo": "Stock Analysis: OpenAI's Altman asks US to cap how smart AI can get",
+     "url": "https://stockanalysis.com/news/altman-federal-agency-cap-ai-intelligence/"
+    },
+    {
+     "titulo": "Quartz: Sam Altman wants a federal agency to eventually cap AI intelligence",
+     "url": "https://qz.com/sam-altman-federal-agency-ai-limits-122426"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia",
+    "EUA"
+   ],
+   "historia": "ucrania-tregua-natal",
+   "titulo": "Primeira trégua de Natal na Ucrânia segura os ataques de longo alcance, mas os dois lados acusam violações no front",
+   "oque": "A pausa de 48 horas, intermediada pelos EUA, começou às 23h01 de quarta (24) e termina às 23h01 desta sexta (25), no horário de Kiev. Nenhum lado relatou ataques aéreos profundos desde então. Zelensky diz que a Rússia violou a trégua com drones FPV, artilharia e tiros nas cidades da linha de frente, com mortos e feridos; o Ministério da Defesa russo alega 346 violações ucranianas, e Putin disse que a trégua 'está sendo respeitada pelos dois lados'.",
+   "contexto": "É a primeira de três tréguas acertadas: a segunda vai de 31/12 a 2/1, e a terceira de 6 a 8/1, perto do Natal ortodoxo. O Comando Europeu dos EUA montou uma missão de monitoramento com representantes da inteligência militar dos dois países. Antes da pausa, um ataque russo maciço matou entre 17 e 23 pessoas, conforme a fonte. Para RI, o arranjo é típico de 'medidas de construção de confiança': pausas curtas e verificáveis que testam canais de comunicação antes de qualquer cessar-fogo amplo.",
+   "lados": "Kiev agradece a mediação americana e pede que Washington pressione por um cessar-fogo completo. Moscou não respondeu aos pedidos de prorrogação e trata as violações como 'sem consequência significativa'. As alegações de violações de cada lado não foram verificadas de forma independente.",
+   "proximo": "A trégua acaba nesta noite. O sinal a observar é se os ataques de longo alcance voltam no sábado e se a segunda pausa, em 31/12, sai como previsto.",
+   "fontes": [
+    {
+     "titulo": "Euronews: Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire",
+     "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+    },
+    {
+     "titulo": "ABC7/AP: Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+     "url": "https://abc7ny.com/story/ukraine-russia-both-allege-christmas-ceasefire-violations-truce-begins/20193196/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Justiça",
+    "Transparência"
+   ],
+   "historia": "ice-localizador-detentos",
+   "titulo": "Juíza manda o ICE devolver ao localizador online milhares de detentos que 'sumiram' do sistema",
+   "oque": "A juíza federal Allison Burroughs, de Massachusetts, suspendeu na quinta (24) a mudança que, desde setembro, tirou do localizador online do ICE as pessoas com ordem final de deportação. A decisão vale enquanto o processo, movido por grupos de defesa jurídica de imigrantes, segue na Justiça.",
+   "contexto": "O localizador é a ferramenta que advogados e famílias usam há mais de 15 anos para saber onde um preso está, o que é condição para visitar, contratar defesa ou entrar com recursos. A mudança, revelada pela AP, não foi anunciada e atingiu 'milhares' de detidos, sem número exato. A juíza disse que esconder a localização pode levar a detenções mais longas e à perda da chance de buscar remédios legais.",
+   "lados": "O governo argumentou que a Justiça não deve interferir na administração do Executivo e que há outros meios de localizar presos. A juíza rejeitou esse ponto, citando provas de que esses meios costumam ser lentos ou falhos. A ACLU chamou a política de 'tão cruel quanto ilegal'; o ICE não comentou.",
+   "proximo": "O governo pode recorrer ao Tribunal de Apelações do 1º Circuito. Observe quando o ICE volta a mostrar os dados e se a decisão se soma a outras que limitam as deportações rápidas, como a de Guantánamo e a dos refugiados somalis.",
+   "fontes": [
+    {
+     "titulo": "PBS/AP: Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+     "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker"
+    },
+    {
+     "titulo": "Courthouse News: A judge orders ICE to restore detainee locations",
+     "url": "https://www.courthousenews.com/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Cuba",
+    "Irã",
+    "EUA"
+   ],
+   "historia": "eua-cuba-pressao-militar",
+   "titulo": "Na véspera de Natal, Trump chama Cuba de 'nação fracassada' e diz que o Irã 'é melhor se comportar'",
+   "texto": "Perguntado sobre mudança de regime em Cuba, em meio a relatos de mais tropas em Guantánamo, Trump disse 'vamos ver o que acontece' e que Rubio conversa 'muito' com Havana. Sobre o Irã, disse que se o país não se comportar 'não vai durar muito'. O Comando Sul dos EUA só confirmou exercícios no Caribe; o número de tropas não é oficial.",
+   "fontes": [
+    {
+     "titulo": "Fox News: Trump weighs in on Iran, Cuba during Christmas Eve remarks",
+     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+    },
+    {
+     "titulo": "CiberCuba: Guantánamo day by day",
+     "url": "https://en.cibercuba.com/noticias/2026-12-23-u1-e199370-s27061-nid348999-guantanamo-dia-dia-cronologia-despliegue-marines"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Religião",
+    "Tecnologia e IA",
+    "Conflitos"
+   ],
+   "historia": "papa-leao-natal-2026",
+   "titulo": "Papa Leão XIV pede no Natal um 'despertar das consciências' diante da IA e cita Sudão, Ucrânia e Gaza",
+   "texto": "Na bênção Urbi et Orbi, para cerca de 25 mil pessoas, o papa disse que o ritmo da tecnologia exige vigilância e criticou subordinar a vida humana a interesses econômicos e de poder. Ele afirmou que Gaza não recebe ajuda suficiente e citou 'graves violações do direito humanitário'.",
+   "fontes": [
+    {
+     "titulo": "Devdiscourse/Reuters: Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+     "url": "https://www.devdiscourse.com/article/international/4025871-pope-leo-issues-christmas-wake-up-call-over-ai-and-global-wars"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "Oriente Médio",
+    "Gaza",
+    "Israel"
+   ],
+   "historia": "gaza-pos-cessar-fogo",
+   "titulo": "Exército de Israel diz que soldado sequestrado em 7 de outubro provavelmente morreu em bombardeio israelense",
+   "texto": "Segundo o Exército, o sargento Tamir Nimrodi, de 18 anos, morreu dois dias após o sequestro, num prédio atingido sem que se soubesse da presença de reféns. Nesta sexta, Israel bombardeou três pontos em Gaza, sem feridos relatados; o Ministério da Saúde local diz que mais de 1.800 morreram desde o cessar-fogo de outubro de 2025.",
+   "fontes": [
+    {
+     "titulo": "AP via ClickOnDetroit: Israel says soldier likely killed by Israeli strikes after abducted by Hamas",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/25/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-and-other-mideast-news/"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Mundo",
+   "temas": [
+    "Líbia",
+    "África",
+    "Sucessão"
+   ],
+   "historia": "libia-hifter-sucessao",
+   "titulo": "Khalifa Hifter passa o comando das forças do leste da Líbia ao filho Saddam",
+   "texto": "O anúncio veio no discurso dos 75 anos da independência líbia, sem explicação. O Alto Conselho de Estado, de Trípoli, rejeitou a nomeação, o que mantém o país dividido entre dois governos rivais.",
+   "fontes": [
+    {
+     "titulo": "AP via ClickOnDetroit: Mideast news",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/25/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-and-other-mideast-news/"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Governo Lula"
+   ],
+   "historia": "lula-terceiro-mandato",
+   "titulo": "Em mensagem de Natal, Lula comemora o fim da escala 6x1 e a proibição das bets e promete transporte grátis aos fins de semana",
+   "texto": "No pronunciamento de quinta (24), o presidente citou desemprego recorde de baixa e mais de 10 milhões de empregos em quatro anos. Para 2027, prometeu imposto zero na cesta básica, luz e gás grátis para os mais pobres e transporte público gratuito nos fins de semana. São promessas do governo; custos e fontes de recursos não foram detalhados.",
+   "fontes": [
+    {
+     "titulo": "Agência Gov: Lula defende Brasil democrático e soberano, mais desenvolvido e mais justo",
+     "url": "https://agenciagov.ebc.com.br/noticias/202612/pronunciamento-presidente-lula-natal-2026"
+    },
+    {
+     "titulo": "A Tribuna: Lula celebra fim da escala 6x1 e das bets em pronunciamento de Natal",
+     "url": "https://www.atribuna.com.br/noticias/brasil-e-economia/lula-celebra-fim-da-escala-6x1-e-das-bets-em-pronunciamento-de-natal-1.541411"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Agricultura",
+    "Congresso"
+   ],
+   "historia": "farm-bill-2026",
+   "titulo": "Trump sanciona a nova Lei Agrícola, com custo projetado de US$ 1,4 trilhão em dez anos",
+   "texto": "A lei, de 1.370 páginas, foi assinada em Mar-a-Lago e renova os programas agrícolas e o vale-alimentação SNAP por cinco anos. Ela libera a venda o ano todo da gasolina E15 e obriga o USDA a repassar ao comitê de investimentos estrangeiros (CFIUS) dados sobre terras compradas por estrangeiros.",
+   "fontes": [
+    {
+     "titulo": "The Tribune: Trump signs 2026 Farm Bill into law",
+     "url": "https://tribuneindia.com/news/2026-farm-bill/trump-signs-2026-farm-bill-into-law-provides-5-year-certainty-for-us-farmers"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Chips",
+    "Irã",
+    "Controle de exportação"
+   ],
+   "historia": "chips-ia-controle-exportacao",
+   "titulo": "Chips da Nvidia contrabandeados aparecem em drones iranianos usados contra tropas dos EUA, diz o NYT",
+   "texto": "Segundo autoridades ouvidas pelo jornal, módulos Jetson Orin e Thor chegaram ao Irã via intermediários no Sudeste Asiático e na China. A Nvidia diz se opor ao uso militar de seus produtos; Trump minimizou, dizendo que os chips 'não são muito bons'. O caso reforça o pacote de controle de chips que aguarda sanção.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+     "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases"
+    },
+    {
+     "titulo": "Inquirer: U.S. chips powered Iranian drones that attacked American forces",
+     "url": "https://www.inquirer.com/news/nation-world/us-chips-iran-drones-nvidia-amd-smuggling-china-huang-lutnick-trump-20261222.html"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Economia",
+   "temas": [
+    "EUA",
+    "Emprego",
+    "Mercados"
+   ],
+   "historia": "economia-eua-emprego",
+   "titulo": "Pedidos de seguro-desemprego nos EUA têm a menor média em quatro semanas desde 1969",
+   "texto": "Foram 181 mil novos pedidos na semana até 19/12, abaixo dos 190 mil esperados, e a média de quatro semanas caiu a 184,5 mil. O dado contrasta com o relatório de novembro, que mostrou corte de 6 mil vagas; o de dezembro sai em 8 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "Stock Analysis: US jobless claims hold at 181,000 as four-week average falls to lowest since 1969",
+     "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Economia",
+   "temas": [
+    "Mercados",
+    "EUA",
+    "China",
+    "Brasil"
+   ],
+   "historia": "mercados-fim-de-ano",
+   "titulo": "Bolsas de Nova York sobem no pregão curto de Natal, e juro de 10 anos fica em 5,03%",
+   "texto": "Na quinta (24), o Dow subiu 0,86%, o S&P 500 0,74% e o Nasdaq 0,63%, embalados pela prorrogação da trégua comercial com a China. No Brasil, o Ibovespa fechou a última sessão antes do Natal (23) em alta de 0,63%, aos 166.987 pontos, e o dólar a R$ 5,65; a B3 só reabre na segunda (28).",
+   "fontes": [
+    {
+     "titulo": "Motley Fool: Stock Market Today, Dec. 24",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+    },
+    {
+     "titulo": "InfoMoney: Ibovespa sobe com equipe de Trabuco e chega ao Natal perto dos 167 mil pontos",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "palmeiras-reforcos-2027",
+   "titulo": "Palmeiras deve anunciar Lucas Barbosa na segunda e manda a promessa Erick Belé ao Bragantino",
+   "texto": "Segundo a ESPN, o meia-atacante, ex-Santos e destaque do Bragantino, já fez exames e terá contrato de cinco temporadas. O negócio envolve a ida de Belé, de 19 anos, que se apresenta à seleção sub-20 em 4 de janeiro. Valores não foram confirmados oficialmente.",
+   "fontes": [
+    {
+     "titulo": "ESPN: Palmeiras fecha detalhes para vender Erick Belé e anunciar Lucas Barbosa",
+     "url": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17673938/palmeiras-detalhes-vender-erick-bele-ao-red-bull-bragantino-e-anunciar-lucas-barbosa"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Esportes",
+   "temas": [
+    "NBA",
+    "Nova York"
+   ],
+   "historia": "nba-natal-2026",
+   "titulo": "NBA tem cinco jogos no Natal, e os Knicks abrem o dia contra os Spurs ao meio-dia",
+   "texto": "Depois de Spurs x Knicks (12h, horário de NY), vêm Heat x Celtics, 76ers x Lakers, Thunder x Timberwolves e Nuggets x Warriors, às 22h30, todos na ABC/ESPN.",
+   "fontes": [
+    {
+     "titulo": "NBA.com: NBA on Christmas Day schedule 2026-27",
+     "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Bilheteria"
+   ],
+   "historia": "bilheteria-natal-2026",
+   "titulo": "'Jumanji: Mundo Aberto' estreia no Natal, mas 'Vingadores: Doutor Destino' deve seguir no topo",
+   "texto": "O novo Jumanji é projetado para estrear com US$ 45 a 50 milhões, enquanto Doutor Destino deve somar mais US$ 115 a 125 milhões no fim de semana. Com 'Duna: Parte Três' também em cartaz, o mercado fala em possível recorde de bilheteria de Natal; são projeções.",
+   "fontes": [
+    {
+     "titulo": "Gold Derby via Yahoo: 'Jumanji: Open World' eyes $50M debut",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jumanji-open-world-eyes-50m-203000687.html"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima e meio ambiente",
+    "Ciência"
+   ],
+   "historia": "atribuicao-climatica-2026",
+   "titulo": "Cientistas do WWA listam cinco extremos de 2026 agravados pelo aquecimento, incluindo o calor na Copa do Mundo",
+   "texto": "Na revisão do ano, o grupo World Weather Attribution conclui que a mudança climática quase dobrou a chance de calor perigoso nos jogos da Copa na América do Norte e tornou o clima de incêndio na Espanha ao menos 20 vezes mais provável. Já as cheias em Assam, na Índia, foram ligadas sobretudo ao uso do solo, não ao clima.",
+   "fontes": [
+    {
+     "titulo": "Mongabay: Five extreme weather events in 2026 where climate change played a central role",
+     "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde",
+    "Remédios",
+    "FDA"
+   ],
+   "historia": "fda-lorundrostat",
+   "titulo": "FDA aprova lorundrostat, segundo remédio de uma nova classe contra pressão alta resistente",
+   "texto": "O comprimido da Mineralys bloqueia a produção de aldosterona e, num estudo com mais de mil pacientes, baixou a pressão sistólica em 19 mmHg, contra 11,6 do placebo. Chega às farmácias no início de janeiro, a US$ 900 por mês no preço de atacado.",
+   "fontes": [
+    {
+     "titulo": "Yahoo Health: New Drug for Uncontrolled Blood Pressure Gets FDA Okay",
+     "url": "https://health.yahoo.com/conditions/cardiovascular/hypertension/articles/drug-uncontrolled-blood-pressure-gets-210239703.html"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "ONU",
+   "temas": [
+    "Conselho de Segurança",
+    "Justiça internacional",
+    "Rússia"
+   ],
+   "historia": "onu-mecanismo-residual-tribunais",
+   "titulo": "Rússia veta plano para fechar o mecanismo que herdou os tribunais de Ruanda e da ex-Iugoslávia",
+   "texto": "O texto teve 9 votos a favor, 1 contra e 5 abstenções, entre elas a da China. Moscou quer prazo fixo, transferência de condenados a seus países e investigação sobre a morte de Ratko Mladić; França e Reino Unido dizem que o veto bloqueia economia de custos e um fechamento ordenado.",
+   "fontes": [
+    {
+     "titulo": "UN Press: Security Council Remains Divided over Future of International Residual Mechanism",
+     "url": "https://press.un.org/en/2026/sc16557.doc.htm"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Nova Jersey",
+    "Clima"
+   ],
+   "historia": "tempestade-natal-nyc",
+   "titulo": "Tempestade de véspera de Natal bate recorde de chuva no Central Park e alaga Queens e o litoral de NJ",
+   "texto": "Nova York teve 2,5 polegadas (cerca de 64 mm), um dos dias de dezembro mais chuvosos da história, com Howard Beach e uma estação de metrô em Times Square alagadas. LaGuardia, JFK e Newark concentraram atrasos e cancelamentos, e quase 20 mil clientes ficaram sem luz no estado; a chuva se afasta nesta manhã.",
+   "fontes": [
+    {
+     "titulo": "Fox Weather: Christmas storm drenches Northeast",
+     "url": "https://www.foxweather.com/weather-news/northeast-drenched-christmas-storm-flooding-winds-disrupt-travel"
+    },
+    {
+     "titulo": "Al Jazeera: Raging storm leaves more than 250,000 US homes powerless before Christmas",
+     "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Por que a Ucrânia celebra o Natal em 25 de dezembro, e a Rússia em 7 de janeiro",
+  "texto": "Até 2023, a Ucrânia celebrava o Natal oficial em 7 de janeiro, como a Rússia, porque a Igreja Ortodoxa seguia o calendário juliano, 13 dias atrás do gregoriano. Em julho de 2023, Zelensky sancionou uma lei que mudou o feriado para 25 de dezembro, apresentada como forma de abandonar a 'herança russa', depois que a Igreja Ortodoxa da Ucrânia também adotou o novo calendário. Por isso as tréguas de agora cobrem as duas datas: 24 a 26 de dezembro e 6 a 8 de janeiro. Em RI, é um exemplo de como identidade e religião viram instrumentos de soberania em conflitos.",
+  "fontes": [
+   {
+    "titulo": "Time: Ukraine Moves Christmas Day",
+    "url": "https://time.com/6299425/ukraine-moves-christmas-day"
+   },
+   {
+    "titulo": "Kyiv Independent: Zelensky signs law",
+    "url": "https://kyivindependent.com/zelensky-signs-law/"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm destaque ou nota hoje. Pelas suas avaliações, os destaques ficaram com IA e regulação, geopolítica e imigração. Seu pedido sobre a Anthropic e a lei contra IA perigosa já foi atendido em edição anterior; o destaque de Tecnologia continua esse tema. A eleição brasileira que você segue terminou em 25/10. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, citada no destaque sobre a proposta da OpenAI, concorrente dela; o texto traz o que cada lado propõe. Avisos: as violações da trégua são alegações das partes, e as mortes antes da pausa variam entre 17 (Euronews) e 23 (AP). O reforço de tropas em Guantánamo não foi confirmado oficialmente. Os dados sobre chips em drones iranianos vêm de autoridades anônimas ao NYT e não foram verificados de forma independente. O custo da Lei Agrícola é projeção citada pela imprensa, e as promessas de Lula são do governo. A bilheteria é projeção. A aprovação do lorundrostat (21/12), a lei agrícola (23/12), o veto russo (23/12) e o relatório do NYT (22/12) são de dias anteriores, mas não tinham saído aqui. As leituras de RI nos destaques e no Vale Saber são análise do jornal. Vaticano, Deadline, Gold Derby e ECDC não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-25T11:57:51+00:00"
+}
