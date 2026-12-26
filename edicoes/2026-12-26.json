@@ -1,0 +1,401 @@
+{
+ "data": "2026-12-26",
+ "manchete": "Finlândia derruba o que diz ser um míssil de cruzeiro russo, primeiro combate em seu território desde a Segunda Guerra; Trump promete sancionar lei que aperta o acesso da China a chips de IA, e o Sudão acusa a Etiópia de 'declaração de guerra'",
+ "abertura": "O fim do feriado de Natal trouxe três sinais de tensão entre Estados: um míssil russo abatido em solo da OTAN, uma nova frente na disputa tecnológica entre EUA e China e o risco de a guerra do Sudão virar conflito regional. Na Ucrânia, a primeira trégua de Natal acabou com mísseis sobre Kiev uma hora depois do prazo.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Diretor da OMS para a África vai ao epicentro do ebola no Congo",
+   "titulo": "Mortes pelo ebola no Congo passam de 7.000, e a violência continua travando a resposta",
+   "texto": "O Ministério da Saúde do Congo informou neste sábado 7.021 mortes e 13.946 casos confirmados; a AP chama o surto de o de propagação mais rápida do mundo. Pelo balanço do Africa CDC até 22/12, a letalidade está em 50,2%, e Uganda, Quênia, Nigéria e França já contiveram seus casos importados. A ONU relata ataques de drones e combates em Ituri, Kivu do Norte e Kivu do Sul: desde 18/12, pelo menos sete ONGs suspenderam trabalho em Ituri, e seis agentes da resposta ficaram feridos em Mambasa.",
+   "fontes": [
+    {
+     "titulo": "AP (via WDIV): Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/"
+    },
+    {
+     "titulo": "The Star (Quênia): Ebola death toll reaches 6,959 as Africa CDC calls for sustained response",
+     "url": "https://www.the-star.co.ke/news/2026-12-25-ebola-death-toll-reaches-6959-as-africa-cdc-calls-for-sustained-response"
+    },
+    {
+     "titulo": "UN News: World News in Brief — DR Congo Ebola response disrupted",
+     "url": "https://news.un.org/en/story/2026/12/1169058"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "OTAN",
+    "Finlândia"
+   ],
+   "historia": "finlandia-missil-russo",
+   "titulo": "Finlândia abate o que diz ser 'muito provavelmente' um míssil de cruzeiro russo armado, e registra nova violação do seu espaço aéreo",
+   "oque": "Na quarta (23), um caça finlandês derrubou um objeto vindo da Rússia sobre Pihtipudas, no centro do país, depois de cerca de 35 minutos no espaço aéreo finlandês. Na sexta (25), o presidente Alexander Stubb disse que era 'muito provavelmente' um míssil Kh-101, lançado de avião e carregado de explosivos; ninguém se feriu. Na noite de sexta, o ministro da Defesa, Antti Häkkänen, informou que uma aeronave, suspeita de ser militar russa, violou o espaço aéreo finlandês sobre o Báltico.",
+   "contexto": "Segundo o comandante da Força Aérea, foi provavelmente o primeiro combate contra um alvo hostil em território finlandês desde a Segunda Guerra, e a Reuters diz ser a primeira interceptação de míssil de cruzeiro na região nórdica e báltica durante a guerra na Ucrânia. O objeto caiu a cerca de 30 km de um depósito de munições em Haapajärvi, um dos motivos da decisão de abatê-lo. A Finlândia, que tem 1.340 km de fronteira com a Rússia, abandonou décadas de neutralidade e entrou na OTAN em 2023. O caso se soma aos mísseis russos que caíram na Polônia em julho e novembro: na lente de RI, cada incidente testa até onde a aliança reage sem escalar.",
+   "lados": "Stubb disse que nada indica, 'pelo menos até agora', um ato deliberado contra a Finlândia e que não há ameaça militar direta, mas chamou o caso de 'muito sério'. O premiê Petteri Orpo falou em ato 'imprudente e perigoso' com risco real de escalada, e o governo convocou o embaixador russo. O Kremlin disse que vai esperar a investigação antes de comentar. O secretário-geral da OTAN, Mark Rutte, atribuiu o incidente à guerra russa na Ucrânia, e a UE, por Kaja Kallas e Ursula von der Leyen, condenou as 'provocações' de Moscou.",
+   "proximo": "A investigação finlandesa deve confirmar o tipo de míssil e sua trajetória. Vale observar se Helsinque pede consultas formais à OTAN (Artigo 4), o que ainda não foi anunciado, e se a aliança muda regras para abater mísseis e drones perto das fronteiras, como a Polônia vem pedindo.",
+   "fontes": [
+    {
+     "titulo": "Reuters (via Yahoo): Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
+    },
+    {
+     "titulo": "Al Jazeera: Finland says it likely shot down an armed Russian cruise missile",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+     "titulo": "CBS News: Finnish president says downed object was 'highly likely' a Russian cruise missile",
+     "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Política internacional e geopolítica",
+    "China",
+    "Comércio"
+   ],
+   "historia": "eua-china-chips-ia-lei",
+   "titulo": "Trump diz que vai sancionar lei que restringe o acesso da China a chips de IA, e Pequim promete 'contramedidas resolutas'",
+   "oque": "Na quinta (24), em Mar-a-Lago, Trump disse que vai assinar a lei, aprovada por unanimidade na Câmara e no Senado, que reforma o controle de exportação de chips avançados. O texto dá ao Congresso mais poder sobre licenças de exportação, exige recursos contra contrabando e rastreamento de chips e pressiona aliados, como Holanda e Japão, a não vender à China equipamentos de fabricação de chips. Trump disse que a lei 'pode causar muitos problemas', mas que vai sancioná-la.",
+   "contexto": "Chips como os da Nvidia são hoje o principal gargalo da corrida de IA, e Washington tenta manter a dianteira restringindo o que a China pode comprar. A lei ganhou força depois de revelações de que chips avançados da Nvidia chegaram à China apesar das restrições e de reportagens sobre chips contrabandeados em drones iranianos. Ela chega dias depois de EUA e China prorrogarem até julho de 2027 a trégua comercial que mantém tarifas baixas e alivia restrições a terras raras. Na lente de RI, é o Congresso limitando a margem do presidente numa política que Trump vinha usando como moeda de negociação com Pequim.",
+   "lados": "Trump disse querer 'proteger nossos chips de ponta, mas vender os outros', e lembrou que a lei deixa detalhes a critério do presidente. A China disse que o texto é 'um sério desvio' do entendimento entre Trump e Xi, que 'fere a soberania de outros países' ao forçá-los a seguir regras americanas, e prometeu 'contramedidas resolutas'. Segundo a Reuters, Pequim estuda novas restrições amplas à exportação de terras raras, possivelmente uma proibição total, se a lei entrar em vigor; isso não foi anunciado oficialmente.",
+   "proximo": "Observe a data da sanção, a resposta concreta da China sobre terras raras e se a trégua comercial prorrogada sobrevive. Empresas como Nvidia, AMD e ASML terão de se adaptar às novas exigências de rastreamento e licenças.",
+   "fontes": [
+    {
+     "titulo": "AP (via KCRA): Trump says he will sign a bill curbing China's access to advanced US computing chips",
+     "url": "https://www.kcra.com/article/us-fragile-trade-truce-china-ai-chip-access/74794059"
+    },
+    {
+     "titulo": "Reuters (via Yahoo): Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Sudão",
+    "Etiópia",
+    "Chifre da África"
+   ],
+   "historia": "sudao-etiopia-fronteira",
+   "titulo": "Sudão acusa a Etiópia de 'declaração de guerra' depois de ataque das RSF vindo do território etíope",
+   "oque": "Na sexta (25), o Exército sudanês disse ter repelido, perto da passagem de Gallabat, no estado de Gadarif, combatentes das Forças de Apoio Rápido (RSF) que cruzaram a fronteira a partir da Etiópia; os atacantes recuaram para o lado etíope. Neste sábado, o chanceler Mohieddin Salem chamou os ataques de 'declaração de guerra' da Etiópia e pediu intervenção internacional imediata. Fontes militares sudanesas também atribuem à Etiópia drones que atingiram cidades do Sudão; essas alegações não foram verificadas de forma independente.",
+   "contexto": "A guerra entre o Exército e as RSF começou em abril de 2023 e já matou dezenas de milhares de pessoas e deslocou cerca de 13 a 14 milhões. Os dois vizinhos trocam acusações há anos: Cartum diz que Adis Abeba apoia as RSF, e a Etiópia acusa o Sudão de apoiar rebeldes no Tigré; ambos negam. A região fértil de al-Fashaga, disputada pelos dois países, já teve confrontos em 2020 e 2021. Na lente de RI, o risco é a guerra civil sudanesa ganhar uma dimensão interestatal num Chifre da África já instável, com o Egito alertando para o alastramento.",
+   "lados": "O Sudão diz que as RSF se reuniram dentro da Etiópia para atacar e que a ofensiva visa desestabilizar o país e abrir um conflito regional. A Etiópia 'rejeita categoricamente' responsabilidade pelas RSF, pediu cessar-fogo e evitou acusações; o premiê Abiy Ahmed havia prometido não permitir ataques ao Sudão a partir do território etíope. O bloco regional IGAD elogiou a declaração etíope. As RSF não se manifestaram nas reportagens consultadas.",
+   "proximo": "Vale acompanhar se há resposta formal da União Africana ou do Conselho de Segurança, se os combates se repetem em Gadarif e Kassala e se Catar, Arábia Saudita, Reino Unido e EUA, citados por Cartum como mediadores, avançam em alguma iniciativa.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Sudan says Ethiopian 'aggression' through RSF is a 'declaration of war'",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
+    {
+     "titulo": "Al Jazeera: What's happening along the Sudan-Ethiopia border?",
+     "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+    },
+    {
+     "titulo": "Al Jazeera (via Yahoo): Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+     "url": "https://www.yahoo.com/news/world/articles/sudan-says-army-clashing-rsf-100412984.html"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Rússia",
+    "Ucrânia"
+   ],
+   "historia": "ucrania-tregua-natal",
+   "titulo": "Rússia ataca Kiev com mísseis balísticos uma hora depois do fim da trégua de Natal",
+   "texto": "Explosões atingiram Kiev depois da meia-noite deste sábado: 11 pessoas ficaram feridas, um prédio residencial foi danificado e parte da cidade ficou sem água; há relatos de um morto ainda não consolidados. Estão previstas mais duas pausas de 48 horas, no Ano-Novo (30/12 a 1/1) e no Natal ortodoxo (5 a 7/1).",
+   "fontes": [
+    {
+     "titulo": "NV (Ucrânia): Russia attacks Kyiv with ballistic missiles after truce ends",
+     "url": "https://english.nv.ua/nation/ukraine-russia-truce-ends-kyiv-hit-in-first-attack-after-ceasefire-50671036.html"
+    },
+    {
+     "titulo": "NPR: Russia hits Kyiv with missiles after Christmas truce ends",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Oriente Médio",
+    "Irã",
+    "Iraque",
+    "EUA"
+   ],
+   "historia": "kataib-hezbollah-kuwait",
+   "titulo": "Milícia iraquiana pró-Irã diz ter atacado base dos EUA no Kuwait com drone",
+   "texto": "O Kataib Hezbollah reivindicou o ataque de quinta (25) como resposta a um bombardeio atribuído aos EUA que matou três iranianos e um comandante do grupo no sul do Iraque na segunda; não há relato de vítimas. É o primeiro ataque reivindicado pelo grupo desde o colapso do cessar-fogo Irã-EUA de abril, e o Kuwait falou em 'escalada perigosa' e cobrou o Iraque.",
+   "fontes": [
+    {
+     "titulo": "The National: Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/"
+    },
+    {
+     "titulo": "Times of Israel: Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
+     "url": "https://www.timesofisrael.com/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "Cuba",
+    "Caribe",
+    "EUA"
+   ],
+   "historia": "eua-cuba-pressao-militar",
+   "titulo": "Trinidad e Tobago retira diplomatas de Cuba citando risco de intervenção militar dos EUA",
+   "texto": "O governo de Kamla Persad-Bissessar, aliada de Trump, rebaixou a presença diplomática em Havana, mas mantém relações consulares; os EUA elogiaram, e Cuba falou em 'submissão total' a Washington. Perguntado sobre ação militar, Trump disse apenas: 'Vamos ver o que acontece com Cuba'.",
+   "fontes": [
+    {
+     "titulo": "PBS/AP: Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+     "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Governo Lula"
+   ],
+   "historia": "lula-ministerio-2027",
+   "titulo": "Lula tem 18 de 41 ministros definidos e pode anunciar o restante a partir deste sábado",
+   "texto": "Já estão confirmados nomes como Trabuco (Fazenda), Alckmin (nova pasta da Segurança Pública), Audo Faleiro (Itamaraty), Camilo Santana (Casa Civil) e Boulos (Secretaria-Geral); Lula faz live com André Janones às 11h, e a imprensa diz que o resto sai de uma vez ou até a próxima semana. O quarto mandato começa em 5 de janeiro, e a ida de parlamentares para ministérios abre 14 vagas para suplentes.",
+   "fontes": [
+    {
+     "titulo": "O Tempo: Lula faz live com Janones neste sábado em meio à expectativa de mais anúncio de ministros",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/25/lula-faz-live-com-janones-neste-sabado-26-12-em-meio-a-expectativa-de-mais-anuncio-de-ministros"
+    },
+    {
+     "titulo": "TV Sim Brasil: Troca de ministros de Lula abre 14 vagas no Congresso em 2027",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/26/troca-ministros-lula-abre-14-vagas-no-congresso"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Rússia",
+    "Inteligência"
+   ],
+   "historia": "servia-explosoes-russia",
+   "titulo": "Trump questiona suspeita de sabotagem russa nas explosões que mataram 20 na Sérvia",
+   "texto": "'Por que seria a Rússia?', disse Trump na quinta, sugerindo que pode ter sido acidente, embora fontes ouvidas pela AP digam que agências dos EUA e aliadas suspeitam do GRU, a inteligência militar russa, com uso de drones. As explosões de 12/12 na fábrica Prva Iskra deixaram 20 mortos e mais de 1.700 feridos; Moscou nega, e as conclusões de inteligência são preliminares.",
+   "fontes": [
+    {
+     "titulo": "AP (via KCCI): Trump questions suspected Russian sabotage behind Serbia blasts",
+     "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Detenção",
+    "Dados"
+   ],
+   "historia": "ice-mortes-detencao",
+   "titulo": "ICE publica vídeo de Natal pedindo 'deportações em massa' num ano recorde de mortes sob custódia",
+   "texto": "Na véspera de Natal, o perfil oficial do ICE no X postou o vídeo 'Tudo o que queremos de Natal são deportações em massa', com agentes apontando armas para uma casa. Pelos comunicados do próprio ICE compilados pelo pesquisador Austin Kocher, 2026 chegou a 32 mortes em detenção no ano civil, empatando com o recorde de 2004; a Bloomberg Law contou 37 no ano fiscal encerrado em setembro.",
+   "fontes": [
+    {
+     "titulo": "IBTimes UK: ICE makes mass deportations its Christmas wish after recording the most detainee deaths in its history",
+     "url": "https://www.ibtimes.co.uk/ice-christmas-eve-mass-deportations-backlash-1840890"
+    },
+    {
+     "titulo": "Austin Kocher: ICE reports two more detention deaths, tying the deadliest year on record",
+     "url": "https://austinkocher.substack.com/p/ice-reports-two-more-detention-deaths"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Brasil",
+    "Salário mínimo"
+   ],
+   "historia": "salario-minimo-2027",
+   "titulo": "Decreto fixa salário mínimo de R$ 1.743 em 2027, alta de 7,5%",
+   "texto": "O reajuste soma o INPC de 12 meses até novembro (4,89%) ao crescimento do PIB de 2025 (2,5%, o teto de ganho real permitido pela regra fiscal) e vale de 1º de janeiro. O valor também corrige aposentadorias do INSS, o BPC e o seguro-desemprego, e a hora mínima sobe de novo em dezembro de 2027, quando a jornada cai para 40 horas com o fim da escala 6x1.",
+   "fontes": [
+    {
+     "titulo": "CNN Brasil: Governo publica decreto e confirma salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027",
+     "url": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol internacional",
+    "Premier League"
+   ],
+   "historia": "premier-league-boxing-day",
+   "titulo": "Premier League tem rodada de Boxing Day com o Arsenal seis pontos à frente",
+   "texto": "Sete jogos acontecem neste sábado, incluindo Newcastle x Manchester City (vice-líder, 31 pontos), às 15h de Nova York, e Hull x Liverpool; o líder Arsenal (37) só joga no domingo, contra o Crystal Palace.",
+   "fontes": [
+    {
+     "titulo": "NigFooty: Premier League Boxing Day fixtures and updated table",
+     "url": "https://www.nigfooty.com/2026/12/premier-league-boxing-day-fixtures-and.html"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "botafogo-tecnico-2027",
+   "titulo": "Botafogo contrata o uruguaio Paulo Pezzolano como técnico para 2027",
+   "texto": "Ex-Internacional e campeão da Série B de 2022 com o Cruzeiro, Pezzolano, de 43 anos, assinou até dezembro de 2027, com renovação automática possível. O anúncio é de quarta (23), mas não tinha saído aqui.",
+   "fontes": [
+    {
+     "titulo": "Terra: Botafogo confirma técnico para 2027",
+     "url": "https://www.terra.com.br/esportes/botafogo/botafogo-confirma-tecnico-para-2027,8e3caa4c592b78adc018dd5dd14e269c6ojgc0j1.html"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Bilheteria"
+   ],
+   "historia": "bilheteria-natal-2026",
+   "titulo": "'Vingadores: Doutor Destino' chega a US$ 519,7 milhões nos EUA em sete dias e iguala recorde",
+   "texto": "O filme empatou com 'Homem-Aranha: Um Novo Dia' como o mais rápido a passar de US$ 500 milhões no mercado doméstico, e passa de US$ 1,25 bilhão no mundo. Com 'Duna: Parte Três' e a estreia de 'Jumanji: Mundo Aberto' (US$ 5,6 milhões em pré-estreias), o fim de semana de Natal pode bater recorde de bilheteria; os números finais saem no domingo.",
+   "fontes": [
+    {
+     "titulo": "FilmBunch: Jumanji: Open World takes $5.6m in Christmas Eve previews",
+     "url": "https://www.filmbunch.com/2026/12/jumanji-open-world-werwulf-north-america-previews/"
+    },
+    {
+     "titulo": "Deadline: 'Doomsday', 'Dune 3', 'Jumanji' could set Christmas box office record",
+     "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde pública",
+    "Mpox",
+    "CDC"
+   ],
+   "historia": "mpox-clado-1-eua",
+   "titulo": "CDC emite alerta: casos de mpox clado I sem ligação com viagens crescem nos EUA",
+   "texto": "São mais de 360 casos confirmados da variante mais grave desde novembro de 2024, mais de 300 deles desde junho, em pelo menos 31 estados e Porto Rico. Médicos ouvidos pela ABC dizem que o risco para o público geral é baixo, porque a transmissão exige contato próximo, e o CDC recomenda a vacina JYNNEOS para quem está em risco; o alerta é de segunda (21).",
+   "fontes": [
+    {
+     "titulo": "ABC News: Doctors say no cause for major concern after CDC issues mpox health advisory",
+     "url": "https://abcnews.com/Health/doctors-cause-major-concern-after-cdc-issues-mpox/story?id=139145067"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "ONU",
+   "temas": [
+    "Direitos humanos",
+    "Refugiados",
+    "Imigração (ICE, vistos)"
+   ],
+   "historia": "refugiados-somalis-deportacao",
+   "titulo": "Alto comissário da ONU para direitos humanos diz estar 'chocado' com plano dos EUA de deportar refugiados somalis",
+   "texto": "Volker Türk pediu que Washington desista da medida e lembrou que o princípio de não devolução exige análise caso a caso, sem tratar um grupo inteiro como ameaça. A ordem, que atinge cerca de 4.400 pessoas, está suspensa por um juiz federal ao menos até 8 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "UN News: UN rights chief 'appalled' by US plan to deport Somali refugees",
+     "url": "https://news.un.org/en/story/2026/12/1169073"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "ONU",
+   "temas": [
+    "Sudão",
+    "Crise humanitária"
+   ],
+   "historia": "sudao-nilo-azul-deslocados",
+   "titulo": "Nilo Azul, no Sudão, tem 378 mil deslocados em 2026, e a ONU fala em necessidades 'colossais'",
+   "texto": "Cerca de 150 mil pessoas chegaram ao campo de Damazine em seis semanas, com surtos de dengue e hepatite E e preços de comida em alta, segundo OIM e OMS. O dado ajuda a medir o custo humano da escalada que agora ameaça chegar à fronteira com a Etiópia.",
+   "fontes": [
+    {
+     "titulo": "UN News: Sudan: 380,000 people now displaced by the escalation amid 'colossal' needs",
+     "url": "https://news.un.org/en/story/2026/12/1169061"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Tecnologia e IA",
+    "Energia"
+   ],
+   "historia": "ny-moratoria-data-centers",
+   "titulo": "Hochul assina moratória a novos data centers gigantes em Nova York, com ajustes negociados",
+   "texto": "Assinado minutos antes do prazo da meia-noite de quarta (23), o acordo trava novos data centers a partir de 36 megawatts, inclusive os de treino de IA, enquanto o estado avalia o impacto na rede elétrica; mudanças, como cortar incentivos fiscais, serão votadas em janeiro. Hochul fala nas 'proteções mais fortes do país', a Business Council diz que a medida prejudica a economia, e ambientalistas acusam a governadora de esvaziar o texto original.",
+   "fontes": [
+    {
+     "titulo": "WSKG/NY Public News Network: NY Gov. Hochul cuts deal to sign data center moratorium bill",
+     "url": "https://www.wskg.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Artigos 4 e 5 da OTAN: o que um aliado atingido pode pedir",
+  "texto": "O Artigo 4 do Tratado do Atlântico Norte, o mais curto dos 14, obriga os aliados a se consultarem quando um deles se sente ameaçado em sua integridade territorial, independência ou segurança. Foi usado poucas vezes: cinco pela Turquia entre 2003 e 2020, pela Polônia em 2014 (anexação da Crimeia), por oito aliados do flanco leste no dia da invasão russa da Ucrânia, em 2022, e de novo por Polônia e Estônia em 2025, após incursões de drones e caças russos. Já o Artigo 5, que trata um ataque a um como ataque a todos, só foi invocado uma vez, depois do 11 de Setembro. Um não é degrau obrigatório para o outro, e por isso casos como o míssil abatido na Finlândia costumam ser tratados com consultas e solidariedade, não com resposta militar coletiva.",
+  "fontes": [
+   {
+    "titulo": "PBS NewsHour: NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means",
+    "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means"
+   },
+   {
+    "titulo": "OTAN: Collective defence and Article 5",
+    "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm destaque ou nota hoje; Tecnologia está no destaque sobre os chips, e a moratória de data centers em NY também toca o tema. Pelas suas avaliações, os destaques ficaram com geopolítica e tecnologia, e a imigração aparece em duas notas. Seu pedido sobre a Anthropic e a lei contra IA perigosa já foi atendido em edição anterior, e a eleição brasileira que você segue terminou em 25/10. Avisos: a identificação do míssil na Finlândia é preliminar; as acusações do Sudão contra a Etiópia e os drones vindos do território etíope não foram verificados de forma independente; a possível proibição chinesa de terras raras é relato da Reuters, não anúncio oficial; a suspeita sobre o GRU na Sérvia vem de fontes anônimas e é preliminar; as contagens de mortes no ICE variam conforme o período (ano civil x fiscal) e a fonte; há relato de um morto em Kiev ainda não consolidado; a bilheteria do fim de semana é projeção. O abate do míssil (23/12), o alerta de mpox (21/12), a moratória de NY (23/12), o técnico do Botafogo (23/12) e o balanço da ONU sobre o Nilo Azul (23/12) são de dias anteriores, mas não tinham saído aqui. As leituras de RI nos destaques e no Vale Saber são análise do jornal. NPR, Washington Post, CNBC e US News não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-26T11:59:11+00:00"
+}
