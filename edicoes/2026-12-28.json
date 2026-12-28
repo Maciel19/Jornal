@@ -1,0 +1,458 @@
+{
+ "data": "2026-12-28",
+ "manchete": "Os EUA bombardeiam um estaleiro naval em Havana, primeiro ataque militar americano a Cuba após meses de pressão; o candidato dos estudantes vence na Sérvia, e o Irã diz que mais três petroleiros bateram em minas perto de Ormuz",
+ "abertura": "O dia começa com uma ação militar dos EUA contra Cuba, condenada por Havana, Brasil, China e Rússia, e com a promessa de Trump de um ataque 'muito mais severo' se houver retaliação. No resto do mundo, a Sérvia confirma a virada política iniciada em outubro, e a guerra no Golfo segue ameaçando o petróleo.",
+ "atualizacoes": [
+  {
+   "historia": "ebola-rdc-2026",
+   "historiaTitulo": "Ebola na RD Congo",
+   "titulo": "Casos confirmados passam de 14 mil, e ataques a centros de saúde continuam",
+   "texto": "O Ministério da Saúde do Congo contou 14.001 casos confirmados e 7.066 mortes até domingo (27), contra 13.600 casos na edição de 25/12. Ituri tem mais de 8.800 casos, e o Kivu do Norte, quase 4.400, com letalidade de 57%. A OMS registra mais de 130 ataques a unidades de saúde desde maio, e sete jovens foram presos por tentar incendiar um centro médico em Beni. Segue sem vacina ou tratamento aprovado contra a cepa Bundibugyo.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Ebola cases soar to 14,000 in DR Congo",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+    },
+    {
+     "titulo": "Euronews: Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+     "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "EUA",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Política e história dos EUA",
+    "Cuba",
+    "América Latina"
+   ],
+   "historia": "eua-cuba-pressao-militar",
+   "titulo": "EUA atacam estaleiro naval em Havana para 'eliminar' programa de drones de Cuba, e Trump ameaça ataque maior se houver retaliação",
+   "oque": "Na madrugada desta segunda (28), caças F-35 atingiram uma instalação militar e um estaleiro naval no porto de Havana. Trump disse que Cuba construía e testava drones de ataque ali, e o Pentágono afirmou ter destruído 'drones aéreos e marítimos'. Segundo o presidente Díaz-Canel, o alvo pertencia ao sistema empresarial das Forças Armadas, houve um ferido e um 'pequeno incêndio'; ele chamou o ataque de 'completamente injustificado' e disse que Cuba não tem armas ofensivas contra os EUA.",
+   "contexto": "O ataque fecha meses de escalada: bloqueio de fato ao petróleo cubano desde o início do ano, ameaça de tarifas a quem fornece combustível à ilha e, na semana passada, a apreensão de diesel pela República Dominicana com apoio americano. Trump disse no domingo que Cuba tem drones e mísseis e chamou o governo de 'ditadura brutal que não deve ser permitida'. Não há confirmação independente do programa de drones descrito por Washington; a ABC australiana não conseguiu verificar as imagens divulgadas. Pela lente de RI, é a primeira ação militar direta dos EUA contra Cuba desde a Guerra Fria e reabre a discussão sobre a Carta da ONU, que só admite força em legítima defesa ou com aval do Conselho de Segurança.",
+   "lados": "Governo Trump: Rubio diz que os drones ameaçavam a segurança nacional, e Hegseth promete 'força avassaladora' contra qualquer retaliação. Cuba: o embaixador na ONU fala em 'ato de agressão injustificado' e o governo pede que a comunidade internacional defenda sua soberania, com as Forças Armadas 'prontas para o combate'. Fora da ilha, Rússia, China, Irã e Brasil condenaram o ataque como violação do direito internacional; México rejeita o uso da força, e o Caricom se oferece para mediar. Nos EUA, democratas como Hakeem Jeffries e alguns republicanos já cobravam aval do Congresso antes do ataque.",
+   "proximo": "A CBS, citando autoridades, diz que a operação foi limitada e que não há novos ataques planejados, mas aviões-tanque foram deslocados para a Flórida e a FAA fechou o espaço aéreo cubano às companhias americanas. Pela Lei de Poderes de Guerra, Trump deve enviar relatório ao Congresso em até 48 horas. Os democratas assumem as duas Casas em 3 de janeiro e podem tentar limitar a ação por resolução ou pelo orçamento. Observe se Cuba ou aliados respondem e se alguém pede reunião do Conselho de Segurança.",
+   "fontes": [
+    {
+     "titulo": "PBS/AP: Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+    },
+    {
+     "titulo": "NBC Miami: Díaz-Canel responds to U.S. strike on Cuba that left 1 hurt",
+     "url": "https://www.nbcmiami.com/news/local/cuba/miguel-diaz-canel-responds-us-strike-havana-cuba/3904752/"
+    },
+    {
+     "titulo": "ABC News (Austrália): US launches 'precision strike' against Cuba",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+    },
+    {
+     "titulo": "Ministério das Relações Exteriores da China: declaração sobre o ataque dos EUA a Cuba",
+     "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087549.html"
+    },
+    {
+     "titulo": "Anadolu: Morning Briefing, Dec. 28, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Europa",
+    "Eleições",
+    "Sérvia"
+   ],
+   "historia": "servia-eleicao-presidencial",
+   "titulo": "Candidato do movimento estudantil vence a presidência da Sérvia com cerca de 85%, mas só um terço dos eleitores votou",
+   "oque": "A apuração quase completa da Comissão Eleitoral mostra o químico Radomir Saičić, de 65 anos, com 84,7% dos votos, contra 8,5% do socialista Ivica Dačić. O comparecimento foi de cerca de 33% dos 6,4 milhões de eleitores. O Partido Progressista Sérvio (SNS), de Aleksandar Vučić, boicotou a votação.",
+   "contexto": "A eleição fecha a troca de poder iniciada por dois anos de protestos estudantis, que começaram após o desabamento da marquise da estação de Novi Sad em 2024. Vučić renunciou à presidência em setembro para tentar ser primeiro-ministro, perdeu, e a Lista dos Estudantes venceu as legislativas de 25 de outubro, encerrando 14 anos de domínio dele e do SNS. O SNS justificou o boicote citando prisões de dirigentes e investigações de corrupção do governo anterior. O voto ocorreu duas semanas depois das explosões na fábrica de explosivos Prva Iskra, em Barić, que mataram 20; Moscou nega especulações de sabotagem russa. Na lente de RI, a Sérvia é um candidato à UE que manteve laços com a Rússia, e o novo governo vai definir esse equilíbrio.",
+   "lados": "Os vencedores dizem ter mandato claro e prometem apurar as responsabilidades pelas explosões de Barić. O SNS diz que a disputa não foi justa por causa das prisões de seus quadros. Analistas citados pela AP atribuem a baixa participação ao boicote, às festas de fim de ano e à sensação de que não era preciso mobilizar depois da vitória de outubro.",
+   "proximo": "Saem os resultados oficiais finais da Comissão Eleitoral. O ex-presidente do banco central Dejan Šoškić, indicado para primeiro-ministro na semana passada, precisa formar governo. Observe a relação do novo governo com Bruxelas e com Moscou e o andamento das investigações sobre o governo anterior.",
+   "fontes": [
+    {
+     "titulo": "AP via ClickOrlando: Early official tally confirms student candidate Saicic won Serbia presidency",
+     "url": "https://www.clickorlando.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
+    },
+    {
+     "titulo": "Al Jazeera: Serbia's student-backed Saicic declares victory in presidential election",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+    },
+    {
+     "titulo": "Euronews: Serbia's student-backed Radomir Saičić claims decisive election victory",
+     "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "China",
+    "Política internacional e geopolítica",
+    "Regulação"
+   ],
+   "historia": "eua-china-chips-ia-lei",
+   "titulo": "Trump recua e diz que não vai assinar a lei que corta o acesso da China a chips de IA, mas deixará que ela entre em vigor",
+   "oque": "No domingo (27), Trump disse que não vai assinar a Lei de Modernização dos Controles de Exportação de 2026, mas que vai deixá-la virar lei sem sua assinatura. Ele escreveu que o texto 'causa sérios danos à nossa relação com a China', chamou a lei de 'desnecessária' e culpou o Congresso por consequências como acelerar a produção chinesa de chips e prejudicar agricultores americanos. Na semana passada, ele tinha prometido sancioná-la.",
+   "contexto": "O projeto passou por unanimidade no Senado e por 331 a 0 na Câmara. Ele divide os chips em 'restritos' (como os Blackwell, da Nvidia), cuja venda a empresas na China fica proibida, e 'cobertos' (como os H200, mais antigos), que podem ser exportados com aviso de 15 dias ao Congresso. Também limita o acesso chinês a chips via nuvem e exige rastrear chips de data centers enviados ao exterior. O recuo mostra a tensão entre o Congresso, que quer travar a China na corrida da IA, e a Casa Branca, que acaba de prorrogar por seis meses a trégua comercial com Pequim. A China já prometeu 'contramedidas resolutas'.",
+   "lados": "Defensores, dos dois partidos, dizem que chips avançados são questão de segurança nacional; na semana passada, o NYT relatou chips da Nvidia contrabandeados em drones iranianos. Trump diz que as leis atuais já bastam e que a nova lei prejudica a relação com Pequim. A China diz que a lei mina as relações bilaterais e as cadeias de semicondutores.",
+   "proximo": "Pela Constituição, um projeto não assinado vira lei após 10 dias, sem contar domingos. O projeto chegou à Casa Branca em 21/12, e a contagem citada pela AP aponta 1º de janeiro, já que o Congresso atual só termina em 3/1. O Departamento de Comércio terá 60 dias para regulamentar o acesso remoto. Observe a reação chinesa, que pode envolver terras raras, e o efeito nas ações de IA da Ásia, que caíram nesta segunda.",
+   "fontes": [
+    {
+     "titulo": "ABC News: Trump says he won't sign chip export control bill but will let it become law",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "titulo": "Open: Explained — how the chip bill can become law without Trump's signature",
+     "url": "https://openthemagazine.com/world/explained-trump-refuses-to-sign-bill-tightening-curbs-on-ai-chip-exports-to-china-how-can-it-still-become-law"
+    },
+    {
+     "titulo": "AP via KSAT: World shares are mixed and US futures slip after US launches strikes on Cuba",
+     "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Irã",
+    "Oriente Médio",
+    "Petróleo"
+   ],
+   "historia": "ira-ormuz-minas",
+   "titulo": "Irã diz que mais três petroleiros bateram em minas e pegaram fogo a leste de Ormuz",
+   "texto": "Segundo o Exército iraniano, os navios desligaram os sistemas de identificação e entraram numa 'área restrita' entre a noite de domingo e a madrugada desta segunda; no domingo, Irã e Guarda Revolucionária já tinham relatado quatro petroleiros atingidos. Não há nomes, vítimas nem confirmação independente. Teerã diz que só negocia com os EUA se acabarem as sanções e o bloqueio naval, condições que a oferta americana de conversas diretas excluiu.",
+   "fontes": [
+    {
+     "titulo": "Express Tribune/Reuters: Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
+     "url": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz"
+    },
+    {
+     "titulo": "Business Recorder/Reuters: Oil futures stabilise after spike from US strike on Cuba",
+     "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Ásia",
+    "Bangladesh",
+    "Índia"
+   ],
+   "historia": "bangladesh-hasina-retorno",
+   "titulo": "Bangladesh fecha a fronteira e impede o retorno de Sheikh Hasina, condenada à morte",
+   "texto": "A ex-primeira-ministra, exilada na Índia desde 2024, ficou do lado indiano do posto Petrapole-Benapole e prometeu 'tentar de novo' no mês que vem. Dhaka enviou cerca de 10 mil soldados e diz que ela só volta por extradição; ao menos quatro pessoas morreram em confrontos ligados ao episódio, segundo relatos locais. Hasina foi condenada à revelia em 2025 por crimes contra a humanidade na repressão de 2024, e seu partido, a Liga Awami, está proibido.",
+   "fontes": [
+    {
+     "titulo": "Yahoo News: Bangladesh blocks Hasina's return as border unrest turns deadly",
+     "url": "https://www.yahoo.com/news/world/articles/bangladesh-blocks-hasinas-return-border-100613144.html"
+    },
+    {
+     "titulo": "Al Jazeera: Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "África",
+    "Sudão",
+    "Etiópia"
+   ],
+   "historia": "sudao-etiopia-fronteira",
+   "titulo": "Sudão chama de volta seu embaixador na Etiópia e declara o vizinho 'Estado agressor'",
+   "texto": "O Conselho de Segurança e Defesa sudanês acusa aviões etíopes de atacar a fronteira leste, e o país avalia contestar a sede da União Africana em Adis Abeba. As acusações não foram verificadas de forma independente.",
+   "fontes": [
+    {
+     "titulo": "Anadolu: Morning Briefing, Dec. 28, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Política externa",
+    "Cuba"
+   ],
+   "historia": "brasil-cuba-itamaraty",
+   "titulo": "Governo Lula condena o ataque dos EUA a Cuba como 'flagrante violação do direito internacional'",
+   "texto": "Em nota, o Itamaraty disse estar 'gravemente preocupado' com as consequências humanitárias, pediu o fim imediato das hostilidades e voltou a cobrar o fim do bloqueio econômico à ilha. A posição segue a tradição diplomática brasileira de não intervenção e coloca o Brasil ao lado de México, China e Rússia nas críticas.",
+   "fontes": [
+    {
+     "titulo": "Gazeta do Povo: Governo Lula condena ataques dos EUA a Cuba e cobra fim do bloqueio econômico",
+     "url": "https://www.gazetadopovo.com.br/republica/governo-lula-condena-ataques-dos-eua-a-cuba-e-cobra-fim-do-bloqueio-economico/"
+    },
+    {
+     "titulo": "O Povo: Brasil condena ataque dos EUA a Cuba",
+     "url": "https://www.opovo.com.br/noticias/mundo/2026/12/28/brasil-condena-ataque-dos-eua-a-cuba.html"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Governo"
+   ],
+   "historia": "lula-ministerio-2027",
+   "titulo": "Com 20 ministros definidos, Lula deve anunciar o resto da equipe só na virada do ano",
+   "texto": "Em live, Lula disse que deixaria parte dos nomes para o primeiro dia de 2027, possivelmente à meia-noite de 31/12. Faltam sobretudo as pastas negociadas com partidos do centrão.",
+   "fontes": [
+    {
+     "titulo": "BNews: Lula deixa anúncio de novos ministros para 2027",
+     "url": "https://www.bnews.com.br/noticias/politica/lula-deixa-anuncio-de-novos-ministros-para-2027.html"
+    },
+    {
+     "titulo": "Imirante: Lula já anunciou 20 ministros para o quarto mandato",
+     "url": "https://imirante.com/noticias/brasil/2026/12/28/ipolitica-lula-anunciou-20-ministros-veja-lista"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Fed",
+    "Juros"
+   ],
+   "historia": "fed-juros-2027",
+   "titulo": "Trump chama o Fed de 'maior e mais perigoso inimigo' do país, acima de China e Rússia",
+   "texto": "O ataque vem depois de o Fed de Kevin Warsh subir os juros em 9/12 para 4% a 4,25%, a segunda alta desde setembro, com a inflação PCE em 3,8% em outubro. As projeções do Fed indicam mais duas altas em 2027; a ata da última reunião sai nesta semana.",
+   "fontes": [
+    {
+     "titulo": "Yahoo Finance: Trump: Fed Is America's 'Most Dangerous Enemy'",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-fed-americas-most-dangerous-005523917.html"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Somália",
+    "Remessas"
+   ],
+   "historia": "somalia-remessas-proibicao",
+   "titulo": "Trump anuncia decreto para proibir remessas de dinheiro dos EUA para a Somália",
+   "texto": "Em post no domingo, Trump disse que vai 'instituir uma PROIBIÇÃO' às transferências para 'deter golpistas', citando sem provas fraudes em programas sociais em Minnesota. Entre 40% e 60% das famílias somalis dependem de dinheiro de parentes no exterior. A medida soma-se ao plano de retirar o status de refugiado de mais de 4.400 somalis, suspenso por uma juíza federal até 8 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Trump threatens US remittance ban to stop alleged Somali 'scammers'",
+     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers"
+    },
+    {
+     "titulo": "Washington Post: Trump says he will ban remittances to Somalia from U.S.-based migrants",
+     "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-says-he-will-ban-remittances-somalia-us-based-migrants/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Segurança",
+    "Criptografia"
+   ],
+   "historia": "ia-criptografia-salvaguardas",
+   "titulo": "Google DeepMind proíbe o Gemini de ajudar a quebrar criptografia usada em larga escala",
+   "texto": "As novas salvaguardas valem para os modelos Carbon e Neon e bloqueiam ajuda para quebrar esquemas criptográficos amplamente usados, mas mantêm usos defensivos, como migrar sistemas para a criptografia pós-quântica. A empresa diz que a IA está acelerando a criptoanálise e cita alerta da NSA e da CISA, de 2/12, pedindo pressa nessa migração.",
+   "fontes": [
+    {
+     "titulo": "Resultsense: Google DeepMind curbs Gemini use for breaking encryption",
+     "url": "https://www.resultsense.com/news/2026-12-28-google-gemini-cryptanalysis-safeguards/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Mercados",
+    "Petróleo"
+   ],
+   "historia": "mercados-fim-de-ano",
+   "titulo": "Petróleo sobe e volta, e futuros de Nova York caem após o ataque a Cuba",
+   "texto": "O Brent chegou a subir cerca de US$ 1 com a notícia e depois voltou ao nível anterior; analistas lembram que Cuba importa petróleo, então o ataque não mexe na oferta. Os futuros do S&P 500 caíam 0,6% de manhã, e a bolsa da Coreia do Sul perdeu 2,1%, puxada por ações de IA diante da nova lei de chips.",
+   "fontes": [
+    {
+     "titulo": "AP via KSAT: World shares are mixed and US futures slip after US launches strikes on Cuba",
+     "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    },
+    {
+     "titulo": "Business Recorder/Reuters: Oil futures stabilise after spike from US strike on Cuba",
+     "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Brasil",
+    "Inflação"
+   ],
+   "historia": "focus-inflacao-brasil",
+   "titulo": "Último Focus do ano vê inflação de 5,21% em 2026, acima do teto da meta",
+   "texto": "Os economistas consultados pelo Banco Central subiram de novo a projeção do IPCA de 2026 e mantiveram 5,38% para 2027 e a Selic em 12,75% no fim de 2027. A previsão de crescimento do PIB de 2026 caiu de 1,69% para 1,67%.",
+   "fontes": [
+    {
+     "titulo": "Money Times: Ibovespa reage ao último Boletim Focus de 2026",
+     "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-28-12-26-davs/"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol",
+    "Premier League"
+   ],
+   "historia": "premier-league-boxing-day",
+   "titulo": "Arsenal cede empate ao Crystal Palace no fim e fica quatro pontos à frente do City",
+   "texto": "Havertz abriu o placar aos 71 minutos, e Disasi empatou de cabeça aos 80, em Selhurst Park. Com o 1 a 1, o líder perdeu dois pontos da vantagem que tinha antes da rodada de Boxing Day.",
+   "fontes": [
+    {
+     "titulo": "The Sun (Malásia): Arsenal frustrated by Disasi's late leveller in Palace draw",
+     "url": "https://thesun.my/sports/football/arsenal-frustrated-by-disasis-late-leveller-in-palace-draw/"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "brasileirao-2027-calendario",
+   "titulo": "A um mês do Brasileirão 2027, sete clubes da Série A ainda não anunciaram reforços",
+   "texto": "O campeonato começa em 27 de janeiro, no meio dos estaduais, e a janela de transferências abre em 4 de janeiro. Segundo levantamento do ge, Flamengo, Corinthians, Atlético-MG, Cruzeiro, Fluminense, Fortaleza e Santos seguem sem contratações anunciadas.",
+   "fontes": [
+    {
+     "titulo": "Manchete Esportiva: Fluminense chega a um mês do Brasileirão sem reforço",
+     "url": "https://mancheteesportiva.com.br/mercado/fluminense-um-mes-brasileirao-sem-reforco-2027/4861/"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "Cultura",
+   "temas": [
+    "Cinema",
+    "Bilheteria"
+   ],
+   "historia": "bilheteria-natal-2026",
+   "titulo": "'Vingadores: Doutor Destino' lidera o Natal com US$ 118 milhões e passa de US$ 1,5 bilhão no mundo",
+   "texto": "'Jumanji: Mundo Aberto' estreou em segundo, com US$ 56 milhões, e 'Duna: Parte Três' caiu cerca de 50%. O fim de semana deve somar US$ 275 milhões nos EUA, o melhor Natal desde 2015, e o ano já passa de US$ 10,4 bilhões, o maior desde a pandemia. Os números são estimativas dos estúdios.",
+   "fontes": [
+    {
+     "titulo": "AP via WECT: 'Avengers: Doomsday' fights off newcomers 'Jumanji' and 'Werwulf' at the box office",
+     "url": "https://www.wect.com/2026/12/28/avengers-doomsday-fights-off-newcomers-jumanji-werwulf-box-office/"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "Saúde pública",
+    "Brasil"
+   ],
+   "historia": "onda-de-calor-brasil-dezembro-2026",
+   "titulo": "Inmet prorroga alerta vermelho de calor para 1.940 cidades e 98 milhões de pessoas",
+   "texto": "O aviso de 'grande perigo' vale até terça (29) em dez estados e no DF, com destaque para Minas, São Paulo e Goiás; a onda começou em 23/12 e a frente fria esperada não veio. O Rio registrou 40 °C no sábado, e há previsão de até 42 °C em Mato Grosso do Sul na quarta. No Rio, cresceu a procura por atendimento médico por tontura e mal-estar.",
+   "fontes": [
+    {
+     "titulo": "Gazeta do Povo: Onda de calor mantém 98 milhões sob alerta e leva Inmet a prolongar risco extremo",
+     "url": "https://www.gazetadopovo.com.br/brasil/onda-de-calor-mantem-98-milhoes-sob-alerta-e-leva-inmet-a-prolongar-risco-extremo/"
+    },
+    {
+     "titulo": "JMais: Alerta de calor é prorrogado para 1.940 cidades e afeta 98,2 milhões",
+     "url": "https://www.jmais.com.br/segunda-28-12-alerta-de-calor-e-prorrogado-para-1-940-cidades-e-afeta-982-milhoes/"
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "secao": "ONU",
+   "temas": [
+    "ONU",
+    "Direito internacional",
+    "Cuba"
+   ],
+   "historia": "onu-cuba-carta",
+   "titulo": "Cuba leva à ONU a acusação de 'agressão', e China e Rússia citam violação da Carta",
+   "texto": "O embaixador cubano na ONU, Ernesto Soberón, disse que o ataque viola a proclamação de 2014 da América Latina e Caribe como 'zona de paz', e Díaz-Canel pediu que a ONU se manifeste. Guterres já tinha pedido diálogo a Washington e Havana em 23/12; até a manhã desta segunda não havia pedido formal confirmado de reunião do Conselho de Segurança, onde os EUA têm poder de veto.",
+   "fontes": [
+    {
+     "titulo": "ABC News (Austrália): US launches 'precision strike' against Cuba",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+    },
+    {
+     "titulo": "NJ Today: Global condemnation and reactions to US strike on Cuba",
+     "url": "https://njtoday.news/2026/12/28/global-condemnation-and-reactions-to-us-strike-on-cuba/"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Política local",
+    "Moradia"
+   ],
+   "historia": "mamdani-primeiro-ano",
+   "titulo": "No fim do primeiro ano, Mamdani tem congelamento de aluguéis e creche grátis, mas a maior parte da agenda depende de Albany",
+   "texto": "O prefeito congelou por até dois anos o aluguel de cerca de 1 milhão de apartamentos estabilizados e abriu as primeiras 2.000 vagas de creche gratuita para crianças de 2 anos, com meta de 12 mil até o fim de 2027. A promessa de 200 mil moradias acessíveis e a alta do imposto de renda dos mais ricos, que renderia US$ 8 bilhões por ano, dependem do estado e de Hochul; críticos dizem que o congelamento não se sustenta no longo prazo.",
+   "fontes": [
+    {
+     "titulo": "AFP via Dhaka Tribune: One year in, New York mayor Mamdani fights for affordability",
+     "url": "https://www.dhakatribune.com/world/north-america/428863/one-year-in-new-york-mayor-mamdani-fights-for"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "A Crise dos Mísseis de 1962 e a promessa de não invadir Cuba",
+  "texto": "Em outubro de 1962, aviões-espiões U-2 fotografaram mísseis nucleares soviéticos em Cuba. Kennedy evitou um ataque aéreo e impôs uma 'quarentena' naval, termo escolhido porque 'bloqueio' seria, no direito internacional, um ato de guerra. Após 13 dias, Khrushchev retirou os mísseis em troca de um compromisso público dos EUA de não invadir a ilha e da retirada discreta dos mísseis americanos Júpiter da Turquia. Desde então, Washington pressionou Cuba com embargo e sanções, mas não com ataques diretos, o que torna o bombardeio desta segunda uma ruptura histórica. A justificativa de Trump, uma suposta ameaça de drones e mísseis, ecoa o vocabulário de 1962, mas o cenário é outro: sem uma potência nuclear rival instalada na ilha.",
+  "fontes": [
+   {
+    "titulo": "Office of the Historian (Departamento de Estado): The Cuban Missile Crisis, October 1962",
+    "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+   },
+   {
+    "titulo": "National Archives: Cuban Missile Crisis",
+    "url": "https://www.archives.gov/news/topics/cuban-missile-crisis"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm destaque ou nota hoje. Pelas suas avaliações, os destaques ficaram com geopolítica, política americana e IA, e a imigração aparece numa nota sobre as remessas à Somália. Seu pedido sobre a Anthropic e a lei contra IA perigosa já foi atendido em edição anterior, e a eleição brasileira que você segue terminou em 25/10. Avisos: o programa de drones cubano descrito pelos EUA não foi verificado de forma independente; o número de feridos vem do governo cubano, e a informação de que não há novos ataques planejados vem de autoridades anônimas citadas pela CBS. As minas e os navios atingidos perto de Ormuz são alegações do Irã, sem confirmação independente; as acusações do Sudão contra a Etiópia também não foram verificadas. A contagem de ao menos quatro mortos em Bangladesh soma relatos diferentes. Os resultados da Sérvia são preliminares. A data em que a lei dos chips vira lei (1º/1) é cálculo da imprensa a partir da regra constitucional. As cotações de petróleo variam entre fontes e horários. A bilheteria é estimativa. O balanço do primeiro ano de Mamdani vem da AFP e traz avaliações de analistas. As leituras de RI nos destaques e no Vale Saber são análise do jornal. NBC News, CNBC, France 24, NPR, Exame e Japan Times não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-28T12:10:00Z"
+}
