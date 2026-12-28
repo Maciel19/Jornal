@@ -1,0 +1,371 @@
+{
+ "semana": "2026-12-28",
+ "geradoEm": "2026-12-28T11:41:03+00:00",
+ "topicos": [
+  {
+   "id": "p1",
+   "titulo": "Míssil russo derrubado na Finlândia: o que se sabe e por que a OTAN está em alerta",
+   "secao": "Mundo",
+   "gancho": "A polícia finlandesa confirmou no domingo (27) que o objeto abatido no dia 23 era um míssil de cruzeiro russo Kh-101. É o primeiro combate contra um alvo hostil em solo finlandês desde a Segunda Guerra e o primeiro caso desse tipo num país da OTAN no Norte da Europa.",
+   "slides": [
+    {
+     "titulo": "Um míssil russo no céu da Finlândia",
+     "texto": "Caças finlandeses derrubaram em 23 de dezembro um míssil de cruzeiro russo que entrou pelo leste. A polícia confirmou o modelo no domingo (27): um Kh-101, que pode levar uma ogiva de 450 kg."
+    },
+    {
+     "titulo": "O que aconteceu",
+     "texto": "O míssil ficou cerca de 35 minutos no espaço aéreo finlandês e caiu numa floresta perto de Pihtipudas, no centro do país, a uns 30 km de um depósito de munição. Ninguém se feriu."
+    },
+    {
+     "titulo": "Um aviso antes",
+     "texto": "O controle de tráfego aéreo de São Petersburgo avisou a Finlândia de que um objeto se aproximava. Segundo a Força Aérea, foi o primeiro combate contra um alvo hostil no território desde a Segunda Guerra."
+    },
+    {
+     "titulo": "Foi um ataque?",
+     "texto": "O presidente Alexander Stubb diz que nada indica um ataque deliberado e que o país não enfrenta ameaça militar direta. A investigação ainda tenta saber quanto explosivo o míssil carregava."
+    },
+    {
+     "titulo": "As reações",
+     "texto": "Helsinque convocou o embaixador russo. O Kremlin disse que espera a investigação para comentar. Mark Rutte, da OTAN, culpou a guerra da Rússia na Ucrânia, e a UE prometeu apoio total."
+    },
+    {
+     "titulo": "Por que importa",
+     "texto": "A Finlândia tem 1.340 km de fronteira com a Rússia e entrou na OTAN em 2023. Na sexta (25), registrou outra suspeita de violação, desta vez por um avião militar russo sobre o Báltico."
+    },
+    {
+     "titulo": "O que observar",
+     "texto": "O laudo final da investigação, uma eventual resposta da Rússia e se a OTAN muda as regras para abater drones e mísseis que entrem no espaço aéreo dos aliados, como a Polônia pede."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Al Jazeera, AP/PBS, Kyiv Independent, Devdiscourse/Reuters, Helsinki Times. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Pela primeira vez desde a Segunda Guerra, a Finlândia abriu fogo contra um alvo hostil dentro do próprio território. O míssil derrubado em 23 de dezembro era um Kh-101 russo, confirmou a polícia finlandesa no domingo. Ele cruzou a fronteira, voou cerca de 35 minutos e caiu numa floresta no centro do país, sem deixar feridos. O presidente Alexander Stubb diz que não há sinal de ataque deliberado, mas o governo convocou o embaixador russo e a OTAN e a União Europeia prestaram solidariedade. Dois dias depois, Helsinque investigava outra suspeita de violação do espaço aéreo por um avião russo. A Finlândia entrou na OTAN em 2023 e tem a maior fronteira da aliança com a Rússia. Na sua opinião, como a OTAN deveria responder a incidentes como esse?",
+   "hashtags": [
+    "#Finlândia",
+    "#Rússia",
+    "#OTAN",
+    "#GuerraNaUcrânia",
+    "#Geopolítica",
+    "#Europa",
+    "#AtlasDiário"
+   ],
+   "visual": "Mapa da Finlândia com a fronteira russa destacada (1.340 km) e um ponto em Pihtipudas; cartão com o dado '35 minutos no espaço aéreo'; foto oficial de Alexander Stubb (Presidência da Finlândia, com crédito) ou foto de agência da coletiva em Helsinque. Marca d'água Atlas Diário.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Finland says it likely shot down an armed Russian cruise missile",
+     "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+     "titulo": "Kyiv Independent: Finland confirms it shot down Russian Kh-101 cruise missile",
+     "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
+    },
+    {
+     "titulo": "PBS NewsHour/AP: Finnish president says downed object was highly likely a Russian cruise missile",
+     "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
+    },
+    {
+     "titulo": "Devdiscourse/Reuters: Finland reports new airspace violation",
+     "url": "https://www.devdiscourse.com/article/international/4025922-finland-says-object-it-shot-down-was-highly-likely-russian-cruise-missile-reports-new-airspace-violation"
+    },
+    {
+     "titulo": "Helsinki Times: Stubb says no evidence of deliberate attack",
+     "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29640-stubb-missile-shot-down-over-finland-was-most-likely-russian-no-evidence-of-deliberate-attack.html"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "titulo": "Entenda o plano dos EUA para expulsar 4.400 refugiados somalis e por que a Justiça o suspendeu",
+   "secao": "Imigração",
+   "gancho": "O governo deu até 15 de fevereiro para refugiados somalis sem green card saírem do país, e um juiz federal suspendeu a ordem ao menos até 8 de janeiro. A próxima decisão sai na semana que vem e pode virar precedente para outras nacionalidades.",
+   "slides": [
+    {
+     "titulo": "Refugiados com data para sair",
+     "texto": "O governo Trump mandou cerca de 4.400 refugiados somalis sem green card deixarem os EUA até 15 de fevereiro. Um juiz suspendeu a ordem, ao menos até 8 de janeiro."
+    },
+    {
+     "titulo": "Quem são",
+     "texto": "São pessoas que entraram legalmente como refugiadas, depois de triagem de segurança. Desde outubro de 2022, os EUA receberam cerca de 8.600 refugiados somalis. Minnesota tem a maior comunidade, com uns 76 mil imigrantes da Somália."
+    },
+    {
+     "titulo": "O que o governo decidiu",
+     "texto": "Em 19 de dezembro, Marco Rubio usou um artigo pouco usado da lei de imigração para dizer que esses refugiados trazem 'sérias consequências adversas' à política externa. O DHS marcou as remoções para 15 de fevereiro."
+    },
+    {
+     "titulo": "A oferta: US$ 3.000",
+     "texto": "Quem sair por conta própria pelo aplicativo CBP Home recebe US$ 3.000 e passagem grátis. Quem ficar, segundo o secretário Markwayne Mullin, enfrenta 'deportação imediata'."
+    },
+    {
+     "titulo": "O que diz o governo",
+     "texto": "A Casa Branca afirma que refugiados somalis não podem ser verificados direito e cita uma 'ameaça terrorista persistente' vinda da Somália. Não apresentou dados ou relatórios de inteligência que sustentem a afirmação."
+    },
+    {
+     "titulo": "O que dizem os críticos",
+     "texto": "Entidades de refugiados dizem que a lei não permite expulsar uma nacionalidade inteira sem análise caso a caso. Muitos não têm green card porque o próprio governo congelou os pedidos no fim de 2025."
+    },
+    {
+     "titulo": "O que vem agora",
+     "texto": "O juiz Myong Joun, de Boston, decide após 8 de janeiro se mantém o bloqueio. O caso pode chegar à Suprema Corte, que já analisa deportações para terceiros países."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Al Jazeera, Bloomberg Law, WCCO/Audacy, Sinclair (KUTV), ONU. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Os EUA querem que cerca de 4.400 refugiados somalis sem green card deixem o país até 15 de fevereiro. Eles entraram legalmente, depois de passar por triagem, mas o secretário de Estado Marco Rubio usou um dispositivo raro da lei de imigração para declará-los um problema de política externa. Quem sair voluntariamente recebe US$ 3.000 e a passagem. O governo fala em risco de segurança; grupos de refugiados dizem que a lei não permite punir uma nacionalidade inteira e que muitos estão sem green card porque os pedidos foram congelados pelo próprio governo. Um juiz federal de Boston suspendeu a ordem até pelo menos 8 de janeiro, quando o caso volta a ser analisado. Para você, um governo pode revogar a proteção de um grupo inteiro de refugiados pela nacionalidade?",
+   "hashtags": [
+    "#Imigração",
+    "#EUA",
+    "#Refugiados",
+    "#Somália",
+    "#Trump",
+    "#JustiçaAmericana",
+    "#AtlasDiário"
+   ],
+   "visual": "Linha do tempo simples (19/12 decisão de Rubio, 23/12 ação judicial, 24/12 suspensão, 8/1 nova análise, 15/2 prazo do DHS); mapa dos EUA destacando Minnesota; cartão com os números 4.400, 8.600 e US$ 3.000. Foto de agência de protesto da comunidade somali em Minneapolis, com crédito, ou foto oficial do DHS.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: US judge halts Trump administration's bid to expel Somali refugees",
+     "url": "https://aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees"
+    },
+    {
+     "titulo": "Bloomberg Law: Judge temporarily blocks Trump's Somali refugee deportation plan",
+     "url": "https://news.bloomberglaw.com/immigration/judge-temporarily-blocks-trumps-somali-refugee-deportation-plan"
+    },
+    {
+     "titulo": "KUTV/Sinclair: Somali refugees offered $3,000 and a flight to leave US by Feb. 15",
+     "url": "https://kutv.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice"
+    },
+    {
+     "titulo": "WCCO/Audacy: Somali deadline and Minnesota refugees",
+     "url": "https://www.audacy.com/wccoradio/news/local/somali-deadline-dhs-refugees-minnesota"
+    },
+    {
+     "titulo": "Africanews: US judge blocks Trump plan to deport Somali refugees",
+     "url": "https://www.africanews.com/2026/12/24/us-judge-blocks-trump-plan-to-deport-somali-refugees/"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "titulo": "Trump não assina, mas a lei dos chips vira lei em 1º de janeiro: o que muda para Nvidia e China",
+   "secao": "Tecnologia",
+   "gancho": "No domingo (27), Trump voltou atrás e disse que não vai assinar a lei que restringe a venda de chips de IA à China, mas também não vai vetá-la. Sem veto, ela entra em vigor em 1º de janeiro, e Pequim promete retaliar.",
+   "slides": [
+    {
+     "titulo": "Uma lei sem assinatura",
+     "texto": "Trump disse que não vai assinar a lei que limita a venda de chips de IA à China, mas também não vai vetá-la. Assim, a Lei de Modernização do Controle de Exportações entra em vigor em 1º de janeiro."
+    },
+    {
+     "titulo": "Aprovada por unanimidade",
+     "texto": "O Senado aprovou o texto sem votos contrários, e a Câmara, por 331 a 0. As regras estavam na lei anual de Defesa, que fracassou no Senado, e foram separadas num projeto próprio."
+    },
+    {
+     "titulo": "O gatilho: Nvidia",
+     "texto": "O projeto andou depois que Jensen Huang, chefe da Nvidia, admitiu ao Congresso que chips avançados da empresa estavam sendo desviados para a China. Depois, o NYT relatou chips contrabandeados em drones iranianos."
+    },
+    {
+     "titulo": "O que a lei faz",
+     "texto": "Proíbe vender os chips mais avançados, como o Blackwell, a China, Rússia, Irã e Coreia do Norte por ao menos 18 meses. Exige rastreamento de localização dos chips e aviso prévio ao Congresso antes de licenças."
+    },
+    {
+     "titulo": "E mais",
+     "texto": "Bloqueia a venda de máquinas avançadas de fabricar chips a esses países, proíbe treinar IAs com modelos americanos sem autorização e eleva as multas por violação para até US$ 1,2 milhão."
+    },
+    {
+     "titulo": "O que cada lado diz",
+     "texto": "Trump chamou a lei de desnecessária e disse que ela prejudica a relação com a China. Seus defensores no Congresso dizem que ela fecha brechas. Pequim promete 'contramedidas resolutas'."
+    },
+    {
+     "titulo": "O que observar",
+     "texto": "Como a China vai retaliar, se a trégua comercial prorrogada por seis meses resiste e como o Departamento de Comércio vai aplicar o rastreamento dos chips, que especialistas veem com ceticismo."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Euronews/AP, NPR/OPB, Axios, Al Jazeera, Roll Call. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "A partir de 1º de janeiro, os EUA terão uma lei que proíbe vender os chips de IA mais avançados à China e a outros três países por pelo menos 18 meses. O curioso é o caminho: o Congresso aprovou o texto por unanimidade, e Trump, que tinha prometido assinar, disse no domingo que não vai assinar nem vetar. Com isso, a lei passa a valer sozinha. Ela nasceu depois que a Nvidia admitiu que chips seus chegavam à China por desvio, e exige rastreamento dos chips exportados, aviso ao Congresso antes de licenças e multas maiores. Trump diz que a lei atrapalha a relação com Pequim, que promete retaliar. Na sua visão, restringir chips freia a China ou acelera a criação de uma indústria chinesa própria?",
+   "hashtags": [
+    "#InteligênciaArtificial",
+    "#Chips",
+    "#Nvidia",
+    "#China",
+    "#EUA",
+    "#Tecnologia",
+    "#AtlasDiário"
+   ],
+   "visual": "Gráfico simples com a votação (Senado unânime; Câmara 331 a 0); ícone de chip com as bandeiras de China, Rússia, Irã e Coreia do Norte; linha do tempo (21/12 Câmara aprova, 25/12 Trump promete assinar, 27/12 recua, 1/1 vira lei). Foto oficial do Capitólio (Architect of the Capitol/Wikimedia Commons) ou foto de agência de Jensen Huang no Senado, com crédito.",
+   "fontes": [
+    {
+     "titulo": "Euronews/AP: Trump refuses to sign chip export controls but lets them become law",
+     "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+    },
+    {
+     "titulo": "OPB/NPR: Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+     "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+    },
+    {
+     "titulo": "Axios: House passes chip export controls",
+     "url": "https://axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+    },
+    {
+     "titulo": "Al Jazeera: Trump set to sign bill seeking AI chip curbs on China, what we know",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "titulo": "Roll Call: Chips export package cleared for Trump's signature",
+     "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "titulo": "Democratas assumem o Congresso dos EUA no domingo (3): o que muda para Trump nos próximos dois anos",
+   "secao": "EUA",
+   "gancho": "O 120º Congresso toma posse em 3 de janeiro com maioria democrata nas duas Casas, depois da derrota republicana nas eleições de meio de mandato. É a maior mudança de poder em Washington desde a volta de Trump.",
+   "slides": [
+    {
+     "titulo": "Washington muda de mãos",
+     "texto": "No domingo, 3 de janeiro, toma posse o novo Congresso dos EUA. Pela primeira vez no segundo mandato de Trump, os democratas controlam a Câmara e o Senado."
+    },
+    {
+     "titulo": "Os números",
+     "texto": "Depois das eleições de novembro, os democratas terão 260 das 435 cadeiras na Câmara e 56 das 100 no Senado. É uma virada ampla sobre a maioria republicana dos últimos dois anos."
+    },
+    {
+     "titulo": "Quem comanda",
+     "texto": "Hakeem Jeffries, de Nova York, deve ser eleito presidente da Câmara, o primeiro negro no cargo. Chuck Schumer volta a liderar a maioria no Senado. John Thune fica com a minoria republicana."
+    },
+    {
+     "titulo": "A agenda democrata",
+     "texto": "Os democratas prometem tentar encerrar a guerra com o Irã, reverter tarifas, limitar as deportações e recompor verbas do Medicaid e de alimentação cortadas em 2025. Trump ainda pode vetar."
+    },
+    {
+     "titulo": "Investigações",
+     "texto": "Com a maioria, os democratas controlam as comissões e podem convocar depoimentos e documentos. Robert Garcia, da Califórnia, vai presidir a Comissão de Supervisão da Câmara."
+    },
+    {
+     "titulo": "O que dizem os dois lados",
+     "texto": "Democratas falam em 'responsabilização e custo de vida desde o primeiro dia'. Republicanos dizem que a nova maioria vai travar a agenda do presidente. Para derrubar vetos, é preciso dois terços nas duas Casas."
+    },
+    {
+     "titulo": "O que observar",
+     "texto": "A votação para a presidência da Câmara no dia 3, as primeiras votações sobre a guerra com o Irã e o orçamento, e como Trump vai governar com um Congresso de oposição até 2029."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "PBS NewsHour/PolitiFact, AP, KALB/Gray DC, Clark Hill. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "No domingo, 3 de janeiro, o Congresso americano muda de comando. Os democratas assumem a Câmara, com 260 cadeiras, e o Senado, com 56, depois da derrota republicana nas eleições de meio de mandato. Hakeem Jeffries deve ser eleito presidente da Câmara, e Chuck Schumer volta a liderar o Senado. Na prática, Trump passa a governar com o Legislativo na oposição: os democratas controlam a pauta e as comissões de investigação e prometem votar o fim da guerra com o Irã, a revisão de tarifas e limites às deportações. O presidente, porém, mantém o poder de veto, e derrubá-lo exige dois terços dos votos. Como você acha que essa divisão de poder vai afetar o governo Trump nos próximos dois anos?",
+   "hashtags": [
+    "#EUA",
+    "#CongressoAmericano",
+    "#Trump",
+    "#Democratas",
+    "#Republicanos",
+    "#PolíticaAmericana",
+    "#AtlasDiário"
+   ],
+   "visual": "Gráfico de hemiciclo com a composição da Câmara (260 x 175) e do Senado (56 x 44); fotos oficiais de Hakeem Jeffries e Chuck Schumer (domínio público, retratos oficiais do Congresso); foto do Capitólio (Architect of the Capitol/Wikimedia Commons).",
+   "fontes": [
+    {
+     "titulo": "PBS NewsHour/PolitiFact: What to expect from the 120th Congress starting in January, led by Democrats",
+     "url": "https://www.pbs.org/newshour/politics/what-to-expect-from-the-120th-congress-starting-in-january-led-by-democrats"
+    },
+    {
+     "titulo": "KALB/Gray DC: Week Ahead in Washington, week of December 27",
+     "url": "https://www.kalb.com/2026/12/27/week-ahead-washington-week-december-27/"
+    },
+    {
+     "titulo": "AP (via WKMG): Congress returns to a changed Washington after GOP's election wipeout",
+     "url": "https://www.clickorlando.com/news/politics/2026/11/09/congress-returns-to-a-changed-washington-after-gops-election-wipeout/"
+    },
+    {
+     "titulo": "Clark Hill: 120th Congress, what to watch as Washington shifts power in 2027",
+     "url": "https://www.clarkhill.com/news-events/news/120th-congress-2027-what-to-watch/"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "titulo": "Posse em 5 de janeiro: como será o início do quarto mandato de Lula e por que a data mudou",
+   "secao": "Brasil",
+   "gancho": "Pela primeira vez desde a redemocratização, a posse presidencial não será em 1º de janeiro. Lula e Alckmin assumem na terça (5), com 26 chefes de Estado confirmados e cinco dias de festa na Esplanada a partir do dia 1º.",
+   "slides": [
+    {
+     "titulo": "Lula toma posse na terça (5)",
+     "texto": "Lula começa seu quarto mandato em 5 de janeiro, ao lado do vice Geraldo Alckmin. É a primeira posse presidencial fora do 1º de janeiro desde a redemocratização."
+    },
+    {
+     "titulo": "Por que a data mudou",
+     "texto": "A Emenda Constitucional 111, de 2021, levou a posse do presidente para 5 de janeiro e a dos governadores para o dia 6. A ideia é evitar o Ano-Novo e facilitar a vinda de autoridades estrangeiras."
+    },
+    {
+     "titulo": "Como ele chegou lá",
+     "texto": "No segundo turno de 25 de outubro, Lula teve 51,76% dos votos válidos, contra 48,24% de Flávio Bolsonaro. A diferença foi de cerca de 4,4 milhões de votos."
+    },
+    {
+     "titulo": "O roteiro do dia",
+     "texto": "Às 8h30, Lula sai do Alvorada rumo à Catedral e segue em carro aberto até o Congresso. A sessão solene começa às 9h30. Depois vêm a rampa do Planalto, a faixa, o discurso e a recepção no Itamaraty."
+    },
+    {
+     "titulo": "Convidados e festa",
+     "texto": "Segundo o Senado, 26 chefes de Estado e de governo já confirmaram presença, mais que em 2023. De 1º a 5 de janeiro, a Esplanada terá shows, com organização da primeira-dama Janja."
+    },
+    {
+     "titulo": "O novo ministério",
+     "texto": "Até sábado (27), Lula tinha anunciado 20 ministros. Entre eles, Luiz Carlos Trabuco na Fazenda, Camilo Santana na Casa Civil, Alckmin na Segurança Pública e Gilberto Kassab nas Cidades."
+    },
+    {
+     "titulo": "O que observar",
+     "texto": "Os nomes que faltam no ministério, o tom do discurso de posse, quais líderes estrangeiros vêm a Brasília e as primeiras medidas de um governo com previsão de crescimento de só 0,7% em 2027."
+    },
+    {
+     "titulo": "Fontes",
+     "texto": "Agência Senado, InvestNews, Metrópoles, JB News, O Povo. Siga @atlas.diarionews para entender o mundo."
+    }
+   ],
+   "legenda": "Na terça-feira, 5 de janeiro, Lula toma posse para o quarto mandato, com Geraldo Alckmin de vice. A data é nova: uma emenda constitucional de 2021 tirou a cerimônia do 1º de janeiro para evitar o feriado de Ano-Novo e facilitar a presença de líderes estrangeiros. Segundo o Senado, 26 chefes de Estado e de governo já confirmaram presença. A sessão no Congresso começa às 9h30, depois do desfile em carro aberto, e o dia termina com a faixa no Planalto e a recepção no Itamaraty. Lula foi reeleito em outubro com 51,76% dos votos válidos contra Flávio Bolsonaro e ainda completa o ministério, com 20 nomes anunciados até sábado. Qual deve ser, na sua opinião, a primeira prioridade do novo mandato?",
+   "hashtags": [
+    "#Lula",
+    "#PossePresidencial",
+    "#Brasil",
+    "#Brasília",
+    "#PolíticaBrasileira",
+    "#Governo",
+    "#AtlasDiário"
+   ],
+   "visual": "Linha do tempo do dia 5 (8h30 Alvorada, Catedral, 9h30 Congresso, rampa, parlatório, Itamaraty); mapa simples da Esplanada; gráfico de barras do 2º turno (51,76% x 48,24%). Fotos oficiais da Agência Brasil/Agência Senado (licença Creative Commons, com crédito) do ensaio da posse ou da posse de 2023.",
+   "fontes": [
+    {
+     "titulo": "Agência Senado: Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula"
+    },
+    {
+     "titulo": "Rádio Senado: Posse presidencial em 2027 será em 5 de janeiro e governadores tomam posse no dia 6",
+     "url": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6"
+    },
+    {
+     "titulo": "InvestNews: Lula vence o 2º turno",
+     "url": "https://investnews.com.br/economia/lula-vence-2-turno-presidente-brasil/"
+    },
+    {
+     "titulo": "InvestNews: Posse de Lula, data, horário e shows",
+     "url": "https://investnews.com.br/economia/posse-de-lula-data-horario-shows/"
+    },
+    {
+     "titulo": "JB News: Senado ensaia posse de Lula; 26 chefes de Estado e de governo já confirmaram presença",
+     "url": "https://jbnews.com.br/senado-ensaia-posse-de-lula-neste-domingo-26-chefes-de-estado-e-de-governo-ja-confirmaram-presenca/"
+    },
+    {
+     "titulo": "Metrópoles: Lula 4 já tem 18 ministros anunciados",
+     "url": "https://www.metropoles.com/brasil/lula-4-ja-tem-18-ministros-anunciados-veja-todos-os-nomes"
+    }
+   ]
+  }
+ ]
+}
