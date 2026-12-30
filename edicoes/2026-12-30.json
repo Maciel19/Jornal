@@ -1,0 +1,377 @@
+{
+ "data": "2026-12-30",
+ "manchete": "Na ONU, Guterres, aliados e rivais criticam o ataque dos EUA a Cuba enquanto Trump fala em 'conversas muito boas' com Havana; Amodei, Altman, Musk, Zuckerberg e Pichai vão depor no Congresso sobre segurança da IA em 9 de fevereiro",
+ "abertura": "O Conselho de Segurança ouviu críticas quase unânimes ao bombardeio de Havana, mas os EUA dizem negociar com o governo cubano e não descartam novos ataques. A quatro dias de os democratas assumirem o Congresso, a nova maioria já marca a agenda: limites à guerra, audiência com os chefes da IA e investigações.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Cuba",
+    "EUA",
+    "ONU",
+    "Direito internacional"
+   ],
+   "historia": "eua-cuba-pressao-militar",
+   "titulo": "No Conselho de Segurança, Guterres chama o ataque a Cuba de violação do direito internacional; Trump diz ter 'conversas muito boas' com Havana",
+   "oque": "Na reunião de emergência de terça (29), o secretário-geral António Guterres disse que o ataque americano violou o direito internacional e pediu contenção e diplomacia. O embaixador dos EUA, Mike Waltz, disse que Trump estava 'mais do que certo' ao dar a ordem e afirmou que não houve mortos, civis ou militares. À noite, Trump disse que Marco Rubio fala com o governo cubano 'de hora em hora' e que a paciência com a 'ditadura' 'não é ilimitada'.",
+   "contexto": "Segundo o Estado-Maior Conjunto, quatro caças F-35 lançaram 32 bombas pequenas sobre quatro armazéns do porto de Havana na madrugada de segunda (28), que os EUA dizem guardar drones aéreos e submarinos e torpedos. O próprio Trump admitiu depois que a inteligência não mostrava um ataque iminente, ponto central do debate jurídico: o Artigo 51 da Carta da ONU só autoriza força em legítima defesa. Cuba rompeu relações com os EUA na segunda, mas o NYT relata que Rubio falou por telefone com Raúl Guillermo Rodríguez Castro, neto de Raúl Castro, o que sugere um canal paralelo.",
+   "lados": "EUA: o ataque eliminou uma 'ameaça nova e mortal' e Cuba abriga bases de inteligência da China e da Rússia. Cuba: o embaixador Ernesto Soberón chamou o ataque de 'grave violação' da Carta e negou ter armas ofensivas. China (Fu Cong) chamou a acusação de bases de 'totalmente infundada' e pediu o fim do embargo; a Rússia condenou o ataque, e Putin ligou para Díaz-Canel. Entre aliados, o Reino Unido disse que não pode apoiar a ação por falta de base jurídica, e Macron disse que ela viola o direito internacional; México, Brasil e Canadá pediram que não haja nova ação. Milei e o presidente da Colômbia, Abelardo de la Espriella, apoiaram os EUA.",
+   "proximo": "Senadores democratas, liderados por Chuck Schumer, deram prazo até 4 de janeiro para a Casa Branca explicar por escrito a base legal e a inteligência do ataque. Com o novo Congresso a partir de 3/1, os democratas prometem votar uma resolução de poderes de guerra. O Conselho não votou nenhum texto; uma resolução contra os EUA seria vetada por Washington. Observe se as conversas de Rubio com Havana viram negociação formal ou se Trump autoriza novos ataques, que ele não descartou.",
+   "fontes": [
+    {
+     "titulo": "CBS News: Trump diz ter 'conversas muito boas' com Cuba após ataques (ao vivo)",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "titulo": "People's Daily/Xinhua: Conselho de Segurança faz reunião de emergência sobre Cuba",
+     "url": "https://en.people.cn/n3/2026/1230/c90000-20534327.html"
+    },
+    {
+     "titulo": "UN News: últimas notícias (Conselho de Segurança sobre Cuba)",
+     "url": "https://news.un.org/en/news"
+    },
+    {
+     "titulo": "PBS NewsHour: diplomatas dos EUA e de Cuba se enfrentam no Conselho",
+     "url": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "Política e história dos EUA"
+   ],
+   "historia": "ia-audiencia-congresso-2027",
+   "titulo": "Amodei, Altman, Musk, Zuckerberg e Pichai vão depor no Congresso em 9 de fevereiro sobre os riscos da IA",
+   "oque": "O deputado Frank Pallone (democrata de Nova Jersey), que vai presidir a Comissão de Energia e Comércio da Câmara, anunciou na terça (29) uma audiência com os chefes de Anthropic (Dario Amodei), OpenAI (Sam Altman), Meta (Mark Zuckerberg), Google (Sundar Pichai) e SpaceX (Elon Musk). Pallone disse que os democratas estão 'prontos para entregar salvaguardas fortes e aplicáveis'.",
+   "contexto": "Até agora, nenhuma lei federal nova de IA passou no Congresso republicano; o que existe é um acordo voluntário firmado em setembro com Trump, que inclui auditorias de segurança. A pressão cresceu com ataques cibernéticos turbinados por IA contra sistemas de seguro-desemprego em ao menos 17 estados, o vazamento da Hugging Face em julho, o recente incidente com modelos experimentais da OpenAI e um relatório do METR, de novembro, segundo o qual a Anthropic desenvolve seus sistemas duas vezes mais rápido que um ano antes. A audiência retoma o debate que este jornal acompanhou em outubro sobre dar a autoridades o poder de suspender modelos de alto risco.",
+   "lados": "Os democratas querem regras obrigatórias; Pallone resiste à ideia de colegas de criar uma comissão especial de IA, que tiraria poder da sua. Altman escreveu que os modelos 'já são mais inteligentes que pessoas em alguns aspectos importantes' e defende supervisão federal, inclusive uma agência própria. O outro lado do debate é a corrida com a China, citada por empresas e parte dos republicanos como motivo para não frear o desenvolvimento. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, cujo presidente-executivo vai depor.",
+   "proximo": "Os democratas assumem as duas Casas em 3 de janeiro. Até 9 de fevereiro, observe se surgem projetos concretos, como licenças para modelos de fronteira ou mecanismos de desligamento, e se a Casa Branca tenta se antecipar com regras próprias. Temas prováveis: riscos de modelos de fronteira, salvaguardas e efeitos sobre trabalhadores.",
+   "fontes": [
+    {
+     "titulo": "PBS NewsHour/AP: Líderes da IA vão depor no Congresso em meio a temores de segurança",
+     "url": "https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow"
+    },
+    {
+     "titulo": "Axios: Amodei, Altman, Musk e Zuckerberg depõem em 9 de fevereiro",
+     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    },
+    {
+     "titulo": "CNBC: Democratas chamam Musk, Amodei, Altman e Zuckerberg para depor",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso",
+    "Separação de poderes"
+   ],
+   "historia": "congresso-2027-maioria-democrata",
+   "titulo": "Democratas assumem o Congresso no domingo, e Hakeem Jeffries deve virar o primeiro presidente negro da Câmara",
+   "oque": "O 120º Congresso toma posse em 3 de janeiro, com cerca de 260 deputados democratas. Jeffries, de Brooklyn, foi indicado formalmente pela bancada e precisa de 218 votos para ser eleito presidente da Câmara, o que deve conseguir com folga.",
+   "contexto": "É a primeira vez no segundo mandato de Trump que a oposição controla as duas Casas, o que muda o equilíbrio de poderes: comissões ganham poder de convocar, intimar e investigar, e a Casa Branca passa a depender de acordos para aprovar orçamento. A transição chega em meio a uma crise de política externa: o ataque a Cuba reabriu o velho conflito entre Executivo e Congresso sobre quem decide usar a força, tema da Resolução de Poderes de Guerra de 1973.",
+   "lados": "Democratas prometem investigações sobre o governo, limites à ação militar contra Cuba e regras para a IA. A maioria dos republicanos apoia Trump no caso de Cuba, embora alguns tenham criticado a falta de consulta. Para o cientista político Matt Dallek, da Universidade George Washington, haverá 'alguma distância' entre o papel institucional de Jeffries e as bases mais militantes do partido.",
+   "proximo": "3/1: posse e eleição do presidente da Câmara. 4/1: prazo dos senadores democratas para as respostas sobre Cuba. Primeiras semanas: resolução de poderes de guerra sobre Cuba e o calendário de audiências, como a de IA em 9/2. Um veto de Trump a qualquer limite exigiria dois terços para ser derrubado.",
+   "fontes": [
+    {
+     "titulo": "WSAW/Gray: Hakeem Jeffries deve fazer história",
+     "url": "https://www.wsaw.com/2026/12/29/rep-hakeem-jeffries-set-make-history/"
+    },
+    {
+     "titulo": "NBC News: Democratas indicam Jeffries, que deve ser o primeiro presidente negro da Câmara",
+     "url": "https://www.nbcnews.com/politics/congress/democrats-formally-nominate-rep-hakeem-jeffries-paving-way-first-black-rcna609619"
+    },
+    {
+     "titulo": "NPR: Os ataques a Cuba vão pressionar o novo Congresso a retomar seu poder sobre a guerra?",
+     "url": "https://npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+    },
+    {
+     "titulo": "CBS News: reações no Congresso aos ataques (ao vivo)",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "Oriente Médio"
+   ],
+   "historia": "eua-ira-retomada-guerra",
+   "titulo": "Trump avalia retomar a guerra contra o Irã nas próximas semanas, dizem Axios e TV israelense",
+   "texto": "Segundo fontes americanas anônimas, nada foi decidido; a imprensa israelense diz que um ataque se concentraria na área de Ormuz, ligado aos ataques a petroleiros. O vice JD Vance recebeu o assessor de segurança nacional de Israel, Nitzan Alon, em Ohio, e o Irã ainda não respondeu à proposta americana de conversas diretas. Não há confirmação oficial.",
+   "fontes": [
+    {
+     "titulo": "investingLive: Trump pesa volta a combate no Irã (citando Axios)",
+     "url": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/"
+    },
+    {
+     "titulo": "Israel.com: Trump pesa renovar guerra, diz autoridade dos EUA ao Canal 12",
+     "url": "https://www.israel.com/news/trump-weighing-renewed-war-on-iran-us-official-tells-channel-12"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia"
+   ],
+   "historia": "ucrania-tregua-natal",
+   "titulo": "Rússia faz grande ataque antes da troca de 1.400 prisioneiros e da trégua de Ano-Novo",
+   "texto": "Bombardeios na madrugada cortaram luz e água em partes de Kiev e de Odessa e mataram uma pessoa na região da capital. Hoje, cada lado deve entregar 700 prisioneiros, fechando a maior troca da guerra; as tréguas previstas vão de quinta a 2 de janeiro e de 6 a 8 de janeiro.",
+   "fontes": [
+    {
+     "titulo": "AP via KSAT: Rússia atinge alvos militares e de energia antes de troca de prisioneiros",
+     "url": "https://www.ksat.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Governo Lula"
+   ],
+   "historia": "lula-ministerio-2027",
+   "titulo": "Lula deve anunciar o resto do ministério hoje à noite, e o comandante do Exército vai para o GSI",
+   "texto": "O anúncio está previsto para as 18h, numa live com o deputado André Janones; Lula tem 20 dos cerca de 40 ministros definidos e a posse é em 5 de janeiro. O general Tomás Paiva deve substituir Marcos Amaro no GSI, parte da troca nos comandos militares após Márcio Elias Rosa ser escolhido para a Defesa.",
+   "fontes": [
+    {
+     "titulo": "Metrópoles: Lula deve anunciar novos ministros em live com Janones nesta quarta",
+     "url": "https://www.metropoles.com/colunas/matheus-leitao/lula-deve-anunciar-novos-ministros-em-live-com-janones-nesta-quarta-30"
+    },
+    {
+     "titulo": "Diário do Grande ABC: Lula recebe comandante do Exército e deve confirmar ida ao GSI",
+     "url": "https://dgabc.com.br/Noticia/4376873/lula-recebe-comandante-do-exercito-e-deve-confirmar-ida-ao-gsi"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Justiça",
+    "Detenção"
+   ],
+   "historia": "ice-hudson-colorado-detencao",
+   "titulo": "Funcionários do ICE e da GEO admitem obras em centro de detenção no Colorado após ordem judicial",
+   "texto": "Um juiz federal proibiu em 2 de dezembro obras no futuro centro de 1.200 vagas em Hudson até haver estudo ambiental; em depoimento na terça, uma gestora do ICE disse que houve reforma e instalações até a ordem de parada de 9/12, e a GEO diz que o trabalho posterior foi só manutenção. O juiz S. Kato Crews decide ainda nesta semana se houve desobediência.",
+   "fontes": [
+    {
+     "titulo": "Colorado Public Radio: Funcionário do ICE diz que obras continuaram após liminar",
+     "url": "https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Cibersegurança",
+    "Coreia do Norte"
+   ],
+   "historia": "coreia-do-norte-cripto-2026",
+   "titulo": "Coreia do Norte roubou recorde de US$ 6,99 bilhões em criptoativos em 2026, diz a inteligência sul-coreana",
+   "texto": "O valor inclui o ataque de outubro à Binance, atribuído pelo FBI a Pyongyang. O serviço de inteligência prevê mais ataques e ransomware 'industrializado'; a Chainalysis calcula valores próximos, e a Coreia do Norte nega envolvimento.",
+   "fontes": [
+    {
+     "titulo": "Taipei Times: World News Quick Take (30/12)",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343"
+    },
+    {
+     "titulo": "SBS News: Roubo de criptoativos bate recorde em 2026, diz Chainalysis",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898913"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Juros",
+    "EUA"
+   ],
+   "historia": "fed-juros-2027",
+   "titulo": "Ata do Fed sai hoje com o juro de 10 anos acima de 5% e o mercado vendo alta em janeiro",
+   "texto": "Operadores atribuem quase 90% de chance a um aumento de 0,25 ponto em janeiro para conter a inflação persistente, e o título de 10 anos rende cerca de 5,08%. O dólar caminha para o melhor ano desde 2024, e o Brent caiu para perto de US$ 88.",
+   "fontes": [
+    {
+     "titulo": "Swissinfo/Bloomberg: Treasuries e dólar estáveis antes da ata do Fed",
+     "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Brasil",
+    "Contas públicas"
+   ],
+   "historia": "mercados-fim-de-ano",
+   "titulo": "Ibovespa sobe 0,74% no penúltimo pregão, e o Tesouro projeta pico da dívida em 2031",
+   "texto": "A bolsa fechou a 168.225 pontos e o dólar ficou em R$ 5,67; a Magazine Luiza despencou 19,8% ao negar acordo com a JD.com. O Tesouro projeta a dívida bruta no auge em 2031, a 92,1% do PIB.",
+   "fontes": [
+    {
+     "titulo": "SpaceMoney: Ibovespa sobe 0,74% e fecha aos 168.225 pontos",
+     "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-29-12-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol internacional",
+    "Premier League"
+   ],
+   "historia": "premier-league-boxing-day",
+   "titulo": "City empata sem gols com o Everton e fecha o ano atrás do Arsenal",
+   "texto": "Com Donnarumma no banco após falhas seguidas, o time de Maresca não passou do 0 a 0 em Liverpool. O City, que estava quatro pontos atrás do líder, desperdiça a chance de encostar.",
+   "fontes": [
+    {
+     "titulo": "beIN Sports: Everton 0 x 0 Manchester City",
+     "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/manchester-city-held-to-a-goalless-draw-by-everton-dropping-two-points-in-the-premier-league-title-race-2026-12-29"
+    },
+    {
+     "titulo": "ESPN: Everton 0-0 Man City",
+     "url": "https://www.espn.com/soccer/match?gameId=401879192"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "brasileirao-2027-calendario",
+   "titulo": "Napoli acerta a compra do volante André, do Corinthians, por cerca de 13 milhões de euros",
+   "texto": "O jogador faria exames na Itália nesta terça. No mesmo dia, o Botafogo confirmou que não renova com Tiquinho Soares, e o lateral Matías Viña voltou do Cruzeiro ao Flamengo.",
+   "fontes": [
+    {
+     "titulo": "Lance!: Mercado da bola, principais movimentações de 29/12",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-terca-feira-29-12.html"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima e meio ambiente",
+    "El Niño"
+   ],
+   "historia": "el-nino-2026-california",
+   "titulo": "Rios atmosféricos colocam 40 milhões em alerta de enchente na Califórnia, com risco raro em Los Angeles",
+   "texto": "A previsão é de até 3,6 metros de neve na Sierra Nevada e de 20 a 40 cm de chuva em encostas do condado de Los Angeles até sábado, com ordens de evacuação em áreas queimadas. Meteorologistas ligam a sequência de tempestades ao El Niño, que reforça a corrente de jato sobre o estado no inverno.",
+   "fontes": [
+    {
+     "titulo": "The Weather Channel: Ano-Novo molhado na Califórnia",
+     "url": "https://weather.com/2026/12/30/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "ONU",
+   "temas": [
+    "Crise humanitária",
+    "Sudão",
+    "ONU"
+   ],
+   "historia": "sudao-ajuda-humanitaria",
+   "titulo": "Sem dinheiro, o PMA corta ajuda a 900 mil pessoas no Sudão, inclusive em áreas sob risco de fome",
+   "texto": "Em novembro, a agência alcançou o menor número de pessoas no ano no país, onde mais de 34 milhões precisam de assistência. No Iêmen, a OIM conta mais de 450 mil deslocados desde agosto.",
+   "fontes": [
+    {
+     "titulo": "UN News: últimas notícias (Sudão e Iêmen)",
+     "url": "https://news.un.org/en/news"
+    },
+    {
+     "titulo": "GSM Global: Resumo da UN News de 29/12",
+     "url": "https://gsmglobalnews.com/article/d20261229-mail-unwrap1229.html"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "ONU",
+   "temas": [
+    "Crise humanitária",
+    "Afeganistão"
+   ],
+   "historia": "afeganistao-humanitario-2027",
+   "titulo": "Mais de 16 milhões de afegãos vão precisar de ajuda humanitária em 2027, prevê a ONU",
+   "texto": "Segundo o OCHA, 7,5 milhões terão necessidades extremas e sobrepostas, num ano de cortes no financiamento da ajuda internacional.",
+   "fontes": [
+    {
+     "titulo": "UN News: Afeganistão enfrenta crise humanitária mais profunda em 2027",
+     "url": "https://news.un.org/en/news"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Transporte",
+    "Política"
+   ],
+   "historia": "pedagio-congestionamento-nyc",
+   "titulo": "Hochul admite que adiou o pedágio urbano de Manhattan em 2024 também para ajudar democratas",
+   "texto": "Num podcast gravado na semana passada, a governadora disse que o tema era 'muito combativo' em Long Island e no Vale do Hudson, onde precisava 'ganhar cadeiras'. O pedágio começou em janeiro de 2025 a US$ 9; a fala foi revelada pelo New York Post, e críticos dizem que a manchete exagera o que ela disse.",
+   "fontes": [
+    {
+     "titulo": "Express Gazette: Hochul diz que pausou o pedágio em 2024 para ajudar democratas",
+     "url": "https://www.express-gazette.com/us-politics/hochul-says-she-paused-congestion-pricing-in-2024-to-help-democrats-in-tight-house-races-340360"
+    },
+    {
+     "titulo": "Streetsblog NYC: Manchetes de quarta",
+     "url": "https://nyc.streetsblog.org/2026/12/30/wednesdays-headlines-futures-so-bright-for-mayor-zohran-mamdani-edition"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "A 20ª Emenda: por que o Congresso americano começa em 3 de janeiro",
+  "texto": "Até 1933, o Congresso eleito em novembro só se reunia, em regra, 13 meses depois, e o presidente tomava posse em março; nesse intervalo, parlamentares derrotados seguiam legislando, os chamados 'patos mancos'. A 20ª Emenda, ratificada em 1933 em meio à Grande Depressão, encurtou essa espera: o mandato do Congresso começa ao meio-dia de 3 de janeiro e o do presidente em 20 de janeiro. Por isso a nova maioria democrata assume no domingo, e a crise de Cuba é, por enquanto, julgada pelo Congresso que está de saída.",
+  "fontes": [
+   {
+    "titulo": "Cornell LII: 20ª Emenda, contexto histórico",
+    "url": "https://law.cornell.edu/constitution-conan/amendment-20/twentieth-amendment-historical-background"
+   },
+   {
+    "titulo": "Annenberg Classroom: 20ª Emenda",
+    "url": "https://www.annenbergclassroom.org/our-constitution/constitution-amendment-20/"
+   }
+  ]
+ },
+ "nota": "Cultura ficou sem nota: não encontramos notícia relevante e nova nas últimas 24 horas (a bilheteria de Natal já saiu nas edições anteriores). Pelas suas avaliações, os destaques ficaram com geopolítica, IA e política americana, e a audiência sobre IA conversa com seu pedido de outubro sobre regras para IA perigosa (já atendido). A eleição brasileira que você segue terminou em 25/10, e não houve novidade relevante sobre o ebola desde a atualização de 28/12 (os dados mais novos, de 27/12, mostram 14.172 casos e 7.143 mortes), por isso não há atualizações hoje. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, cujo presidente-executivo vai depor na audiência de fevereiro. Avisos: a avaliação de retomar a guerra com o Irã vem de fontes anônimas; a conversa de Rubio com o neto de Raúl Castro é relato do NYT citado pela CBS; o programa de drones cubano descrito pelos EUA não foi verificado de forma independente; a fala de Hochul chegou via New York Post e Express Gazette; o número da Coreia do Norte vem do serviço de inteligência sul-coreano, via Taipei Times. As leituras de RI nos destaques e no Vale Saber são análise do jornal. NPR, Washington Post, France 24, CNBC, US News e Deadline não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-30T11:58:41Z"
+}
