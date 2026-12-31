@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-31",
+ "manchete": "A missão de paz da ONU no Líbano encerra o mandato hoje após 48 anos, sem substituto definido; o NYT revela que a SpaceX usou o Claude às escondidas para treinar o Grok, e Lula fecha um ministério de 41 pastas com o centrão em 11 delas",
+ "abertura": "O último dia de 2026 tem trégua de Ano-Novo entre Rússia e Ucrânia, Trump reunido com a equipe de segurança para decidir se volta a atacar o Irã e a embaixada americana sugerindo que cidadãos deixem Cuba. Nos mercados, a ata do Fed reforçou a expectativa de mais altas de juros em 2027, e no Brasil o emprego formal teve o pior novembro da série.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Segurança de modelos",
+    "Concorrência"
+   ],
+   "historia": "seguranca-modelos-ia",
+   "titulo": "SpaceX usou o Claude às escondidas para treinar o Grok, diz o NYT; dias antes, o Google revelou que hackers roubaram código do Gemini 4",
+   "oque": "Segundo o New York Times, engenheiros da SpaceX usaram por mais de um ano modelos da Anthropic para treinar o Grok, prática chamada de destilação, que os termos de uso da Anthropic proíbem. Depois de reclamação da Anthropic, a SpaceX cortou o acesso dos funcionários em novembro; quem trabalhava no treino do Grok ficou bloqueado de vez, e engenheiros da Tesla perderam o acesso por alguns dias. Em outro caso, o Google informou à SEC que um invasor roubou, no feriado de Natal, código de dois modelos, o Gemini 4 Hydrogen e o Gemini 4 Carbon.",
+   "contexto": "Destilação é treinar um modelo 'aluno' com as respostas de um modelo 'professor' mais caro; é comum no setor, mas costuma ser vedada entre concorrentes porque permite pular anos de pesquisa. Segundo o Times, o projeto queria juntar um milhão de exemplos de programação passo a passo do Claude, e alguns funcionários usaram contas pessoais e serviços de terceiros para contornar o bloqueio. A relação é ambígua: a SpaceX comprou a xAI neste ano, e a Anthropic deve pagar à SpaceX cerca de US$ 3 bilhões por mês por capacidade de computação, segundo o mesmo relato. Os dois episódios mostram que modelos de ponta viraram ativos estratégicos a proteger, como segredos industriais, num momento em que EUA e China discutem leis sobre IA e acesso a chips.",
+   "lados": "A Anthropic não quis comentar; SpaceX e Tesla não responderam ao jornal. Em abril, Musk já tinha admitido em depoimento que usou 'parte' dos modelos da OpenAI para treinar o Grok. O Google diz que não há sinal de adulteração dos modelos e que outros produtos não foram afetados, mas não disse se pesos dos modelos foram levados nem por que classificou o caso como relevante para investidores.",
+   "proximo": "Segundo uma fonte do Times, a Anthropic passou a ter direito de auditar o uso que a SpaceX faz de seus modelos. O Google trabalha com a polícia para identificar o invasor. Os dois temas devem aparecer na audiência sobre riscos da IA marcada no Congresso para 9 de fevereiro, com Amodei, Altman, Musk, Zuckerberg e Pichai.",
+   "fontes": [
+    {
+     "titulo": "Forbes: SpaceX engineers caught secretly training Grok on Anthropic's Claude, report says",
+     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+    },
+    {
+     "titulo": "Electrek: Tesla lost Claude AI for days after SpaceX used it to train Grok",
+     "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+    },
+    {
+     "titulo": "CyberScoop: Google SEC disclosure on Gemini 4 Carbon and Hydrogen code theft",
+     "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Oriente Médio",
+    "Operações de paz"
+   ],
+   "historia": "unifil-fim-mandato",
+   "titulo": "Missão de paz da ONU no Líbano encerra o mandato hoje, depois de 48 anos, e começa a sair sem que haja substituto",
+   "oque": "O mandato da Unifil, a força de paz da ONU no sul do Líbano, termina nesta quinta (31), e a missão começa a retirada, que deve levar cerca de um ano. Guterres disse que a força 'salvou incontáveis vidas' e pediu cessação total das hostilidades, retirada israelense de todas as áreas ao norte da Linha Azul e desarmamento de todos os grupos armados. A Unifil tinha 7.485 militares de 45 países no início de novembro.",
+   "contexto": "A força foi criada em 1978, após uma invasão israelense, e ampliada em 2006 pela resolução 1701, que encerrou a guerra entre Israel e Hezbollah. Em agosto de 2025, o Conselho de Segurança, com pressão dos EUA e de Israel, prorrogou a missão pela última vez até o fim de 2026. Desde então, o Hezbollah voltou a atacar Israel em março, Israel invadiu o sul do Líbano e sete capacetes azuis morreram. Em 18 de dezembro, uma nova resolução, aprovada por 13 votos com abstenção de China e Rússia, permitiu tarefas limitadas em 2027, como remoção de explosivos e apoio à Marinha libanesa.",
+   "lados": "Israel comemora a saída e diz que a Unifil não impediu o Hezbollah de acumular mais de 150 mil foguetes. O governo libanês alerta para um 'vácuo' de segurança e pediu uma presença internacional temporária, de preferência sob a ONU. Tropas israelenses seguem em partes do sul do Líbano, sob um acordo de junho que liga a retirada ao desarmamento do Hezbollah.",
+   "proximo": "O Conselho de Segurança deve decidir até 31 de março de 2027 que apoio internacional dará ao Líbano. A União Europeia planeja uma missão de treinamento sem patrulhas, e Macron sugeriu uma força multinacional de apoio ao Exército libanês. Vale observar se a retirada abre espaço para novos confrontos na fronteira.",
+   "fontes": [
+    {
+     "titulo": "The Defense Post: UN peacekeepers begin withdrawal from Lebanon after 48 years",
+     "url": "https://thedefensepost.com/2026/12/31/un-peacekeepers-withdrawal-lebanon/"
+    },
+    {
+     "titulo": "Times of Israel: UNIFIL confirms it will start leaving south Lebanon when mandate ends on Dec. 31",
+     "url": "https://www.timesofisrael.com/unifil-confirms-it-will-start-leaving-south-lebanon-when-mandate-ends-on-dec-31/"
+    },
+    {
+     "titulo": "ONU (press.un.org): comunicados do secretário-geral",
+     "url": "https://press.un.org/en"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Governo Lula",
+    "Política externa"
+   ],
+   "historia": "lula-ministerio-2027",
+   "titulo": "Lula fecha o ministério do quarto mandato com 41 pastas, o maior número desde 1985, e dá 11 delas a partidos do centrão",
+   "oque": "Lula anunciou na quarta (30) os últimos 21 ministros e completou a equipe que toma posse com ele em 5 de janeiro. A Fazenda fica com Luiz Carlos Trabuco, ex-presidente do conselho do Bradesco, sem partido; o Itamaraty, com o diplomata de carreira Audo Faleiro, braço direito de Celso Amorim; a Casa Civil, com Camilo Santana (PT); e a Defesa, com Márcio Elias Rosa.",
+   "contexto": "Reeleito em 25 de outubro, Lula enfrentará um Congresso em que depende de partidos de centro e de direita. Segundo a Jovem Pan, MDB, PSD, União Brasil, PP e Republicanos somam 11 ministérios, e o MDB passa a comandar a articulação política (Relações Institucionais), antes com o PT. Ficam de fora Fernando Haddad, que perdeu a disputa pelo governo de São Paulo, Marina Silva e Simone Tebet; PDT, PSOL e Rede perdem espaço. A escolha de Trabuco é lida como aceno ao mercado depois de um ano de juros altos e inflação acima da meta.",
+   "proximo": "A posse será em 5 de janeiro, pela primeira vez fora de 1º de janeiro, com 26 chefes de Estado ou de governo confirmados. Faleiro assume com a crise entre EUA e Cuba, as tarifas americanas e o Mercosul na mesa. Lula disse que vai buscar um posto internacional para Marina Silva.",
+   "fontes": [
+    {
+     "titulo": "Metrópoles: Governo Lula terá 41 ministérios a partir de 2027, maior número desde 1985",
+     "url": "https://www.metropoles.com/brasil/governo-lula-tera-41-ministerios-a-partir-de-2027-maior-numero-desde-1985"
+    },
+    {
+     "titulo": "Jovem Pan: Lula amplia espaço do centrão, entrega Fazenda ao mercado e deixa PDT e PSOL fora do governo",
+     "url": "https://jovempan.com.br/politica/lula-amplia-espaco-do-centrao-entrega-fazenda-ao-mercado-e-deixa-pdt-e-psol-fora-do-governo/"
+    },
+    {
+     "titulo": "JB: Novo ministério de Lula tem mudanças em áreas estratégicas",
+     "url": "https://jb.com.br/brasil/politica/2026/12/1062019-lula-anuncia-21-ministros-e-confirma-41-pastas-no-governo.html"
+    },
+    {
+     "titulo": "Brasil de Fato: Lula escolhe Audo Faleiro, braço direito de Celso Amorim, para comandar o Itamaraty",
+     "url": "https://www.brasildefato.com.br/2026/12/18/lula-escolhe-audo-faleiro-braco-direito-de-celso-amorim-para-comandar-o-itamaraty/"
+    },
+    {
+     "titulo": "Agência Brasil: Lula diz que buscará posto para Marina Silva a nível internacional",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "EUA"
+   ],
+   "historia": "eua-ira-guerra",
+   "titulo": "Trump reúne a cúpula de segurança em Mar-a-Lago para decidir se retoma os ataques ao Irã",
+   "texto": "Vance, Rubio, Hegseth, o general Dan Caine e o diretor da CIA participaram da reunião de quarta à noite, a segunda da semana sobre o Irã, segundo a Axios. A dúvida é se novos ataques empurrariam Teerã de volta à negociação; até a publicação, não havia decisão anunciada.",
+   "fontes": [
+    {
+     "titulo": "Axios: Trump meets with national security team to weigh fresh strikes on Iran",
+     "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia"
+   ],
+   "historia": "russia-ucrania-tregua-ano-novo",
+   "titulo": "Rússia e Ucrânia começam trégua de dois dias e trocam 350 prisioneiros de cada lado",
+   "texto": "A trégua de Ano-Novo começou à meia-noite de Moscou, depois de ataques russos que cortaram luz e água em partes de Kiev; a Rússia diz que um drone ucraniano matou 19 pessoas em Lgov, em Kursk, o que não foi verificado de forma independente. Trump disse ter falado com Putin, e o Kremlin prevê nova rodada de conversas em Abu Dhabi em janeiro.",
+   "fontes": [
+    {
+     "titulo": "NPR Illinois (AP): Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://www.nprillinois.org/2026-12-31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "Mundo",
+   "temas": [
+    "África",
+    "Terrorismo",
+    "Moçambique"
+   ],
+   "historia": "mocambique-insurgencia",
+   "titulo": "Guterres condena a escalada de ataques jihadistas em Moçambique, que incluiu uma igreja e um mercado",
+   "texto": "A entidade católica Ajuda à Igreja que Sofre diz que ao menos 34 pessoas morreram no ataque à igreja de Manlia, em Niassa, e cerca de 50 homens foram sequestrados; a polícia confirmou o ataque, mas não deu número de mortos. Outro ataque, num mercado de Cabo Delgado no Natal, deixou ao menos oito mortos, segundo a imprensa local.",
+   "fontes": [
+    {
+     "titulo": "Khaleej Times (Reuters): Gunmen kill at least 34 people in Mozambique church attack",
+     "url": "https://www.khaleejtimes.com/world/africa/34-people-killed-mozambique-church-attack"
+    },
+    {
+     "titulo": "ONU (press.un.org): Secretary-General condemns escalating violence in Mozambique",
+     "url": "https://press.un.org/en"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Cuba",
+    "Poderes de guerra"
+   ],
+   "historia": "eua-cuba-pressao-militar",
+   "titulo": "Trump formaliza ao Congresso o ataque a Cuba, e a embaixada sugere que americanos deixem a ilha",
+   "texto": "Na carta exigida pela Lei de Poderes de Guerra, Trump invoca sua autoridade de comandante em chefe e não diz quanto tempo durará a postura militar reforçada; democratas, que assumem as duas Casas no domingo, prometem votar limites. Cuba diz que há comunicação, mas 'nenhuma negociação' com Washington, enquanto Trump fala em 'conversas muito boas'.",
+   "fontes": [
+    {
+     "titulo": "NBC Washington: Trump formally notifies Congress of U.S. military strikes in Cuba",
+     "url": "https://www.nbcwashington.com/news/national-international/trump-notifies-congress-u-s-military-strikes-cuba/4201314/"
+    },
+    {
+     "titulo": "Channels TV (AFP): US calls on Americans to consider leaving Cuba",
+     "url": "https://www.channelstv.com/2026/12/31/us-calls-on-americans-to-consider-leaving-cuba/"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Detenção",
+    "Justiça"
+   ],
+   "historia": "ice-detencao-obrigatoria",
+   "titulo": "Juízes já consideraram ilegais detenções do ICE que somam mais de 3.800 anos, mostra análise do Politico",
+   "texto": "O Politico analisou mais de 28 mil decisões e calculou 3.843 anos de detenção julgada ilegal desde o verão de 2025, número que o próprio veículo chama de subestimado; mais de 460 juízes federais rejeitaram a política de detenção obrigatória. O DHS diz que aplica a lei como o Congresso a escreveu, e a Suprema Corte ouve o caso em 22 de fevereiro.",
+   "fontes": [
+    {
+     "titulo": "Politico (via Yahoo News): ICE has locked people up for more than 3,840 years of detention that judges ruled illegal",
+     "url": "https://www.yahoo.com/news/us/articles/ice-locked-people-more-3-140000349.html"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Juros",
+    "Fed"
+   ],
+   "historia": "fed-juros-2027",
+   "titulo": "Ata do Fed mostra quase todos os dirigentes prevendo mais altas de juros, e alguns abertos a doses maiores",
+   "texto": "Na reunião em que subiu o juro pela segunda vez em 2026, uma parte dos dirigentes queria meio ponto, e vários temem que a inflação esteja 'enraizada' (3,8% em 12 meses pelo PCE, 3,4% no núcleo). O S&P 500 caiu pelo terceiro dia, e o juro de 10 anos segue acima de 5%.",
+   "fontes": [
+    {
+     "titulo": "Axios: Fed minutes reveal inflation fears, openness to bigger rate hikes",
+     "url": "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes"
+    },
+    {
+     "titulo": "Eurasia Business News: Wall Street falls for a third day after hawkish Fed minutes",
+     "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Brasil",
+    "Emprego"
+   ],
+   "historia": "brasil-emprego-caged",
+   "titulo": "Brasil fecha 12.751 vagas formais em novembro, o primeiro saldo negativo para o mês na série do Novo Caged",
+   "texto": "Construção (-41,9 mil) e indústria (-36,7 mil) puxaram a queda, e o mercado esperava cerca de 20 mil vagas criadas; no ano, o saldo ainda é de 1,25 milhão, abaixo dos 1,9 milhão de 2025. O ministro Luiz Marinho atribuiu o resultado aos juros altos.",
+   "fontes": [
+    {
+     "titulo": "Diário do Grande ABC: Brasil perde 12,7 mil vagas formais no pior novembro desde 2020",
+     "url": "https://www.dgabc.com.br/Noticia/4377041/brasil-perde-12-7-mil-vagas-formais-no-pior-novembro-desde-2020"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Economia",
+   "temas": [
+    "Economia",
+    "Brasil",
+    "Câmbio"
+   ],
+   "historia": "mercado-brasil-2026",
+   "titulo": "Ibovespa fecha 2026 com alta de 4,33%, e o dólar termina o ano a R$ 5,727, alta de 4,37%",
+   "texto": "No último pregão, a bolsa recuou 0,07%, a 168.097 pontos, e o dólar subiu 0,89%, com a ata do Fed, o Caged fraco e a queda do petróleo. O índice chegou a 209 mil pontos em outubro, quando parte do mercado apostava na vitória de Flávio Bolsonaro.",
+   "fontes": [
+    {
+     "titulo": "O Tempo: Bolsa fecha 2026 com alta de 4,33%; dólar sobe 4,37% e vai a R$ 5,727",
+     "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "mercado-da-bola-2027",
+   "titulo": "Paquetá, Gerson e Arias encabeçam um ano em que a Série A gastou cerca de R$ 2 bilhões em 242 reforços",
+   "texto": "O Flamengo pagou 42 milhões de euros ao West Ham por Lucas Paquetá, recorde do futebol brasileiro; o Cruzeiro pagou 27 milhões de euros por Gerson, e o Palmeiras, 25 milhões por Jhon Arias, o estrangeiro mais caro da história do país. O levantamento de gastos é do ge.",
+   "fontes": [
+    {
+     "titulo": "Diário do Grande ABC: Paquetá lidera lista das contratações mais caras do Brasil em 2026",
+     "url": "https://dgabc.com.br/Noticia/4377037/paqueta-lidera-lista-das-contratacoes-mais-caras-do-brasil-em-2026"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "Cidades",
+    "Ciência"
+   ],
+   "historia": "clima-cidades-exposicao",
+   "titulo": "Estudo liderado pela NYU projeta salto na exposição de cidades a calor e chuva extremos até 2100",
+   "texto": "No cenário de altas emissões SSP3-7.0, a exposição urbana ao calor extremo chega a 166 bilhões de pessoas-dia por ano, contra 19 bilhões num cenário de cortes rápidos; o Caribe teria cerca de 100 dias muito quentes por ano. Os autores frisam que medem exposição, não mortes nem danos.",
+   "fontes": [
+    {
+     "titulo": "Frontiers: Exposure to climate extremes could soar in fast-growing cities",
+     "url": "https://www.frontiersin.org/news/2026/12/30/exposure-climate-extremes-could-soar-in-fast-growing-cities-climate-change-urban-growth-collide"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Segurança"
+   ],
+   "historia": "nyc-reveillon-times-square",
+   "titulo": "Mamdani diz que não há ameaça crível ao Réveillon da Times Square, que deve reunir 1 milhão de pessoas",
+   "texto": "A NYPD monta uma de suas maiores operações do ano, com entradas a partir das 15h nas ruas 45, 49, 52 e 56, entre a 6ª e a 8ª Avenida. Mochilas, guarda-chuvas, cadeiras e álcool são proibidos, e a recomendação é usar o transporte público.",
+   "fontes": [
+    {
+     "titulo": "NBC New York: Times Square NYE: Mamdani says no credible threat to ball drop",
+     "url": "https://www.nbcnewyork.com/news/local/times-square-nye-threat-mamdani-security-nypd-announcement/6589799/"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova Jersey",
+    "Tecnologia e IA",
+    "Regulação"
+   ],
+   "historia": "ia-regulacao-estados",
+   "titulo": "Sherrill e mais quatro governadores democratas adotam um marco comum de segurança para a IA de ponta",
+   "texto": "Os governadores de NJ, Pensilvânia, Delaware, Virgínia e Maryland defendem poder para mandar desligar sistemas de IA que ameacem vidas, responsabilidade civil dos desenvolvedores e testes independentes pagos pelas empresas. Eles citam ataques cibernéticos com ajuda de IA que invadiram sistemas estaduais em dezembro.",
+   "fontes": [
+    {
+     "titulo": "On New Jersey: Sherrill AI Safety Framework adopted by governors",
+     "url": "https://www.onnj.com/sherrill-ai-safety-five-governors/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "A posse em 5 de janeiro: a Emenda 111 e o fim da posse no Réveillon",
+  "texto": "Pela primeira vez desde 1995, o presidente eleito não toma posse em 1º de janeiro. A Emenda Constitucional 111, de 2021, mudou a data para 5 de janeiro, e a dos governadores para 6, a partir dos eleitos em 2026; por isso o mandato atual de Lula ganha cinco dias. A justificativa foi prática: a posse no feriado de Ano-Novo dificultava a presença de chefes de Estado estrangeiros e de autoridades. A lógica lembra a da 20ª Emenda americana, citada ontem, que encurtou a transição nos EUA: as datas de posse são escolhas políticas, não acidentes do calendário.",
+  "fontes": [
+   {
+    "titulo": "Planalto: Emenda Constitucional nº 111",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc111.htm"
+   },
+   {
+    "titulo": "Rádio Senado: Presidente e governadores terão novas datas de posse em 2027",
+    "url": "https://www12.senado.leg.br/radio/1/noticia/2026/10/26/presidente-e-governadores-terao-novas-datas-de-posse-em-2027"
+   }
+  ]
+ },
+ "nota": "Cultura ficou sem nota: não encontramos notícia relevante e nova nas últimas 24 horas. Pelas suas avaliações, os destaques ficaram com IA, geopolítica (ONU no Líbano) e Brasil, e a imigração aparece na análise do Politico sobre detenções do ICE; o marco dos governadores sobre IA conversa com seu pedido de outubro sobre leis contra IA perigosa (já atendido). A eleição que você segue terminou em 25/10, e não houve novidade relevante sobre o ebola desde a atualização de 28/12, por isso não há atualizações hoje. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, empresa citada no destaque sobre a SpaceX; a Anthropic não comentou o caso, e o texto se baseia no relato do NYT reproduzido por Forbes e Electrek. Avisos: os detalhes da destilação vêm de fontes anônimas do NYT; o número de mortos em Lgov é do governo regional russo; o de Manlia, de uma entidade católica, sem confirmação oficial; a divisão partidária do ministério é a contagem da Jovem Pan; os números de mercado do Fed variam entre fontes. As leituras de RI nos destaques e no Vale Saber são análise do jornal. CNN, US News, Washington Post, Seattle Times, BBC e Agência Brasil não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2026-12-31T12:08:16Z"
+}
