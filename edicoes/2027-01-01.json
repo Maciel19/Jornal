@@ -1,0 +1,338 @@
+{
+ "data": "2027-01-01",
+ "manchete": "Trump não descarta tropas em Cuba, e Raúl Castro responde que 'um 2027 melhor é possível'; EUA fecham o ano com tarifa de 35% a carros do Canadá e proibição de carros chineses, e a lei que veta chips avançados à China vigora hoje sem a assinatura de Trump",
+ "abertura": "O ano começa com a crise entre EUA e Cuba aberta e com a ONU, pela primeira vez desde 1961, sem secretário-geral efetivo: a guianense Catherine Pollard assume hoje como interina. No Brasil, 1º de janeiro traz salário mínimo de R$ 1.743, licença-paternidade maior e imposto sobre LCI e LCA novas.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Política e história dos EUA",
+    "Cuba"
+   ],
+   "historia": "eua-cuba-pressao-militar",
+   "titulo": "Trump não descarta tropas em Cuba e diz que os Castro 'devem ir embora'; Raúl Castro fala pela primeira vez desde o ataque",
+   "oque": "Na quinta (31), Trump disse à CNN que 'todas as opções estão abertas' e não descartou enviar tropas terrestres a Cuba; numa festa em Mar-a-Lago, disse que a família Castro 'deve ir embora'. No mesmo dia, assinou uma ordem para aplicar a Lei de Controle Comunista, de 1954. Em Havana, Raúl Castro, de 95 anos, publicou a primeira mensagem desde o ataque: disse ter 'a convicção de que um 2027 melhor é possível' e que o país vai 'superar todos os obstáculos', sem citar os EUA.",
+   "contexto": "Em 28/12, os EUA bombardearam um estaleiro militar e o porto de Havana, alegando que ali havia drones e mísseis que ameaçavam o país; Cuba nega, e uma avaliação da CIA citada pela CNN concluiu que os drones cubanos não alcançariam o território continental americano. Cuba rompeu relações e levou o caso ao Conselho de Segurança, onde o ataque foi criticado inclusive por aliados dos EUA. Pela lente de RI, a fala sobre a saída dos Castro sugere que o objetivo declarado deixou de ser só militar e passou a ser mudança de regime, o que pesa no debate sobre legítima defesa.",
+   "lados": "A Casa Branca diz negociar com Havana (Rubio falou com um neto de Raúl Castro, segundo a CNN) e ameaça nova ação se as conversas falharem, sem dizer o que exige. O presidente Miguel Díaz-Canel diz que Cuba não vai atacar os EUA nem 'se ajoelhar', e aceita diálogo 'sem precondições' e 'em pé de igualdade'. A embaixada americana recomendou que cidadãos dos EUA 'considerem deixar Cuba'.",
+   "proximo": "No domingo (3), os democratas assumem a maioria no Congresso e prometem votar limites à ação militar contra Cuba. Observe se a Casa Branca explicita suas exigências, se há retirada organizada de americanos e se surgem movimentos de tropas no Caribe.",
+   "fontes": [
+    {
+     "titulo": "Euronews/AFP/AP: Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+     "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
+    },
+    {
+     "titulo": "CNN (via KITV): Trump declines to rule out sending troops into Cuba",
+     "url": "https://www.kitv.com/news/national/trump-declines-to-rule-out-sending-troops-into-cuba/article_a3c891fa-4879-564e-b02b-662de81e54d2.html"
+    },
+    {
+     "titulo": "Khaleej Times/AFP: Castro urges Cubans to unite in first message since US strike",
+     "url": "https://www.khaleejtimes.com/world/americas/raul-castro-first-message-us-strike-cuba"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Economia",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Tecnologia e IA",
+    "Comércio",
+    "China",
+    "Canadá"
+   ],
+   "historia": "eua-barreiras-comerciais-2027",
+   "titulo": "EUA fecham 2026 erguendo barreiras: tarifa de 35% a carros do Canadá, 15 anos de proibição a carros chineses e, a partir de hoje, veto legal a chips avançados para a China",
+   "oque": "Na quinta (31), Trump elevou de 25% para 35% a tarifa sobre carros canadenses e impôs 35% sobre autopeças do Canadá; a taxa vale uma semana após aviso do Departamento de Comércio no Federal Register. Na quarta (30), ele sancionou a Lei de Segurança de Veículos Conectados, que proíbe por 15 anos importar, fabricar e vender carros ligados a China, Rússia, Irã e Coreia do Norte. E hoje vira lei, sem a assinatura de Trump, a Lei de Modernização dos Controles de Exportação, que proíbe vender à China os chips Blackwell, da Nvidia.",
+   "contexto": "As três medidas têm a mesma justificativa: segurança nacional. A tarifa ao Canadá usa a Seção 232 (ver Vale Saber) e responde às tarifas de retaliação de Ottawa; ela só incide sobre o conteúdo não americano dos carros que cumprem o acordo USMCA. A lei dos carros transforma em lei uma regra do governo Biden e inclui software e IA embarcada. A lei dos chips passou por unanimidade no Congresso, mas Trump disse que ela 'não é necessária' e prejudica a relação com a China, mesmo deixando-a entrar em vigor. Na lente de RI, é a política comercial virando instrumento de segurança e atingindo tanto um rival (China) quanto um aliado (Canadá).",
+   "lados": "A Casa Branca diz que o Canadá escolheu uma 'retaliação sem sentido' em vez de um acordo generoso; o premiê Mark Carney chama a alta de 'totalmente injustificada', diz que ela viola o acordo CUSMA e que o Canadá vai reagir se ela for aplicada. A China 'se opõe firmemente' à proibição de carros e acusa os EUA de transformar o comércio em arma. Montadoras americanas e o sindicato UAW apoiaram a lei dos carros; senadores dos dois partidos defendem a dos chips, que Trump chamou de 'ridícula'.",
+   "proximo": "Observe a data do aviso no Federal Register, que dispara a tarifa, e a resposta de Ottawa, que costuma vir com contratarifas. A trégua comercial EUA-China vai até 10 de julho de 2027; a reação de Pequim às duas leis dirá se ela se sustenta.",
+   "fontes": [
+    {
+     "titulo": "Fox Business: Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+     "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+    },
+    {
+     "titulo": "AP (via WRAL): Trump signs bill banning Chinese autos from US for at least 15 years",
+     "url": "https://www.wral.com/news/ap/c5a9f-trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/"
+    },
+    {
+     "titulo": "PBS/AP: Trump says he won't sign AI chips export control bill but it will become law without him",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Economia",
+    "Trabalho"
+   ],
+   "historia": "brasil-o-que-muda-2027",
+   "titulo": "O que muda no Brasil hoje: salário mínimo de R$ 1.743, licença-paternidade de 10 dias, MEI maior e imposto sobre LCI e LCA novas",
+   "oque": "O salário mínimo passa de R$ 1.621 para R$ 1.743 (alta de 7,5%), o que também eleva aposentadorias de um salário, o BPC e o piso do seguro-desemprego. A licença-paternidade sobe de 5 para 10 dias, o limite do MEI vai de R$ 81 mil para R$ 110 mil por ano (com até dois empregados), e LCI, LCA, CRI, CRA e LIG emitidas a partir de hoje pagam 5% de imposto de renda.",
+   "contexto": "O reajuste soma a inflação do INPC em 12 meses até novembro (4,89%) ao crescimento do PIB de 2025 (2,5%), mas o ganho real tem teto de 2,5% ao ano, regra criada no pacote fiscal de 2024 para conter o gasto da Previdência. A licença-paternidade maior vem da Lei 15.371/2026 e chega a 20 dias em 2029, se a meta fiscal permitir. O imposto sobre títulos antes isentos busca reduzir benefícios tributários; aplicações feitas até 31/12 seguem isentas até o vencimento.",
+   "proximo": "Os benefícios do INSS com o novo valor são pagos de 25 de janeiro a 5 de fevereiro. As regras de transição da reforma da Previdência também endurecem (94 pontos para mulheres, 104 para homens). Lula toma posse no dia 5 e terá de lidar com o efeito do mínimo nas contas públicas.",
+   "fontes": [
+    {
+     "titulo": "CNN Brasil: O que muda a partir de 1º de janeiro de 2027",
+     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/"
+    },
+    {
+     "titulo": "Planalto: Decreto nº 13.219/2026",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Irã",
+    "Oriente Médio"
+   ],
+   "historia": "eua-ira-guerra",
+   "titulo": "Trump diz que não há 'nada iminente' contra o Irã, enquanto petroleiros são atingidos em Ormuz",
+   "texto": "Depois de reunir a cúpula de segurança em Mar-a-Lago, Trump disse que o Irã 'está se comportando mal', mas que não há nada iminente; o chanceler Araghchi disse que as forças iranianas estão 'mais preparadas do que nunca'. Na quinta, um projétil atingiu o petroleiro Al Faya, e dois indianos estão desaparecidos; o Irã diz que outros dois navios bateram em minas hoje, sem confirmação independente.",
+   "fontes": [
+    {
+     "titulo": "The National: 'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran",
+     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+    },
+    {
+     "titulo": "JBizNews: 3 crew missing from tanker hit in Hormuz as Iran says 2 more struck mines",
+     "url": "https://jbiznews.com/three-missing-al-faya-tanker-hormuz-iran-mines/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Rússia",
+    "Ucrânia"
+   ],
+   "historia": "russia-ucrania-tregua",
+   "titulo": "Trégua de Ano-Novo entre Rússia e Ucrânia termina hoje sob acusações mútuas",
+   "texto": "A pausa de dois dias mediada pelos EUA vai até o fim de hoje; Kiev diz ter contado cerca de 4 mil violações russas, e Moscou acusa a Ucrânia de descumprir o acordo, sem dar números (nenhum dos lados teve os dados verificados). A próxima trégua está marcada para 6 e 7 de janeiro, no Natal ortodoxo.",
+   "fontes": [
+    {
+     "titulo": "Gazeta do Povo: Trégua de Ano-Novo sob fogo",
+     "url": "https://www.gazetadopovo.com.br/mundo/tregua-de-ano-novo-sob-fogo-quase-4-mil-violacoes-sao-contadas-por-kiev-e-kursk-relata-ataques/"
+    },
+    {
+     "titulo": "Meduza: Moscow and Kyiv begin New Year's truce",
+     "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Justiça",
+    "Pena de morte"
+   ],
+   "historia": "california-pena-de-morte",
+   "titulo": "Suprema Corte da Califórnia barra o plano de Newsom de comutar todas as penas de morte",
+   "texto": "Por 3 votos a 2, um a menos que os quatro exigidos pela Constituição estadual para condenados por mais de um crime grave, o tribunal impediu a comutação de 382 das 548 sentenças. Newsom, que deixa o cargo em janeiro, diz que vai comutar as outras 166; o sucessor, Xavier Becerra, promete manter a suspensão das execuções.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: California Supreme Court blocks Newsom's bid to commute all death sentences",
+     "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Vistos",
+    "Green card"
+   ],
+   "historia": "uscis-regras-2027",
+   "titulo": "Green card por investimento fica mais caro hoje, e pedido de cidadania passa a exigir redes sociais",
+   "texto": "Pedidos do visto EB-5 feitos a partir de hoje exigem investimento mínimo de US$ 1,25 milhão (antes US$ 1,05 milhão), ou US$ 937,5 mil em áreas prioritárias, reajuste pela inflação previsto em lei de 2022. A partir de 19/1, o formulário de naturalização N-400 pede os nomes de usuário em redes sociais dos últimos cinco anos; o USCIS diz que só olhará conteúdo público.",
+   "fontes": [
+    {
+     "titulo": "VisaVerge: EB-5 minimum investment rises to $1.25 million January 1",
+     "url": "https://www.visaverge.com/greencard/eb-5-minimum-investment-rises-1-25-million-january-1/"
+    },
+    {
+     "titulo": "Times of India (via KioskNews): USCIS's new rules starting Jan 2027",
+     "url": "https://kiosknews.app/article/d84e4a54b7e529f5"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "China"
+   ],
+   "historia": "china-lei-ia",
+   "titulo": "China divulga o texto da sua lei de IA: empresas terão de evitar 'riscos extremos', como perda de controle",
+   "texto": "O projeto, agora em consulta pública, obriga empresas a impedir riscos como a 'fuga autônoma' de modelos e a manipulação de pessoas, sob pena de multa, e põe a 'IA crítica' sob controle do governo central. Segundo Kyle Chan, da Brookings, em casos extremos o Estado poderá ordenar o 'desligamento ou destruição' de uma IA; a Bloomberg relata que o texto também prevê reagir a restrições estrangeiras.",
+   "fontes": [
+    {
+     "titulo": "AP (via ClickOnDetroit): China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+     "url": "https://www.clickondetroit.com/business/2027/01/01/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/"
+    },
+    {
+     "titulo": "Free Malaysia Today/Bloomberg: China stresses safety, vows to counter foreign curbs in AI bill",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/china-stresses-safety-vows-to-counter-foreign-curbs-in-ai-bill"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Economia",
+   "temas": [
+    "Mercados",
+    "Juros",
+    "Petróleo"
+   ],
+   "historia": "mercados-eua-2026",
+   "titulo": "Wall Street fecha 2026 com o menor ganho desde 2022, pressionada por petróleo e juros",
+   "texto": "O S&P 500 terminou o ano em 7.265,61 pontos, alta de cerca de 6,1%, após quatro pregões de queda; o Dow subiu cerca de 3% e a Nasdaq, 5,3%. O Brent fechou 2026 a US$ 90,09, alta de 48%, e o juro de 10 anos chegou a 5,2%, com o temor de novos ataques ao Irã e de mais altas do Fed.",
+   "fontes": [
+    {
+     "titulo": "Yahoo Finance: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Calendário"
+   ],
+   "historia": "futebol-brasil-2027",
+   "titulo": "Temporada 2027 começa amanhã com a Copinha; Série A estreia em 27/1 e terá pausa de 41 dias",
+   "texto": "A Copa São Paulo de juniores abre o ano no sábado (2), seguida pelos estaduais; a Supercopa entre Flamengo e Palmeiras é em 24/1. O Brasileirão vai de 27 de janeiro a 1º de dezembro e para de 24 de junho a 25 de julho, durante a Copa do Mundo Feminina disputada no Brasil.",
+   "fontes": [
+    {
+     "titulo": "Revista Oeste: Quando voltam os jogos do futebol brasileiro em 2027?",
+     "url": "https://revistaoeste.com/esporte/quando-voltam-jogos-futebol-brasileiro-calendario-2027/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol internacional",
+    "Premier League"
+   ],
+   "historia": "premier-league-2026-27",
+   "titulo": "Premier League abre 2027 com o Arsenal seis pontos à frente do City",
+   "texto": "A 19ª rodada começa hoje com Leeds x Everton; o líder Arsenal (41 pontos) recebe o Ipswich no sábado, e o Manchester City (35) enfrenta o Tottenham no domingo. O Brighton, terceiro com 34, visita o Manchester United no sábado.",
+   "fontes": [
+    {
+     "titulo": "Sport News Africa: Premier League fixtures, 1-3 January 2027",
+     "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-1-3-january-2027/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Cultura",
+   "temas": [
+    "Música",
+    "Prêmios"
+   ],
+   "historia": "grammy-2027",
+   "titulo": "Alicia Keys vai apresentar o Grammy pela terceira vez, agora na ABC",
+   "texto": "O anúncio foi feito logo após a meia-noite, no especial de Ano-Novo da ABC. A cerimônia é no domingo, 7 de fevereiro, em Los Angeles, e marca a mudança do Grammy para a ABC, com transmissão também no Disney+ e no Hulu; Keys já apresentou em 2019 e 2020.",
+   "fontes": [
+    {
+     "titulo": "Recording Academy: Alicia Keys returns as host of the 2027 Grammys",
+     "url": "https://www.grammy.com/news/alicia-keys-2027-grammys-host/"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Saúde pública",
+    "Gripe"
+   ],
+   "historia": "gripe-eua-2026-27",
+   "titulo": "Gripe está alta ou muito alta em dois terços dos estados americanos",
+   "texto": "Na semana até 19/12, mais de 22,4 mil pessoas foram internadas com gripe, e o CDC estima 12 milhões de casos, 170 mil internações e 9.700 mortes na temporada, com pelo menos 27 mortes de crianças. O CDC vê 55% de chance de as internações subirem nas próximas duas semanas; só cerca de 41% dos adultos se vacinaram.",
+   "fontes": [
+    {
+     "titulo": "ABC News (via Yahoo): High, very high flu activity reported in two-thirds of states",
+     "url": "https://yahoo.com/news/us/articles/two-thirds-us-states-reporting-162047720.html"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "ONU",
+   "temas": [
+    "Política internacional e geopolítica",
+    "ONU"
+   ],
+   "historia": "onu-sucessao-guterres",
+   "titulo": "Catherine Pollard assume hoje como secretária-geral interina, a primeira mulher no comando da ONU",
+   "texto": "A guianense, na ONU desde 1989, fica até 28 de fevereiro e não pode ser candidata ao cargo efetivo, que segue vago após 11 sondagens sem acordo entre os cinco membros permanentes. É a primeira vez desde 1961, quando U Thant substituiu Dag Hammarskjöld, que a ONU começa o ano sem um secretário-geral efetivo.",
+   "fontes": [
+    {
+     "titulo": "UN News: UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+     "url": "https://news.un.org/en/story/2026/12/1169065"
+    },
+    {
+     "titulo": "Clash Report: UN enters 2027 without a permanent chief for first time in 65 years",
+     "url": "https://clashreport.com/world/articles/un-enters-2027-without-a-permanent-chief-for-first-time-in-65-years-n9ewltbod0o"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova York",
+    "Nova Jersey",
+    "Trabalho"
+   ],
+   "historia": "leis-ny-nj-2027",
+   "titulo": "Salário mínimo de NJ sobe para US$ 16,48, e pedágios para entrar em NY aumentam no domingo",
+   "texto": "Em Nova Jersey, o mínimo sobe 56 centavos e os pedágios da Turnpike e da Garden State Parkway sobem 3% hoje; as tarifas das pontes e túneis para Nova York mudam no dia 3. Em Nova York, o mínimo geral não muda, mas cuidadores domiciliares passam a ganhar US$ 20 na cidade, e a lei SAFE for Kids, que limita feeds algorítmicos para menores, vale a partir de 25/1.",
+   "fontes": [
+    {
+     "titulo": "NBC New York: New laws taking effect in NY, NJ in 2027",
+     "url": "https://www.nbcnewyork.com/news/local/new-laws-2027-ny-nj-what-to-know/6589970/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "Seção 232: a lei de 1962 que deixa o presidente taxar importações em nome da segurança nacional",
+  "texto": "A Seção 232 da Lei de Expansão Comercial de 1962 permite ao presidente restringir importações quando o Departamento de Comércio conclui que elas 'ameaçam prejudicar' a segurança nacional; o Comércio tem 270 dias para investigar, e o presidente, 90 para decidir. Entre 1962 e 2017 ela foi usada poucas vezes, quase sempre para petróleo. No segundo mandato, Trump abriu 13 investigações e todas as concluídas acharam ameaça, cobrindo aço, alumínio, carros, cobre, madeira, chips e remédios. O Congresso pode aprovar leis para derrubar essas tarifas, e parceiros comerciais as contestam na OMC, mas a lei dá ao presidente ampla margem para definir o que é segurança nacional.",
+  "fontes": [
+   {
+    "titulo": "Congressional Research Service: Section 232 of the Trade Expansion Act of 1962",
+    "url": "https://www.everycrsreport.com/files/2026-09-02_IF13006_07b058112b883780702188ffec7cac6d198dab48.html"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm destaque ou nota hoje. Pelas suas avaliações, os destaques ficaram com geopolítica (Cuba), comércio e tecnologia (barreiras a Canadá e China, incluindo a lei dos chips) e Brasil; a lei chinesa de IA conversa com seu pedido de outubro sobre regras para IA perigosa (já atendido). Não há atualizações: a eleição que você segue terminou em 25/10, e não achamos dado novo sobre o ebola desde a atualização de 28/12. Avisos: a avaliação da CIA sobre os drones cubanos e a conversa de Rubio com o neto de Raúl Castro são relatos da CNN; as minas em Ormuz são alegação do Irã; as violações da trégua são contagem das partes; o trecho sobre resposta a restrições estrangeiras na lei chinesa vem da Bloomberg via Free Malaysia Today; as regras do USCIS vêm de veículos secundários. As leituras de RI nos destaques e no Vale Saber são análise do jornal. CNN, NBC, CNBC, US News e Japan Times não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2027-01-01T11:59:13+00:00"
+}
