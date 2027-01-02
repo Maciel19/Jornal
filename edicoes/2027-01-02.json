@@ -1,0 +1,358 @@
+{
+ "data": "2027-01-02",
+ "manchete": "Cuba acena com diálogo 'sério' enquanto o WSJ relata preparativos dos EUA para nova rodada de ataques; a lei de segurança de IA de Nova York entra em vigor, e o petróleo fecha 2026 com salto de quase 6% no último pregão",
+ "abertura": "O primeiro fim de semana de 2027 começa com duas crises abertas no Caribe e no Golfo e com os EUA às vésperas de um governo dividido: o novo Congresso, de maioria democrata, toma posse amanhã. No Brasil, a contagem regressiva é para a posse de Lula na terça (5), pela primeira vez fora do 1º de janeiro.",
+ "atualizacoes": [],
+ "destaques": [
+  {
+   "id": "d1",
+   "secao": "Mundo",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Cuba",
+    "EUA",
+    "Direito internacional"
+   ],
+   "historia": "eua-cuba-pressao-militar",
+   "titulo": "Cuba diz aceitar um diálogo 'sério' com os EUA, enquanto Washington reposiciona forças para uma possível segunda rodada de ataques",
+   "oque": "O vice-chanceler cubano, Carlos Fernández de Cossío, disse na quinta (31) que um diálogo 'estruturado, sério e responsável' é possível, desde que os EUA respeitem Cuba e o direito internacional; ele afirmou que não há negociação, mas que os contatos continuam. Na sexta (1º), o Wall Street Journal informou que os EUA estão reposicionando meios ofensivos no Caribe para uma eventual nova rodada de bombardeios; segundo a imprensa americana, Trump ainda não decidiu.",
+   "contexto": "Em 28/12, aviões F-35A atingiram um estaleiro militar e o porto de Havana; Washington diz que ali funcionava um programa de drones ofensivos, e Cuba diz que os drones eram defensivos. Uma carta de quatro chefes de inteligência dos EUA ao Congresso, datada de 31/12, descreve o programa cubano de drones, mas não aponta ameaça iminente antes do ataque, segundo a cobertura ao vivo da Antigua News; especialistas ouvidos pela Al Jazeera dizem que nenhuma prova pública foi apresentada. Pela lente de RI, o caso mistura coerção militar e oferta de barganha: antes do ataque, os EUA queriam que Havana abrisse mão do controle de grandes estatais em troca de alívio de sanções, e agora Cuba sinaliza diálogo sem aceitar condições de mudança de regime.",
+   "lados": "Governo Trump: quer uma 'Cuba livre', a saída de Díaz-Canel e da família Castro e o fim dos laços militares de Havana com Rússia e China; Rubio disse que a mudança 'exigirá tempo e paciência'. Cuba: chama o ataque de 'brutal ato de agressão' e exige o fim do bloqueio de petróleo e das sanções e respeito à soberania. Analistas do International Crisis Group avaliam que a aposta de que ataques aéreos forcem Havana a ceder 'está longe de ser certa'.",
+   "proximo": "A Assembleia Geral da ONU cancelou o debate sobre Cuba marcado para 5/1, sem nova data. Os serviços consulares dos EUA em Havana devem ser retomados em 4/1, e a restrição aérea perto de Guantánamo vai até 5/1. Observe se a Casa Branca responde à oferta cubana e se os democratas, que assumem o Congresso amanhã, apresentam uma resolução de poderes de guerra.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Cuba ready for 'serious' US talks after attack: What do Havana, Trump want?",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want"
+    },
+    {
+     "titulo": "Army Recognition: U.S. reportedly moves military assets for possible second round of strikes on Cuba (cita o WSJ)",
+     "url": "https://www.armyrecognition.com/news/army-news/2027/u-s-reportedly-moves-military-assets-for-possible-second-round-of-strikes-on-cuba"
+    },
+    {
+     "titulo": "Antigua News: Cuba live – US consular services to resume on 4 January",
+     "url": "https://antigua.news/on-live/us-strikes-cuba-havana-live-updates"
+    },
+    {
+     "titulo": "Manila Times (AFP): Cubans celebrate New Year at risk of US attack",
+     "url": "https://www.manilatimes.net/2027/01/02/world/americas-emea/cubans-celebrate-new-year-at-risk-of-us-attack/2499843"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "secao": "Tecnologia",
+   "temas": [
+    "Tecnologia e IA",
+    "Regulação",
+    "Nova York",
+    "Federalismo"
+   ],
+   "historia": "leis-estaduais-ia-2027",
+   "titulo": "Lei RAISE, de Nova York, entra em vigor e obriga OpenAI, Anthropic, Google e Meta a relatar incidentes graves de IA em 72 horas",
+   "oque": "Desde 1º de janeiro, grandes desenvolvedores de modelos de IA de fronteira que atuam em Nova York precisam estar registrados num portal estadual, publicar seus protocolos de segurança e comunicar 'incidentes críticos de segurança' em até 72 horas. No mesmo dia, entraram em vigor regras em Illinois, Colorado, Califórnia e Washington, que vão de auditorias de modelos avançados a avisos obrigatórios quando um chatbot não é humano.",
+   "contexto": "A lei RAISE foi assinada por Kathy Hochul em dezembro de 2025 e segue o modelo da lei californiana de 2025: vale para modelos treinados com mais de 10^26 operações, e as obrigações mais pesadas recaem sobre empresas com receita anual acima de US$ 500 milhões. Nova York foi além da Califórnia no prazo de notificação (72 horas, contra 15 dias) e criou um escritório próprio de fiscalização; as multas chegam a US$ 1 milhão por dia na primeira infração e US$ 3 milhões nas seguintes. Sem lei federal, os estados viraram o principal regulador de IA nos EUA, o que conversa com seu pedido de outubro sobre leis contra IA perigosa: em vez de proibir modelos, essas regras apostam em transparência, relato de incidentes e auditoria.",
+   "lados": "Defensores dizem que a lei cria um mínimo de transparência sobre riscos catastróficos, como uso de IA para armas ou perda de controle. O governo Trump assinou, em dezembro de 2025, uma ordem para contestar leis estaduais de IA consideradas onerosas, e o Departamento de Justiça criou uma força-tarefa para isso; críticos apontam possíveis questionamentos por liberdade de expressão e pela primazia federal. Ainda não está claro o que conta como 'incidente crítico', segundo a Gadget Review. A OpenAI diz apoiar leis estaduais 'até que o Congresso aja'.",
+   "proximo": "Em 25/1 entra em vigor a lei SAFE for Kids, de Nova York, que limita feeds algorítmicos para menores. Em 9/2, os chefes de Anthropic, OpenAI, Google, Meta e SpaceX depõem no Congresso, agora de maioria democrata. Observe se o Departamento de Justiça contesta a RAISE na Justiça e quais empresas publicam relatórios de incidente.",
+   "fontes": [
+    {
+     "titulo": "NY DFS: Governor Hochul announces new policies taking effect in 2027 (31/12/2026)",
+     "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261231"
+    },
+    {
+     "titulo": "Yahoo/Gadget Review: New York's RAISE Act takes effect January 1",
+     "url": "https://www.yahoo.com/news/politics/articles/york-raise-act-takes-effect-155236401.html"
+    },
+    {
+     "titulo": "The Boston Report: New state AI laws taking effect Jan. 1, 2027",
+     "url": "https://thebostonreport.com/2026/12/28/state-ai-laws-january-1-2027"
+    },
+    {
+     "titulo": "Wikipedia: Responsible AI Safety and Education Act",
+     "url": "https://en.wikipedia.org/wiki/Responsible_AI_Safety_and_Education_Act"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "secao": "Economia",
+   "temas": [
+    "Política internacional e geopolítica",
+    "Petróleo",
+    "Irã",
+    "Mercados"
+   ],
+   "historia": "petroleo-ormuz-2027",
+   "titulo": "Petróleo sobe quase 6% no último pregão de 2026 com a ameaça de nova guerra com o Irã e relatos de petroleiros em chamas em Ormuz",
+   "oque": "Na quinta (31), o Brent subiu US$ 4,70 (5,6%), para US$ 89,02 o barril, e o WTI avançou 5,7%, para US$ 80,74, depois de relatos de que Trump avalia retomar os ataques ao Irã. Na sexta (1º), a marinha iraniana e a Guarda Revolucionária disseram que vários petroleiros pegaram fogo após bater em minas no Estreito de Ormuz; a mídia estatal iraniana fala em até sete navios, mas a Reuters não conseguiu confirmar, e os navios não foram identificados.",
+   "contexto": "Antes da guerra iniciada em fevereiro de 2026, cerca de um quinto do petróleo mundial passava por Ormuz. O Brent subiu quase 50% em 2026, e a reserva estratégica dos EUA caiu ao menor nível desde 1982, segundo a TheStreet. O Irã diz que só negocia se os EUA suspenderem sanções e o bloqueio naval aos portos iranianos; o chanceler Araghchi disse 'não nos ameacem' e que o país está 'pronto para a guerra', e Trump disse que o Irã 'está se comportando mal', mas que não há ataque iminente. Pela lente de RI, o estreito virou instrumento de pressão: o Irã acusa os navios atingidos de contrabando e avisa empresas que cooperam com os militares americanos a não confiar nas garantias de Washington.",
+   "lados": "Irã: diz que os navios entraram em área restrita com o sistema de identificação desligado e sem coordenação. EUA: mantêm o bloqueio naval e não comentaram os novos relatos. Analistas: a Goldman Sachs projeta Brent médio de US$ 88 em 2027, caindo para cerca de US$ 78 no fim do ano, porque o Golfo tem desviado exportações por oleodutos e escoltas; a agência americana EIA prevê US$ 85. A Rystad diz que o mercado já empurra qualquer solução para bem dentro do 1º trimestre.",
+   "proximo": "Os mercados reabrem na segunda (4), o primeiro pregão de 2027. Observe a decisão de Trump sobre o Irã, novos relatos independentes sobre os navios e o preço da gasolina nos EUA, que estava em US$ 3,35 o galão no Natal. Petróleo mais caro pressiona a inflação e reforça a expectativa de novas altas de juros do Fed.",
+   "fontes": [
+    {
+     "titulo": "Anadolu: Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
+     "url": "https://www.aa.com.tr/en/middle-east/-iran-says-2-oil-tankers-caught-fire-after-striking-naval-mine-in-strait-of-hormuz/4177853"
+    },
+    {
+     "titulo": "Newscord: Oil prices surge after reports Trump weighs renewed strikes on Iran (compara 8 veículos)",
+     "url": "https://newscord.org/article/oil-prices-surge-after-reports-trump-weighs-renewed-strikes-on-iran--Story_20270102_Oilpricessettoriseon3a9936a2"
+    },
+    {
+     "titulo": "TheStreet: Oil prices rise as trouble returns to the Strait of Hormuz",
+     "url": "https://www.thestreet.com/investing/stocks/oil-prices-rise-as-trouble-returns-to-the-strait-of-hormuz"
+    },
+    {
+     "titulo": "Goldman Sachs: Oil is estimated to ease in 2027 as suppliers adapt to Hormuz disruption",
+     "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1",
+   "secao": "Mundo",
+   "temas": [
+    "Oriente Médio",
+    "Gaza",
+    "Israel"
+   ],
+   "historia": "gaza-cessar-fogo",
+   "titulo": "Ataques israelenses matam ao menos 20 em Gaza, o dia mais letal sob o novo premiê Eisenkot",
+   "texto": "Segundo autoridades de saúde de Gaza, citadas pela Al Jazeera e pela CNN, ao menos 20 palestinos morreram no dia 1º, incluindo sete membros de uma mesma família. Desde o cessar-fogo de outubro de 2025, são 1.866 mortos; o ministro da Defesa, Avigdor Liberman, disse que Israel terá 'mãos livres' depois de 15 de abril se o Hamas não for desarmado.",
+   "fontes": [
+    {
+     "titulo": "Al Jazeera: Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "secao": "Mundo",
+   "temas": [
+    "Rússia",
+    "Ucrânia",
+    "Guerra"
+   ],
+   "historia": "guerra-ucrania",
+   "titulo": "Zelensky promete paz 'pela diplomacia ou pela força' e anuncia caças Gripen para fevereiro",
+   "texto": "Na mensagem de Ano-Novo, Zelensky disse que a Ucrânia trouxe de volta 3.738 pessoas do cativeiro russo em 2026 e que um míssil balístico ucraniano entra em uso regular em 2027; o país negocia 100 caças F-16 com os EUA. A trégua de Ano-Novo acabou sob acusações mútuas, e a próxima está prevista para 6 e 7 de janeiro, no Natal ortodoxo.",
+   "fontes": [
+    {
+     "titulo": "United24 Media: Zelenskyy's New Year's address – peace through diplomacy or through strength",
+     "url": "https://united24media.com/life-in-ukraine/peace-through-diplomacy-or-through-strength-zelenskyys-new-years-address-25737"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "secao": "EUA",
+   "temas": [
+    "Política e história dos EUA",
+    "Congresso"
+   ],
+   "historia": "congresso-2027-maioria-democrata",
+   "titulo": "Na véspera do governo dividido, Trump propõe acordo com democratas e é vaiado em Mar-a-Lago",
+   "texto": "Na festa de Réveillon, Trump disse que poderia negociar imigração e saúde com o Congresso que os democratas assumem amanhã, em vez de 'brigar por dois anos', e parte dos convidados vaiou, segundo o Latin Times. A Câmara elege amanhã o presidente da Casa; Hakeem Jeffries é o favorito, e o republicano Jim Jordan será o líder da minoria.",
+   "fontes": [
+    {
+     "titulo": "Latin Times: Trump's Mar-a-Lago guests booed his pitch for working with the incoming Democratic Congress",
+     "url": "https://www.latintimes.com/trump-booed-mar-lago-incoming-democratic-congress-603815"
+    },
+    {
+     "titulo": "Wikipedia: 2027 Speaker of the United States House of Representatives election",
+     "url": "https://en.wikipedia.org/wiki/2027_Speaker_of_the_United_States_House_of_Representatives_election"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Detenção"
+   ],
+   "historia": "ice-galpoes-detencao",
+   "titulo": "ICE vende galpão que seria centro de detenção em Michigan e põe à venda 7 dos 11 que comprou",
+   "texto": "O prefeito de Romulus, perto de Detroit, disse que o ICE vendeu o galpão que comprou por cerca de US$ 34 milhões, quase cinco vezes o valor de avaliação, segundo o GAO; a cidade e a procuradora-geral do estado haviam processado a agência. O órgão de controle diz que o ICE gastou US$ 1,07 bilhão em 11 galpões, e o NYT informa que sete estão à venda.",
+   "fontes": [
+    {
+     "titulo": "Michigan Public: ICE has sold Romulus warehouse it intended for immigrant detention center, says city's mayor",
+     "url": "https://www.michiganpublic.org/politics-government/2027-01-01/ice-has-sold-romulus-warehouse-it-intended-for-immigrant-detention-center-says-citys-mayor"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "secao": "Imigração",
+   "temas": [
+    "Imigração (ICE, vistos)",
+    "Justiça"
+   ],
+   "historia": "ice-localizador-detidos",
+   "titulo": "Juíza manda o ICE voltar a mostrar no localizador on-line os detidos com ordem final de deportação",
+   "texto": "A juíza federal Allison Burroughs decidiu, na véspera de Natal, que o ICE deve reincluir esses detidos no sistema público e informar o paradeiro deles quando solicitado; advogados dizem que milhares sumiram da busca após uma mudança de setembro. O ICE não confirmou a política e diz que os detidos podem ser localizados por outros meios.",
+   "fontes": [
+    {
+     "titulo": "KJZZ: Federal judge orders ICE to restore location information for detainees with final orders",
+     "url": "https://www.kjzz.org/politics/2026-12-30/federal-judge-orders-ice-to-restore-location-information-for-detainees-with-final-orders-removals"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "secao": "Brasil",
+   "temas": [
+    "Brasil e eleição",
+    "Posse"
+   ],
+   "historia": "posse-lula-2027",
+   "titulo": "Esplanada fica fechada até a posse de Lula, que será de manhã e com o público a 30 metros",
+   "texto": "A sessão no Congresso começa às 9h30 de terça (5), com Alckmin empossado junto, e as grades do gramado serão retiradas; o Senado estima 50 mil pessoas no gramado e 500 mil na Esplanada, e a SSP-DF fala em mais de 1 milhão circulando pelo DF. À tarde, um festival gratuito organizado por Janja reúne 77 artistas; os governadores tomam posse na quarta (6).",
+   "fontes": [
+    {
+     "titulo": "Agência Senado: Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro"
+    },
+    {
+     "titulo": "TV Sim Brasil: Esplanada fica fechada até a posse de Lula",
+     "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2027/01/02/esplanada-fechada-posse-lula-terca-5-janeiro"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Mercado da bola"
+   ],
+   "historia": "mercado-da-bola-2027",
+   "titulo": "Palmeiras oficializa a volta de Raphael Veiga, e Fluminense fica com Soteldo",
+   "texto": "No 1º dia do ano, o Palmeiras anunciou o retorno do meia, que se reapresenta em 6/1, e o Fluminense acertou pagar cerca de US$ 2 milhões ao Santos para manter Soteldo. O São Paulo desistiu de Adson, do Vasco, após os exames médicos, e o Botafogo oficializou Rodrigo Caetano como CEO do futebol.",
+   "fontes": [
+    {
+     "titulo": "Lance!: Mercado da bola – principais movimentações desta sexta-feira (01/01)",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-sexta-feira-01-01.html"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "secao": "Esportes",
+   "temas": [
+    "Futebol brasileiro",
+    "Copinha",
+    "Calor"
+   ],
+   "historia": "copinha-2027",
+   "titulo": "Copinha começa hoje com 49 jogos antecipados para a manhã por causa do calor",
+   "texto": "Com temperaturas perto de 40 °C, a Federação Paulista eliminou o horário das 12h45; a 57ª edição reúne 128 clubes, e a final é em 25/1, no Pacaembu. Corinthians e Santos estreiam amanhã, o São Paulo na segunda e Palmeiras e o atual campeão, Cruzeiro, na terça.",
+   "fontes": [
+    {
+     "titulo": "Sopa Cultural: Copinha 2027 começa neste sábado com 128 clubes e novos horários pelo calor",
+     "url": "https://sopacultural.com/copinha-2027-abertura-tabela-estreias-onde-assistir/"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "secao": "Cultura",
+   "temas": [
+    "Tradições",
+    "Clima"
+   ],
+   "historia": "rose-parade-2027",
+   "titulo": "Tempestade adia o Rose Parade pela primeira vez em 138 anos",
+   "texto": "O tradicional desfile de flores de Pasadena, transmitido para todo o país no Ano-Novo, passou para hoje às 8h (hora do Pacífico), e o Rose Bowl, jogo do futebol americano universitário, para as 13h. É o primeiro adiamento por causa do tempo na história do evento.",
+   "fontes": [
+    {
+     "titulo": "The Weather Channel: Atmospheric river batters California with mudslides, tornadoes",
+     "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "secao": "Ciência e Saúde",
+   "temas": [
+    "Clima",
+    "El Niño",
+    "Desastres"
+   ],
+   "historia": "california-rios-atmosfericos",
+   "titulo": "Terceiro rio atmosférico provoca retiradas em áreas queimadas de Los Angeles e dois tornados",
+   "texto": "Los Angeles mandou esvaziar ao menos 227 imóveis, a maioria na área queimada de Palisades, por risco de deslizamentos, e tornados fracos (EF0) atingiram Altadena e Oxnard; a previsão era de até 16 polegadas (40 cm) de chuva nas montanhas. Meteorologistas atribuem a força das tempestades a um El Niño forte, o mesmo fenômeno que leva o Met Office a prever 2027 como o ano mais quente já registrado.",
+   "fontes": [
+    {
+     "titulo": "The Weather Channel: Atmospheric river batters California with mudslides, tornadoes",
+     "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day"
+    },
+    {
+     "titulo": "Met Office: 2027 – heading for a global temperature record",
+     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "secao": "ONU",
+   "temas": [
+    "Conselho de Segurança",
+    "Multilateralismo"
+   ],
+   "historia": "conselho-seguranca-2027",
+   "titulo": "Portugal assume a presidência do Conselho de Segurança, que ganha cinco novos membros",
+   "texto": "Áustria, Quirguistão, Portugal, Trinidad e Tobago e Zimbábue começaram mandatos de dois anos em 1º de janeiro, e Portugal apresenta o programa de janeiro na segunda (4). O Conselho começa o ano com Cuba e Irã na pauta e com a ONU sob comando interino de Catherine Pollard até 28/2.",
+   "fontes": [
+    {
+     "titulo": "ONU: Programa de trabalho do Conselho de Segurança, 4 de janeiro de 2027",
+     "url": "https://main.un.org/securitycouncil/en/events/2027/01/04/1130/programme-work"
+    },
+    {
+     "titulo": "News Ghana: Zimbabwe returns to UN Security Council in 2027",
+     "url": "https://newsghana.com.gh/zimbabwe-returns-un-security-council-2027/"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "secao": "NY/NJ",
+   "temas": [
+    "Nova Jersey",
+    "Saúde",
+    "Trabalho"
+   ],
+   "historia": "leis-ny-nj-2027",
+   "titulo": "Medicaid de NJ passa a exigir trabalho, e NY amplia proteção a entregadores de aplicativo",
+   "texto": "No NJ FamilyCare, adultos de 19 a 64 anos em certas categorias agora precisam trabalhar, fazer voluntariado ou estudar para manter a cobertura, com carência até 30 de junho e renovação a cada seis meses. Em Nova York, a partir de 17/1 os aplicativos de entrega só poderão desligar entregadores por justa causa ou motivo econômico, com aviso prévio.",
+   "fontes": [
+    {
+     "titulo": "NBC New York: New laws taking effect in NY, NJ in 2027",
+     "url": "https://www.nbcnewyork.com/news/local/new-laws-2027-ny-nj-what-to-know/6589970/"
+    }
+   ]
+  }
+ ],
+ "valeSaber": {
+  "titulo": "A Lei de Controle Comunista, de 1954: o que é a lei da Guerra Fria que Trump mandou aplicar por causa de Cuba",
+  "texto": "Sancionada por Eisenhower no auge do macarthismo, a lei tirou do Partido Comunista dos EUA os direitos de organização legal e atingiu quem integrasse grupos que buscassem derrubar o governo pela força. Foi quase nunca aplicada: tribunais limitaram seu alcance, e em 1973 comunistas do Arizona derrubaram na Justiça sua exclusão da cédula eleitoral; parte das penas ligadas a ela foi revogada em 1993. O memorando de Trump, de 31/12, manda o secretário de Justiça 'priorizar' a aplicação contra pessoas e organizações ligadas ao 'regime comunista cubano', sem citar nomes, e diz respeitar as garantias constitucionais. Críticos, como a entidade de liberdade de expressão FIRE, dizem que a lei é inconstitucional e que punir quem elogia o governo cubano violaria a Primeira Emenda. Para RI, é um exemplo de como crises externas reativam instrumentos domésticos de segurança nacional, como já ocorreu com a Lei de Inimigos Estrangeiros, de 1798, usada em 2025 contra venezuelanos.",
+  "fontes": [
+   {
+    "titulo": "Al Jazeera: Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+    "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack"
+   },
+   {
+    "titulo": "Axios: Trump revives Red Scare law amid Cuba conflict",
+    "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare"
+   },
+   {
+    "titulo": "Wikipedia: Communist Control Act of 1954",
+    "url": "https://en.wikipedia.org/wiki/Communist_Control_Act_of_1954"
+   }
+  ]
+ },
+ "nota": "Todas as seções têm destaque ou nota hoje; Economia entra pelo destaque do petróleo, já que os mercados não abriram no feriado. Pelas suas avaliações, os destaques ficaram com geopolítica (Cuba e Irã) e IA, e a lei RAISE conversa com seu pedido de outubro sobre leis contra IA perigosa (já atendido). Não há atualizações: a eleição que você segue terminou em 25/10, e não achamos dado novo sobre o ebola desde a última atualização. Transparência: este jornal é produzido pelo Claude, modelo da Anthropic, uma das empresas sujeitas à lei RAISE. Avisos: os petroleiros em Ormuz são alegação iraniana não verificada pela Reuters e com números divergentes (de dois a sete navios); o reposicionamento militar dos EUA vem do WSJ, citado pela Army Recognition; a carta dos chefes de inteligência vem de cobertura ao vivo da Antigua News; os números de Gaza são das autoridades de saúde locais; a vaia em Mar-a-Lago é relato do Latin Times; a decisão sobre o localizador do ICE é de 24/12, mas só foi noticiada em 30/12. As leituras de RI nos destaques e no Vale Saber são análise do jornal. CNN, Washington Times, Portugal Resident e Gothamist não abriram diretamente.",
+ "pedidoAtendidoEm": "2026-10-19T14:21:35.715Z",
+ "geradoEm": "2027-01-02T11:59:02Z"
+}
